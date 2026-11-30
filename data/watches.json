@@ -8511,7 +8511,9 @@
       "crystal": "Sapphire",
       "braceletStrap": "brown smooth calf leather"
     },
-    "tags": [],
+    "tags": [
+      "dress"
+    ],
     "id": "mvp2rzwvy7c3t7",
     "dateAdded": "2026-10-26T09:49:42.415Z"
   },
@@ -8559,9 +8561,12 @@
       "caliber": "Miyota 9039",
       "waterResistanceM": 50,
       "crystal": "Sapphire",
-      "braceletStrap": "Ice"
+      "braceletStrap": "Ice",
+      "caseDiameterMm": 38
     },
-    "tags": [],
+    "tags": [
+      "dress"
+    ],
     "id": "mvp30mu4gt1ky5",
     "dateAdded": "2026-10-26T09:56:25.372Z"
   },
@@ -8604,14 +8609,16 @@
       "caseDiameterMm": 40,
       "caseThicknessMm": 12,
       "lugToLugMm": 46,
-      "caseMaterial": "316 L Stainless Steel, Case",
+      "caseMaterial": "316L stainless steel",
       "movement": "automatic",
       "caliber": "Miyota 82S7",
       "waterResistanceM": 50,
       "crystal": "Sapphire",
       "braceletStrap": "Sky Blue"
     },
-    "tags": [],
+    "tags": [
+      "dress"
+    ],
     "id": "mvpfohbv8kzzjj",
     "dateAdded": "2026-10-26T15:50:53.371Z"
   },
@@ -8716,12 +8723,14 @@
       "caseDiameterMm": 39,
       "caseThicknessMm": 12,
       "lugToLugMm": 46,
-      "movement": "solar",
+      "movement": "automatic",
       "caliber": "Miyota 9075",
       "waterResistanceM": 100,
       "crystal": "Sapphire"
     },
-    "tags": [],
+    "tags": [
+      "sports"
+    ],
     "id": "mvsdhech8d58b6",
     "dateAdded": "2026-10-28T17:12:42.209Z"
   },
@@ -8775,13 +8784,13 @@
       "caseMaterial": "Low Lead Brass",
       "movement": "quartz",
       "waterResistanceM": 30,
-      "crystal": "Sapphire",
+      "crystal": "Acrylic",
       "dialColor": "Digital",
       "braceletStrap": "Stainless Steel",
       "complications": "Chronograph"
     },
     "tags": [
-      "chronograph"
+      "dress"
     ],
     "id": "mw7sjbmpoy0u5j",
     "dateAdded": "2026-11-08T12:10:38.881Z"
@@ -8852,7 +8861,7 @@
     "referenceNumber": "04ASEM_37_M",
     "status": "wishlist",
     "wishlistTier": "watching",
-    "scoringCategory": "gmt",
+    "scoringCategory": "dress",
     "finalist": true,
     "designUniqueness": 5,
     "designPreferenceElo": 999.29,
@@ -8902,9 +8911,12 @@
       "waterResistanceM": 50,
       "crystal": "Sapphire",
       "braceletStrap": "By The Strap Tailor",
-      "complications": "Moon phase"
+      "complications": "Moon phase",
+      "caliber": "Seagull ST-2115B"
     },
-    "tags": [],
+    "tags": [
+      "dress"
+    ],
     "id": "mwl7rer5oke8id",
     "dateAdded": "2026-11-17T21:37:50.705Z"
   },
@@ -8970,7 +8982,7 @@
   },
   {
     "brand": "Nodus Watches",
-    "model": "Sector II Pilot – Flyer | Automatic Pilot Watch | Nodus Watches",
+    "model": "Sector II Pilot – Flyer",
     "status": "wishlist",
     "wishlistTier": "watching",
     "price": {
@@ -8980,7 +8992,12 @@
     "qualityFlags": {
       "accuracySpecSpd": 10,
       "quickRelease": true,
-      "arCoated": true
+      "arCoated": true,
+      "antimagneticAm": 4800,
+      "microAdjustClasp": true,
+      "braceletIncluded": true,
+      "sapphireBezelInsert": false,
+      "ceramicBezelInsert": false
     },
     "links": [
       {
@@ -8996,15 +9013,19 @@
     ],
     "imageUrl": "https://static1.squarespace.com/static/63d42fc27035525d0c9f68c7/63d84e3667003d38690d11c1/67d1f7ecb4ea85023961e825/1793999975658/sector-pilot-flyer-dlc.jpg?format=1500w",
     "specs": {
-      "lugToLugMm": 20,
+      "lugToLugMm": 47,
       "lugWidthMm": 20,
       "caliber": "TMI NH36",
       "powerReserveHours": 41,
       "waterResistanceM": 100,
-      "crystal": "Sapphire"
+      "crystal": "Box sapphire, blue anti-reflective coating on the underside",
+      "caseDiameterMm": 38,
+      "caseThicknessMm": 11.7,
+      "caseMaterial": "316L surgical-grade stainless steel",
+      "movement": "automatic"
     },
     "tags": [
-      "diver"
+      "sports"
     ],
     "id": "mx2hk29l10wn8c",
     "dateAdded": "2026-11-29T23:44:09.081Z",

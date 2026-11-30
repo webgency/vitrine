@@ -237,6 +237,16 @@ const CALIBER_TIER_PATTERNS: Array<[pattern: string, tier: number]> = [
   ["miyota 9015", 0.55],
   ["miyota 9039", 0.55],
   ["9039", 0.55],
+  // Seagull ST-2115B, the base Tianjin builds for Studio Underd0g's 04SERIES
+  // (underd0g.com, 04ASEM): 28,800 vph, a 42h barrel and a stated -10/+15
+  // s/day. Beat and reserve match the SW200 line above, so it sits just under
+  // it rather than down with the 8-series — but it is Seagull's own base and is
+  // not presented as chronometer-grade, so it does not sit level with Sellita.
+  // Its retrograde date, weekend indicator and moonphase do not lift it: the
+  // 9120 and 8N24 rows settle that a display is not the movement. The stated
+  // accuracy is credited through accuracySpecSpd, so crediting it here too
+  // would count it twice.
+  ["st-2115b", 0.50],
   ["france ebauche", 0.45],
   // OT.G102 is a 4 Hz automatic base with the maker's jump-hour module. The
   // architecture is distinctive, but it is not presented as chronometer-grade.
@@ -247,9 +257,20 @@ const CALIBER_TIER_PATTERNS: Array<[pattern: string, tier: number]> = [
   // 21,600 vph architecture and the same non-hacking seconds, with a cut-away
   // dial. Same tier, because the dial is not the movement.
   ["miyota 8n24", 0.38],
+  // Miyota 82S7: the open-heart member of the same 8-series base — 21 jewels,
+  // 21,600 vph and a 42h barrel, with hand winding added and the cut-away dial
+  // MD Watches builds the Supernatural around (martindesignwatches.com,
+  // Supernatural Trinity). Same tier as the 8215 and the 8N24 above, for the
+  // reason the 8N24 row already gives: the dial is not the movement.
+  ["miyota 82s7", 0.38],
   ["nh38", 0.35],
   ["nh34", 0.32],
   ["nh35", 0.30],
+  // TMI NH36: the NH35 with a day wheel added to its date (noduswatches.com,
+  // Sector II Pilot — 24 jewels, 41h, the same 21,600 vph base). Level with the
+  // NH35 for the reason the 9120 and 8N24 rows give: a display is not the
+  // movement. Nodus's ±10 s/day regulation is credited through accuracySpecSpd.
+  ["nh36", 0.30],
   // No quartz rows. normalizeCaliber() never lets a quartz movement reach this
   // table, so a quartz row could only fire on a watch whose movement was
   // missing or mislabelled — scoring the mistake instead of surfacing it.

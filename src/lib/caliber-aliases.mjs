@@ -90,14 +90,17 @@ export const CANONICAL_CALIBERS = [
   "miyota 9015",
   "miyota 9039",
   "9039",
+  "st-2115b",
   "france ebauche",
   "ot.g102",
   "st1721",
   "miyota 8215",
   "miyota 8n24",
+  "miyota 82s7",
   "nh38",
   "nh34",
   "nh35",
+  "nh36",
 ];
 
 /**
