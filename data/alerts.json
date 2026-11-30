@@ -140,6 +140,651 @@
         "url": "https://monchardwatches.com/products/regatta-blue-on-strap?variant=57504123257205",
         "condition": "new"
       }
+    },
+    {
+      "id": "price_drop-mtrtxj2muvufxp-mvp5c8co",
+      "watchId": "mtrtxj2muvufxp",
+      "type": "price_drop",
+      "createdAt": "2026-10-26T11:01:25.704Z",
+      "payload": {
+        "watch": "Vaer Watches D5 Pacific | Anacapa Auto - 39mm USA",
+        "price": {
+          "amount": 749,
+          "currency": "USD"
+        },
+        "priceUsd": 749,
+        "asOf": "2026-10-26T11:00:55.487Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 869,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-10-25T14:42:43.337Z",
+        "dropPct": 0.1381,
+        "source": "vaerwatches.com",
+        "url": "https://www.vaerwatches.com/products/d5-pacific-anacapa-usa-auto-39mm?_pos=3&_fid=43cb5bb16&_ss=c&variant=41255018496134",
+        "condition": "new"
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mvqks78q",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-10-27T11:01:31.178Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 818,
+          "currency": "USD"
+        },
+        "priceUsd": 818,
+        "asOf": "2026-10-27T11:01:01.914Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mvs087j4",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-10-28T11:01:38.464Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 817,
+          "currency": "USD"
+        },
+        "priceUsd": 817,
+        "asOf": "2026-10-28T11:01:06.846Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mvwajeam",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-10-31T11:01:21.310Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 819,
+          "currency": "USD"
+        },
+        "priceUsd": 819,
+        "asOf": "2026-10-31T11:00:50.450Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mw4xbm5x",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-11-06T12:01:18.837Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 820,
+          "currency": "USD"
+        },
+        "priceUsd": 820,
+        "asOf": "2026-11-06T12:00:49.517Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mw6cro6r",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-11-07T12:01:28.371Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 818,
+          "currency": "USD"
+        },
+        "priceUsd": 818,
+        "asOf": "2026-11-07T12:00:57.707Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "price_drop-mtok1joku7s7dc-mw97n76h",
+      "watchId": "mtok1joku7s7dc",
+      "type": "price_drop",
+      "createdAt": "2026-11-09T12:01:20.153Z",
+      "payload": {
+        "watch": "Spinnaker Croft Mid-Size Automatic - Dolphin Project Limited Edition — Dolphin Cave",
+        "price": {
+          "amount": 339,
+          "currency": "USD"
+        },
+        "priceUsd": 339,
+        "asOf": "2026-11-09T12:00:47.568Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 425,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-11-08T12:00:45.598Z",
+        "dropPct": 0.2024,
+        "source": "spinnaker-watches.com",
+        "url": "https://spinnaker-watches.com/products/croft-mid-size-automatic-dolphin-project-limited-edition-dolphin-cave-sp-5177-22",
+        "condition": "new"
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mwc2j1sc",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-11-11T12:01:26.988Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 818,
+          "currency": "USD"
+        },
+        "priceUsd": 818,
+        "asOf": "2026-11-11T12:00:54.918Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mwdhyv5m",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-11-12T12:01:25.306Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 815,
+          "currency": "USD"
+        },
+        "priceUsd": 815,
+        "asOf": "2026-11-12T12:00:54.520Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "price_drop-w24-mwexepmj",
+      "watchId": "w24",
+      "type": "price_drop",
+      "createdAt": "2026-11-13T12:01:25.051Z",
+      "payload": {
+        "watch": "Melbourne Watch Company Fitzroy Auto",
+        "price": {
+          "amount": 289,
+          "currency": "USD"
+        },
+        "priceUsd": 289,
+        "asOf": "2026-11-13T12:00:17.138Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 435,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-09-10T21:29:53.322Z",
+        "dropPct": 0.3356,
+        "source": "melbournewatch.com.au",
+        "url": "https://www.melbournewatch.com.au/products/fitzroy-auto-brown",
+        "condition": "new"
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mwexepmj",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-11-13T12:01:25.051Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 811,
+          "currency": "USD"
+        },
+        "priceUsd": 811,
+        "asOf": "2026-11-13T12:00:54.267Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "price_drop-w09-mwgcu9tw",
+      "watchId": "w09",
+      "type": "price_drop",
+      "createdAt": "2026-11-14T12:01:11.492Z",
+      "payload": {
+        "watch": "Beaubleu Seconde Française 19.24 — Vert Impérial",
+        "price": {
+          "amount": 1609,
+          "currency": "USD"
+        },
+        "priceUsd": 1609,
+        "asOf": "2026-11-14T12:00:08.677Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 1695,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-09-10T21:29:44.921Z",
+        "dropPct": 0.0507,
+        "source": "beaubleu-paris.com",
+        "url": "https://beaubleu-paris.com/products/seconde-francaise-vert-imperial",
+        "condition": "new"
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mwgcu9tw",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-11-14T12:01:11.492Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 809,
+          "currency": "USD"
+        },
+        "priceUsd": 809,
+        "asOf": "2026-11-14T12:00:47.069Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "price_drop-mtrtsn3qwsgwws-mwgcu9tw",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "price_drop",
+      "createdAt": "2026-11-14T12:01:11.492Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 809,
+          "currency": "USD"
+        },
+        "priceUsd": 809,
+        "asOf": "2026-11-14T12:00:46.703Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 852,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-09-10T21:30:24.417Z",
+        "dropPct": 0.0505,
+        "source": "maenwatches.com",
+        "url": "https://www.maenwatches.com/en-us/collections/hudson-38-mk5",
+        "condition": "new"
+      }
+    },
+    {
+      "id": "price_drop-mssxh8iem1cs9b-mwj7qb33",
+      "watchId": "mssxh8iem1cs9b",
+      "type": "price_drop",
+      "createdAt": "2026-11-16T12:01:26.943Z",
+      "payload": {
+        "watch": "Naga Granturismo Chronograph 39 Amalfi",
+        "price": {
+          "amount": 628,
+          "currency": "USD"
+        },
+        "priceUsd": 628,
+        "asOf": "2026-11-16T12:00:48.090Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 662,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-09-10T21:30:18.882Z",
+        "dropPct": 0.0514,
+        "source": "nagawatches.com",
+        "url": "https://nagawatches.com/collections/granturismo-chronograph-39/products/naga-granturismo-chronograph-39-amalfi",
+        "condition": "new"
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mwj7qb33",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-11-16T12:01:26.943Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 808,
+          "currency": "USD"
+        },
+        "priceUsd": 808,
+        "asOf": "2026-11-16T12:00:55.447Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mwkn5zjh",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-11-17T12:01:18.893Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 807,
+          "currency": "USD"
+        },
+        "priceUsd": 807,
+        "asOf": "2026-11-17T12:00:49.406Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "price_drop-mv2to452dpzm9l-mwkn5zjh",
+      "watchId": "mv2to452dpzm9l",
+      "type": "price_drop",
+      "createdAt": "2026-11-17T12:01:18.893Z",
+      "payload": {
+        "watch": "Borealis Watch Company Porto Covo Ice Blue",
+        "price": {
+          "amount": 440,
+          "currency": "USD"
+        },
+        "priceUsd": 440,
+        "asOf": "2026-11-17T12:01:03.649Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 550,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-11-16T12:01:12.070Z",
+        "dropPct": 0.2,
+        "source": "borealiswatch.com",
+        "url": "https://www.borealiswatch.com/collections/diver-watches/products/porto-covo-ice-blue?variant=54201113837915",
+        "condition": "new"
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mwm2ltn6",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-11-18T12:01:18.162Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 805,
+          "currency": "USD"
+        },
+        "priceUsd": 805,
+        "asOf": "2026-11-18T12:00:50.969Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mwqlj5xp",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-11-21T16:02:11.533Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 805,
+          "currency": "USD"
+        },
+        "priceUsd": 805,
+        "asOf": "2026-11-21T16:01:38.332Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "price_drop-mton3fbjnuugz0-mwt7t4bq",
+      "watchId": "mton3fbjnuugz0",
+      "type": "price_drop",
+      "createdAt": "2026-11-23T12:01:19.910Z",
+      "payload": {
+        "watch": "Marloe Watch Company Sceptre S2 - Reactor",
+        "price": {
+          "amount": 329,
+          "currency": "GBP"
+        },
+        "priceUsd": 443.8868,
+        "asOf": "2026-11-23T12:00:47.356Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 499,
+          "currency": "GBP"
+        },
+        "previousAsOf": "2026-10-28T11:01:02.686Z",
+        "dropPct": 0.3407,
+        "source": "marloewatchcompany.com",
+        "url": "https://www.marloewatchcompany.com/products/sceptre-s2-reactor?variant=56669069771134",
+        "condition": "new"
+      }
+    },
+    {
+      "id": "price_drop-mu224sxacwsdrj-mwt7t4bq",
+      "watchId": "mu224sxacwsdrj",
+      "type": "price_drop",
+      "createdAt": "2026-11-23T12:01:19.910Z",
+      "payload": {
+        "watch": "Viis Flieger GMT 42 Adriatic",
+        "price": {
+          "amount": 519,
+          "currency": "USD"
+        },
+        "priceUsd": 519,
+        "asOf": "2026-11-23T12:00:58.096Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 683,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-09-15",
+        "dropPct": 0.2401,
+        "source": "viiswatch.com",
+        "url": "https://viiswatch.com/en/products/flieger-gmt-42-adriatic?variant=56067814490460",
+        "condition": "new"
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mwun8yn4",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-11-24T12:01:19.456Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 803,
+          "currency": "USD"
+        },
+        "priceUsd": 803,
+        "asOf": "2026-11-24T12:00:50.208Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "price_drop-mtrtxj2muvufxp-mww2p4ws",
+      "watchId": "mtrtxj2muvufxp",
+      "type": "price_drop",
+      "createdAt": "2026-11-25T12:01:34.492Z",
+      "payload": {
+        "watch": "Vaer Watches D5 Pacific | Anacapa Auto - 39mm USA",
+        "price": {
+          "amount": 674,
+          "currency": "USD"
+        },
+        "priceUsd": 674,
+        "asOf": "2026-11-25T12:01:00.164Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 749,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-10-26T11:00:55.487Z",
+        "dropPct": 0.1001,
+        "source": "vaerwatches.com",
+        "url": "https://www.vaerwatches.com/products/d5-pacific-anacapa-usa-auto-39mm?_pos=3&_fid=43cb5bb16&_ss=c&variant=41255018496134",
+        "condition": "new"
+      }
+    },
+    {
+      "id": "target_met-mttf0ck7nj9e3z-mww2p4ws",
+      "watchId": "mttf0ck7nj9e3z",
+      "type": "target_met",
+      "createdAt": "2026-11-25T12:01:34.492Z",
+      "payload": {
+        "watch": "Vaer Watches D5 Meridian Navy Auto - 39mm USA",
+        "price": {
+          "amount": 656,
+          "currency": "USD"
+        },
+        "priceUsd": 656,
+        "asOf": "2026-11-25T12:01:01.806Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 679,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "price_drop-mttf0ck7nj9e3z-mww2p4ws",
+      "watchId": "mttf0ck7nj9e3z",
+      "type": "price_drop",
+      "createdAt": "2026-11-25T12:01:34.492Z",
+      "payload": {
+        "watch": "Vaer Watches D5 Meridian Navy Auto - 39mm USA",
+        "price": {
+          "amount": 656,
+          "currency": "USD"
+        },
+        "priceUsd": 656,
+        "asOf": "2026-11-25T12:01:01.301Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 729,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-11-24T12:00:51.202Z",
+        "dropPct": 0.1001,
+        "source": "vaerwatches.com",
+        "url": "https://www.vaerwatches.com/products/d5-meridian-usa-diver",
+        "condition": "new"
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mx1xj8k5",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-11-29T14:23:38.261Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 802,
+          "currency": "USD"
+        },
+        "priceUsd": 802,
+        "asOf": "2026-11-29T14:23:07.249Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "price_drop-mrz6fv7rli86tza-mx1xj8k5",
+      "watchId": "mrz6fv7rli86tza",
+      "type": "price_drop",
+      "createdAt": "2026-11-29T14:23:38.261Z",
+      "payload": {
+        "watch": "Ferro & Company Race Master Chronograph Nitro",
+        "price": {
+          "amount": 435,
+          "currency": "USD"
+        },
+        "priceUsd": 435,
+        "asOf": "2026-11-29T14:23:11.583Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 485,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-11-25T12:01:04.374Z",
+        "dropPct": 0.1031,
+        "source": "ferrowatches.com",
+        "url": "https://www.ferrowatches.com/products/race-master-chronograph-nitro",
+        "condition": "new"
+      }
+    },
+    {
+      "id": "price_drop-mv1vuxt1izrr4k-mx1xj8k5",
+      "watchId": "mv1vuxt1izrr4k",
+      "type": "price_drop",
+      "createdAt": "2026-11-29T14:23:38.261Z",
+      "payload": {
+        "watch": "EREBUS Watches Origin GMT Classic White",
+        "price": {
+          "amount": 279,
+          "currency": "USD"
+        },
+        "priceUsd": 279,
+        "asOf": "2026-11-29T14:23:20.042Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 449,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-11-25T12:01:14.158Z",
+        "dropPct": 0.3786,
+        "source": "erebuswatches.com",
+        "url": "https://erebuswatches.com/products/origin-gmt-classic-white",
+        "condition": "new"
+      }
     }
   ]
 }

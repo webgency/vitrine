@@ -13,7 +13,7 @@
       "amount": 7100,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:01.441Z",
+    "priceUpdatedAt": "2026-11-29T14:22:08.585Z",
     "qualityFlags": {
       "accuracySpecSpd": 6,
       "antimagneticAm": 1200000,
@@ -29,7 +29,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:00.604Z"
+        "observedAt": "2026-11-29T14:22:05.481Z"
       }
     ],
     "imageUrl": "https://img.chrono24.com/images/uhren/mzvkgpu91xkq-8j7fajs0uwzizuh3vs6y9vr5-ExtraLarge.jpg",
@@ -67,7 +67,7 @@
       "amount": 1020,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:02.218Z",
+    "priceUpdatedAt": "2026-11-29T14:22:11.048Z",
     "priceHistory": [
       {
         "price": {
@@ -99,7 +99,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:01.441Z"
+        "observedAt": "2026-11-29T14:22:08.616Z"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0888/4918/7118/files/ALD-DT01-G-ELBK-R-GBKL.jpg?v=1756878544",
@@ -135,7 +135,7 @@
       "amount": 1640,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:03.680Z",
+    "priceUpdatedAt": "2026-11-29T14:22:13.236Z",
     "priceHistory": [
       {
         "price": {
@@ -168,7 +168,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:02.218Z"
+        "observedAt": "2026-11-29T14:22:11.048Z"
       }
     ],
     "imageUrl": "https://www.christopherward.com/dw/image/v2/BDWD_PRD/on/demandware.static/-/Sites-cw-master-catalog/default/dw2e263a46/images/WATCHES/C60-42ADA31-S0KW3-B0/C60-42ADA31-S0KW3-B0_Picture_1.jpg",
@@ -204,7 +204,7 @@
       "amount": 1810,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:04.251Z",
+    "priceUpdatedAt": "2026-11-29T14:22:14.758Z",
     "priceHistory": [
       {
         "price": {
@@ -235,7 +235,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:03.680Z"
+        "observedAt": "2026-11-29T14:22:13.236Z"
       }
     ],
     "imageUrl": "https://echoneutra.com/cdn/shop/collections/Rivanera-cover.jpg?v=1763739166",
@@ -268,10 +268,10 @@
     "designPreferenceElo": 1067.36,
     "designComparisonCount": 14,
     "price": {
-      "amount": 1516,
+      "amount": 1495,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:05.709Z",
+    "priceUpdatedAt": "2026-11-29T14:22:16.286Z",
     "priceHistory": [
       {
         "price": {
@@ -288,6 +288,198 @@
         },
         "date": "2026-10-25T02:01:36.750Z",
         "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1514,
+          "currency": "USD"
+        },
+        "date": "2026-10-26T11:00:06.340Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1510,
+          "currency": "USD"
+        },
+        "date": "2026-10-27T11:00:10.904Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1506,
+          "currency": "USD"
+        },
+        "date": "2026-10-28T11:00:11.584Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1509,
+          "currency": "USD"
+        },
+        "date": "2026-10-29T11:00:10.591Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1521,
+          "currency": "USD"
+        },
+        "date": "2026-10-30T11:00:04.350Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1516,
+          "currency": "USD"
+        },
+        "date": "2026-10-31T11:00:07.007Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1523,
+          "currency": "USD"
+        },
+        "date": "2026-11-02T12:00:08.060Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1529,
+          "currency": "USD"
+        },
+        "date": "2026-11-06T12:00:09.458Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1524,
+          "currency": "USD"
+        },
+        "date": "2026-11-07T12:00:10.208Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1528,
+          "currency": "USD"
+        },
+        "date": "2026-11-09T12:00:06.659Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1524,
+          "currency": "USD"
+        },
+        "date": "2026-11-10T12:00:08.953Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1510,
+          "currency": "USD"
+        },
+        "date": "2026-11-11T12:00:10.164Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1501,
+          "currency": "USD"
+        },
+        "date": "2026-11-12T12:00:09.163Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1498,
+          "currency": "USD"
+        },
+        "date": "2026-11-13T12:00:09.094Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1491,
+          "currency": "USD"
+        },
+        "date": "2026-11-14T12:00:08.677Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1490,
+          "currency": "USD"
+        },
+        "date": "2026-11-15T12:00:08.754Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1488,
+          "currency": "USD"
+        },
+        "date": "2026-11-16T12:00:09.919Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1491,
+          "currency": "USD"
+        },
+        "date": "2026-11-17T12:00:08.706Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1485,
+          "currency": "USD"
+        },
+        "date": "2026-11-18T12:00:08.828Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1488,
+          "currency": "USD"
+        },
+        "date": "2026-11-22T12:00:03.858Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1491,
+          "currency": "USD"
+        },
+        "date": "2026-11-23T12:00:06.147Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1487,
+          "currency": "USD"
+        },
+        "date": "2026-11-24T12:00:09.835Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1498,
+          "currency": "USD"
+        },
+        "date": "2026-11-25T12:00:09.866Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1495,
+          "currency": "USD"
+        },
+        "date": "2026-11-29T14:22:16.286Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -300,11 +492,212 @@
         "url": "https://www.furlanmarri.com/products/white-sector-2161-a",
         "retailer": "furlanmarri.com",
         "price": {
-          "amount": 1516,
+          "amount": 1495,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:04.252Z"
+        "observedAt": "2026-11-29T14:22:14.758Z",
+        "askHistory": [
+          {
+            "price": {
+              "amount": 1516,
+              "currency": "USD"
+            },
+            "date": "2026-10-25T11:00:04.252Z"
+          },
+          {
+            "price": {
+              "amount": 1514,
+              "currency": "USD"
+            },
+            "date": "2026-10-26T11:00:04.613Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1510,
+              "currency": "USD"
+            },
+            "date": "2026-10-27T11:00:08.654Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1506,
+              "currency": "USD"
+            },
+            "date": "2026-10-28T11:00:09.285Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1509,
+              "currency": "USD"
+            },
+            "date": "2026-10-29T11:00:09.210Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1521,
+              "currency": "USD"
+            },
+            "date": "2026-10-30T11:00:03.112Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1516,
+              "currency": "USD"
+            },
+            "date": "2026-10-31T11:00:05.714Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1523,
+              "currency": "USD"
+            },
+            "date": "2026-11-02T12:00:07.361Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1529,
+              "currency": "USD"
+            },
+            "date": "2026-11-06T12:00:08.572Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1524,
+              "currency": "USD"
+            },
+            "date": "2026-11-07T12:00:09.374Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1528,
+              "currency": "USD"
+            },
+            "date": "2026-11-09T12:00:06.070Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1524,
+              "currency": "USD"
+            },
+            "date": "2026-11-10T12:00:08.314Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1510,
+              "currency": "USD"
+            },
+            "date": "2026-11-11T12:00:09.570Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1501,
+              "currency": "USD"
+            },
+            "date": "2026-11-12T12:00:08.596Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1498,
+              "currency": "USD"
+            },
+            "date": "2026-11-13T12:00:08.362Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1491,
+              "currency": "USD"
+            },
+            "date": "2026-11-14T12:00:08.065Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1490,
+              "currency": "USD"
+            },
+            "date": "2026-11-15T12:00:08.094Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1488,
+              "currency": "USD"
+            },
+            "date": "2026-11-16T12:00:09.109Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1491,
+              "currency": "USD"
+            },
+            "date": "2026-11-17T12:00:08.056Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1485,
+              "currency": "USD"
+            },
+            "date": "2026-11-18T12:00:08.067Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1488,
+              "currency": "USD"
+            },
+            "date": "2026-11-22T12:00:03.215Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1491,
+              "currency": "USD"
+            },
+            "date": "2026-11-23T12:00:04.509Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1487,
+              "currency": "USD"
+            },
+            "date": "2026-11-24T12:00:08.514Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1498,
+              "currency": "USD"
+            },
+            "date": "2026-11-25T12:00:08.351Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1495,
+              "currency": "USD"
+            },
+            "date": "2026-11-29T14:22:14.758Z",
+            "source": "scrape"
+          }
+        ]
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0558/4024/3844/files/Blue_Sector_Header_6e779320-f31c-41a5-a8d9-4ba874c03a6a.png?v=1762271062",
@@ -337,10 +730,10 @@
     "designPreferenceElo": 1032.36,
     "designComparisonCount": 14,
     "price": {
-      "amount": 1633,
+      "amount": 1596,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:06.950Z",
+    "priceUpdatedAt": "2026-11-29T14:22:17.343Z",
     "priceHistory": [
       {
         "price": {
@@ -381,6 +774,150 @@
         },
         "date": "2026-10-25T02:01:37.633Z",
         "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1632,
+          "currency": "USD"
+        },
+        "date": "2026-10-27T11:00:11.828Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1625,
+          "currency": "USD"
+        },
+        "date": "2026-10-28T11:00:12.580Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1623,
+          "currency": "USD"
+        },
+        "date": "2026-10-29T11:00:11.681Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1624,
+          "currency": "USD"
+        },
+        "date": "2026-10-30T11:00:05.522Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1628,
+          "currency": "USD"
+        },
+        "date": "2026-10-31T11:00:07.969Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1637,
+          "currency": "USD"
+        },
+        "date": "2026-11-06T12:00:10.285Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1629,
+          "currency": "USD"
+        },
+        "date": "2026-11-07T12:00:10.978Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1631,
+          "currency": "USD"
+        },
+        "date": "2026-11-11T12:00:10.947Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1621,
+          "currency": "USD"
+        },
+        "date": "2026-11-12T12:00:09.949Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1613,
+          "currency": "USD"
+        },
+        "date": "2026-11-13T12:00:09.765Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1609,
+          "currency": "USD"
+        },
+        "date": "2026-11-14T12:00:09.424Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1605,
+          "currency": "USD"
+        },
+        "date": "2026-11-17T12:00:09.538Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1602,
+          "currency": "USD"
+        },
+        "date": "2026-11-18T12:00:09.666Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1599,
+          "currency": "USD"
+        },
+        "date": "2026-11-19T12:00:08.064Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1600,
+          "currency": "USD"
+        },
+        "date": "2026-11-22T12:00:04.602Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1594,
+          "currency": "USD"
+        },
+        "date": "2026-11-24T12:00:10.632Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1593,
+          "currency": "USD"
+        },
+        "date": "2026-11-25T12:00:10.981Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1596,
+          "currency": "USD"
+        },
+        "date": "2026-11-29T14:22:17.343Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -394,11 +931,11 @@
         "url": "https://beaubleu-paris.com/products/seconde-francaise-vert-imperial",
         "retailer": "beaubleu-paris.com",
         "price": {
-          "amount": 1633,
+          "amount": 1596,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:05.709Z",
+        "observedAt": "2026-11-29T14:22:16.287Z",
         "askHistory": [
           {
             "price": {
@@ -421,6 +958,150 @@
               "currency": "USD"
             },
             "date": "2026-10-25T02:01:36.750Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1632,
+              "currency": "USD"
+            },
+            "date": "2026-10-27T11:00:10.905Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1625,
+              "currency": "USD"
+            },
+            "date": "2026-10-28T11:00:11.584Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1623,
+              "currency": "USD"
+            },
+            "date": "2026-10-29T11:00:10.591Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1624,
+              "currency": "USD"
+            },
+            "date": "2026-10-30T11:00:04.350Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1628,
+              "currency": "USD"
+            },
+            "date": "2026-10-31T11:00:07.007Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1637,
+              "currency": "USD"
+            },
+            "date": "2026-11-06T12:00:09.459Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1629,
+              "currency": "USD"
+            },
+            "date": "2026-11-07T12:00:10.208Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1631,
+              "currency": "USD"
+            },
+            "date": "2026-11-11T12:00:10.164Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1621,
+              "currency": "USD"
+            },
+            "date": "2026-11-12T12:00:09.163Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1613,
+              "currency": "USD"
+            },
+            "date": "2026-11-13T12:00:09.095Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1609,
+              "currency": "USD"
+            },
+            "date": "2026-11-14T12:00:08.677Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1605,
+              "currency": "USD"
+            },
+            "date": "2026-11-17T12:00:08.706Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1602,
+              "currency": "USD"
+            },
+            "date": "2026-11-18T12:00:08.829Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1599,
+              "currency": "USD"
+            },
+            "date": "2026-11-19T12:00:06.642Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1600,
+              "currency": "USD"
+            },
+            "date": "2026-11-22T12:00:03.858Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1594,
+              "currency": "USD"
+            },
+            "date": "2026-11-24T12:00:09.835Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1593,
+              "currency": "USD"
+            },
+            "date": "2026-11-25T12:00:09.866Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1596,
+              "currency": "USD"
+            },
+            "date": "2026-11-29T14:22:16.287Z",
             "source": "scrape"
           }
         ]
@@ -460,7 +1141,7 @@
       "amount": 2450,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:07.896Z",
+    "priceUpdatedAt": "2026-11-29T14:22:17.926Z",
     "priceHistory": [
       {
         "price": {
@@ -501,7 +1182,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:06.951Z"
+        "observedAt": "2026-11-29T14:22:17.343Z"
       }
     ],
     "imageUrl": "https://serica-watches.com/cdn/shop/files/8315-2-3h-expediton-packshot_web_01.jpg?v=1764169327&width=1920",
@@ -537,7 +1218,7 @@
       "amount": 2200,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:08.424Z",
+    "priceUpdatedAt": "2026-11-29T14:22:18.496Z",
     "qualityFlags": {
       "antimagneticAm": 4800,
       "sapphireBezelInsert": false,
@@ -554,7 +1235,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:07.896Z"
+        "observedAt": "2026-11-29T14:22:17.926Z"
       }
     ],
     "imageUrl": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-hydroconquest-l3-788-4-96-6-225bb5-hero.png",
@@ -590,7 +1271,7 @@
       "amount": 3700,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:08.849Z",
+    "priceUpdatedAt": "2026-11-29T14:22:18.915Z",
     "qualityFlags": {
       "sapphireBezelInsert": false
     },
@@ -603,7 +1284,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:08.425Z"
+        "observedAt": "2026-11-29T14:22:18.497Z"
       }
     ],
     "imageUrl": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-spirit-chronograph-l3-820-4-93-0-8c1449-hero.png",
@@ -638,7 +1319,7 @@
       "amount": 3495,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:09.538Z",
+    "priceUpdatedAt": "2026-11-29T14:22:19.514Z",
     "qualityFlags": {
       "sapphireBezelInsert": false,
       "braceletIncluded": false
@@ -652,7 +1333,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:08.849Z"
+        "observedAt": "2026-11-29T14:22:18.916Z"
       }
     ],
     "imageUrl": "https://www.raymond-weil.com/cdn/shop/files/RW_FREELANCER_2765-SBC-52001_FRONT_WEB.png?v=1755000750&width=1920",
@@ -764,7 +1445,7 @@
       "amount": 278,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:10.409Z",
+    "priceUpdatedAt": "2026-11-29T14:22:20.504Z",
     "qualityFlags": {
       "accuracySpecSpd": 40,
       "sapphireBezelInsert": false,
@@ -781,7 +1462,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:09.899Z"
+        "observedAt": "2026-11-29T14:22:19.987Z"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0771/3174/3532/files/2026-05-23_13-42-03_B_R8_S4_B.png?v=1779983994",
@@ -862,7 +1543,7 @@
       "amount": 375,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:11.716Z",
+    "priceUpdatedAt": "2026-11-29T14:22:22.061Z",
     "qualityFlags": {
       "quickRelease": true
     },
@@ -875,7 +1556,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:11.146Z"
+        "observedAt": "2026-11-29T14:22:21.562Z"
       }
     ],
     "imageUrl": "https://www.brew-watches.com/cdn/shop/files/BREWRETROGRAPHFRONTESPRESSODIAL-SD_3000x.jpg?v=1700672997",
@@ -911,7 +1592,7 @@
       "amount": 758,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:12.701Z",
+    "priceUpdatedAt": "2026-11-29T14:22:23.781Z",
     "qualityFlags": {
       "sapphireBezelInsert": false,
       "ceramicBezelInsert": true,
@@ -927,7 +1608,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:11.716Z"
+        "observedAt": "2026-11-29T14:22:22.061Z"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/1833/5921/products/magrette_mpp-blue-dial-4.jpg?v=1585500305",
@@ -964,7 +1645,7 @@
       "amount": 3495,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:13.559Z",
+    "priceUpdatedAt": "2026-11-29T14:22:24.354Z",
     "qualityFlags": {
       "microAdjustClasp": false,
       "braceletIncluded": false
@@ -978,7 +1659,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:12.701Z"
+        "observedAt": "2026-11-29T14:22:23.782Z"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0585/2849/7851/products/Massena-LAB-Uni-Racer-White-Front-image-web-size.jpg?v=1626289939",
@@ -1011,10 +1692,10 @@
     "designPreferenceElo": 951.58,
     "designComparisonCount": 15,
     "price": {
-      "amount": 427,
+      "amount": 283,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:14.349Z",
+    "priceUpdatedAt": "2026-11-29T14:22:24.968Z",
     "priceHistory": [
       {
         "price": {
@@ -1055,6 +1736,142 @@
         },
         "date": "2026-10-25T02:01:43.126Z",
         "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 428,
+          "currency": "USD"
+        },
+        "date": "2026-10-26T11:00:16.808Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 427,
+          "currency": "USD"
+        },
+        "date": "2026-10-27T11:00:19.800Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 426,
+          "currency": "USD"
+        },
+        "date": "2026-11-02T12:00:16.958Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 417,
+          "currency": "USD"
+        },
+        "date": "2026-11-06T12:00:17.225Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 419,
+          "currency": "USD"
+        },
+        "date": "2026-11-09T12:00:15.756Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 420,
+          "currency": "USD"
+        },
+        "date": "2026-11-10T12:00:18.897Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 417,
+          "currency": "USD"
+        },
+        "date": "2026-11-11T12:00:18.436Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 415,
+          "currency": "USD"
+        },
+        "date": "2026-11-12T12:00:18.086Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 289,
+          "currency": "USD"
+        },
+        "date": "2026-11-13T12:00:17.778Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 288,
+          "currency": "USD"
+        },
+        "date": "2026-11-14T12:00:16.358Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 287,
+          "currency": "USD"
+        },
+        "date": "2026-11-16T12:00:17.194Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 286,
+          "currency": "USD"
+        },
+        "date": "2026-11-17T12:00:17.464Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 285,
+          "currency": "USD"
+        },
+        "date": "2026-11-19T12:00:16.389Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 281,
+          "currency": "USD"
+        },
+        "date": "2026-11-21T16:00:49.541Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 282,
+          "currency": "USD"
+        },
+        "date": "2026-11-23T12:00:15.109Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 279,
+          "currency": "USD"
+        },
+        "date": "2026-11-25T12:00:19.364Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 283,
+          "currency": "USD"
+        },
+        "date": "2026-11-29T14:22:24.968Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -1067,11 +1884,11 @@
         "url": "https://www.melbournewatch.com.au/products/fitzroy-auto-brown",
         "retailer": "melbournewatch.com.au",
         "price": {
-          "amount": 427,
+          "amount": 283,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:13.559Z",
+        "observedAt": "2026-11-29T14:22:24.354Z",
         "askHistory": [
           {
             "price": {
@@ -1094,6 +1911,142 @@
               "currency": "USD"
             },
             "date": "2026-10-25T02:01:42.633Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 428,
+              "currency": "USD"
+            },
+            "date": "2026-10-26T11:00:15.954Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 427,
+              "currency": "USD"
+            },
+            "date": "2026-10-27T11:00:19.102Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 426,
+              "currency": "USD"
+            },
+            "date": "2026-11-02T12:00:16.216Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 417,
+              "currency": "USD"
+            },
+            "date": "2026-11-06T12:00:16.660Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 419,
+              "currency": "USD"
+            },
+            "date": "2026-11-09T12:00:15.129Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 420,
+              "currency": "USD"
+            },
+            "date": "2026-11-10T12:00:18.150Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 417,
+              "currency": "USD"
+            },
+            "date": "2026-11-11T12:00:17.819Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 415,
+              "currency": "USD"
+            },
+            "date": "2026-11-12T12:00:17.373Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 289,
+              "currency": "USD"
+            },
+            "date": "2026-11-13T12:00:17.138Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 288,
+              "currency": "USD"
+            },
+            "date": "2026-11-14T12:00:15.779Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 287,
+              "currency": "USD"
+            },
+            "date": "2026-11-16T12:00:16.623Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 286,
+              "currency": "USD"
+            },
+            "date": "2026-11-17T12:00:16.902Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 285,
+              "currency": "USD"
+            },
+            "date": "2026-11-19T12:00:15.402Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 281,
+              "currency": "USD"
+            },
+            "date": "2026-11-21T16:00:48.861Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 282,
+              "currency": "USD"
+            },
+            "date": "2026-11-23T12:00:14.585Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 279,
+              "currency": "USD"
+            },
+            "date": "2026-11-25T12:00:18.666Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 283,
+              "currency": "USD"
+            },
+            "date": "2026-11-29T14:22:24.354Z",
             "source": "scrape"
           }
         ]
@@ -1131,10 +2084,10 @@
     "designPreferenceElo": 1059.01,
     "designComparisonCount": 14,
     "price": {
-      "amount": 300,
+      "amount": 375,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:15.726Z",
+    "priceUpdatedAt": "2026-11-29T14:22:26.474Z",
     "priceHistory": [
       {
         "price": {
@@ -1151,6 +2104,14 @@
         },
         "date": "2026-10-10T15:55:33.901Z",
         "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 375,
+          "currency": "USD"
+        },
+        "date": "2026-10-30T11:00:15.767Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -1163,11 +2124,11 @@
         "url": "https://spinnaker-watches.com/products/hull-arctic-blue-sp-5088-02",
         "retailer": "spinnaker-watches.com",
         "price": {
-          "amount": 300,
+          "amount": 375,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:14.350Z",
+        "observedAt": "2026-11-29T14:22:24.968Z",
         "askHistory": [
           {
             "price": {
@@ -1182,6 +2143,14 @@
               "currency": "USD"
             },
             "date": "2026-10-10T15:55:32.855Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 375,
+              "currency": "USD"
+            },
+            "date": "2026-10-30T11:00:14.116Z",
             "source": "scrape"
           }
         ]
@@ -1218,7 +2187,7 @@
       "amount": 1999,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:16.468Z",
+    "priceUpdatedAt": "2026-11-29T14:22:27.117Z",
     "qualityFlags": {
       "microAdjustClasp": true,
       "braceletIncluded": true
@@ -1232,7 +2201,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:15.726Z"
+        "observedAt": "2026-11-29T14:22:26.474Z"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0387/4989/files/5A_v2.jpg?v=1761230249",
@@ -1285,7 +2254,7 @@
           "currency": "GBP"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:16.468Z"
+        "observedAt": "2026-11-29T14:22:27.119Z"
       }
     ],
     "imageUrl": "https://williamwoodwatches.com/cdn/shop/files/Triumph_Red_Orange_Strap_Front.png?v=1757633137&width=1920",
@@ -1333,11 +2302,28 @@
         "url": "https://williamwoodwatches.com/en-us/products/theredwatch",
         "retailer": "williamwoodwatches.com",
         "price": {
-          "amount": 820,
+          "amount": 920,
           "currency": "GBP"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:17.278Z"
+        "observedAt": "2026-11-29T14:22:28.552Z",
+        "askHistory": [
+          {
+            "price": {
+              "amount": 820,
+              "currency": "GBP"
+            },
+            "date": "2026-11-16T12:00:19.431Z"
+          },
+          {
+            "price": {
+              "amount": 920,
+              "currency": "GBP"
+            },
+            "date": "2026-11-17T12:00:19.607Z",
+            "source": "scrape"
+          }
+        ]
       }
     ],
     "imageUrl": "https://williamwoodwatches.com/cdn/shop/files/ValiantRedFront-min_829eda8d-346b-4965-9158-572fdffac07a.png?v=1683571549&width=1920",
@@ -1390,7 +2376,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:17.876Z"
+        "observedAt": "2026-11-29T14:22:29.353Z"
       }
     ],
     "imageUrl": "https://cdn.baltic-watches.com/f/73554/2657x3543/7e7a1975c8/heure-du-monde-closeup-face-oeil-de-tigre.jpg?width=1920",
@@ -1443,7 +2429,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:18.350Z"
+        "observedAt": "2026-11-29T14:22:31.261Z"
       }
     ],
     "imageUrl": "https://cdn.baltic-watches.com/f/73554/2000x2000/0e9f21ce7e/tricompax-panda-zoom.jpg?width=1080",
@@ -1526,7 +2512,7 @@
       "amount": 850,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:21.434Z",
+    "priceUpdatedAt": "2026-11-29T14:22:38.715Z",
     "qualityFlags": {
       "arLayers": 1,
       "sapphireBezelInsert": false,
@@ -1543,7 +2529,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:19.158Z"
+        "observedAt": "2026-11-29T14:22:33.826Z"
       },
       {
         "url": "https://www.reddit.com/r/Watchexchange/comments/1wdmhkr/wts_tissot_gentleman_38mm_in_green/",
@@ -1604,7 +2590,7 @@
           "currency": "CHF"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:21.436Z"
+        "observedAt": "2026-11-29T14:22:38.715Z"
       }
     ],
     "imageUrl": "https://arlingtonwatchworks.com/cdn/shop/files/DSC_0032_49565026-2e97-41fb-a808-9b054d843753.jpg",
@@ -1637,7 +2623,7 @@
       "amount": 899,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:22.995Z",
+    "priceUpdatedAt": "2026-11-29T14:22:40.794Z",
     "priceHistory": [
       {
         "price": {
@@ -1663,7 +2649,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:22.501Z"
+        "observedAt": "2026-11-29T14:22:40.095Z"
       }
     ],
     "imageUrl": "https://cdn.prod.website-files.com/6702f7eacc80ac9600304e88/6a1dfac56ed6f4debed17892_TWC_TouringGMT2_Lefty_3c9a4875-adfe-495b-9316-a2a1eba0c736.avif",
@@ -1713,7 +2699,7 @@
           "currency": "CHF"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:22.995Z"
+        "observedAt": "2026-11-29T14:22:40.794Z"
       }
     ],
     "imageUrl": "https://albishorn-watches.ch/content/4b12aa5b51d6e6cb57ca0e34dcb800e1/alb-maxigraph-face-rouge.png",
@@ -1749,7 +2735,7 @@
       "amount": 445,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:24.493Z",
+    "priceUpdatedAt": "2026-11-29T14:22:43.001Z",
     "priceHistory": [
       {
         "price": {
@@ -1807,7 +2793,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:24.235Z",
+        "observedAt": "2026-11-29T14:22:42.482Z",
         "askHistory": [
           {
             "price": {
@@ -1871,7 +2857,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:24.493Z"
+        "observedAt": "2026-11-29T14:22:43.001Z"
       }
     ],
     "imageUrl": "https://outoforderwatches.com/cdn/shop/files/ooo_forma_Aurum_Noir_Frontale_-_out_of_order.png?v=1781192482&width=1920",
@@ -1906,7 +2892,7 @@
       "amount": 445,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:25.503Z",
+    "priceUpdatedAt": "2026-11-29T14:22:44.153Z",
     "priceHistory": [
       {
         "price": {
@@ -1950,7 +2936,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:25.406Z",
+        "observedAt": "2026-11-29T14:22:43.930Z",
         "askHistory": [
           {
             "price": {
@@ -1999,7 +2985,7 @@
       "amount": 495,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:26.335Z",
+    "priceUpdatedAt": "2026-11-29T14:22:44.743Z",
     "qualityFlags": {
       "braceletIncluded": false
     },
@@ -2012,7 +2998,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:25.503Z"
+        "observedAt": "2026-11-29T14:22:44.153Z"
       }
     ],
     "imageUrl": "https://depancel.com/cdn/shop/files/allure-mono-eye-green-face-rubber.jpg?v=1775722343&width=1024",
@@ -2093,7 +3079,7 @@
       "amount": 2490,
       "currency": "EUR"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:28.103Z",
+    "priceUpdatedAt": "2026-11-29T14:22:46.217Z",
     "qualityFlags": {
       "sapphireBezelInsert": false,
       "microAdjustClasp": false,
@@ -2108,7 +3094,7 @@
           "amount": 2490,
           "currency": "EUR"
         },
-        "observedAt": "2026-10-25T11:00:27.167Z"
+        "observedAt": "2026-11-29T14:22:45.260Z"
       }
     ],
     "imageUrl": "https://awakewatches.com/cdn/shop/files/SonMai2-JURASSICWATCHgreenWebproduit.jpg?v=1744735759&width=1920",
@@ -2143,7 +3129,7 @@
       "amount": 2095,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:28.677Z",
+    "priceUpdatedAt": "2026-11-29T14:22:46.717Z",
     "qualityFlags": {
       "arLayers": 7,
       "sapphireBezelInsert": false,
@@ -2158,7 +3144,8 @@
           "amount": 2095,
           "currency": "USD"
         },
-        "observedAt": "2026-10-25T11:00:28.104Z"
+        "condition": "new",
+        "observedAt": "2026-11-29T14:22:46.218Z"
       }
     ],
     "imageUrl": "https://usd.farer.com/cdn/shop/files/VOLANTE-RUBBER_0ecde3e2-0b1a-46f3-b31a-65005f9833b8.png?v=1782478304&width=2048",
@@ -2191,10 +3178,28 @@
     "designPreferenceElo": 1095.76,
     "designComparisonCount": 14,
     "price": {
-      "amount": 800,
+      "amount": 850,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:30.339Z",
+    "priceUpdatedAt": "2026-11-29T14:22:48.241Z",
+    "priceHistory": [
+      {
+        "price": {
+          "amount": 800,
+          "currency": "USD"
+        },
+        "date": "2026-11-12T12:00:35.673Z",
+        "source": "manual"
+      },
+      {
+        "price": {
+          "amount": 850,
+          "currency": "USD"
+        },
+        "date": "2026-11-13T12:00:35.809Z",
+        "source": "scrape"
+      }
+    ],
     "qualityFlags": {
       "regulatedPositions": 3,
       "accuracySpecSpd": 15,
@@ -2205,11 +3210,28 @@
         "url": "https://underd0g.com/products/01mcbr",
         "retailer": "underd0g.com",
         "price": {
-          "amount": 800,
+          "amount": 850,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:28.677Z"
+        "observedAt": "2026-11-29T14:22:46.717Z",
+        "askHistory": [
+          {
+            "price": {
+              "amount": 800,
+              "currency": "USD"
+            },
+            "date": "2026-11-12T12:00:33.997Z"
+          },
+          {
+            "price": {
+              "amount": 850,
+              "currency": "USD"
+            },
+            "date": "2026-11-13T12:00:34.335Z",
+            "source": "scrape"
+          }
+        ]
       },
       {
         "url": "https://www.chrono24.com/studiounderd0g/us-based-watch-brand-new-unworn---mint-ch0c-chip-gen3--id48439601.htm",
@@ -2268,7 +3290,7 @@
       "amount": 889,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:30.588Z",
+    "priceUpdatedAt": "2026-11-29T14:22:48.555Z",
     "qualityFlags": {
       "accuracySpecSpd": 30,
       "microAdjustClasp": true,
@@ -2283,7 +3305,7 @@
           "amount": 889,
           "currency": "USD"
         },
-        "observedAt": "2026-10-25T11:00:30.340Z"
+        "observedAt": "2026-11-29T14:22:48.260Z"
       }
     ],
     "imageUrl": "https://static.wixstatic.com/media/0820ab_9ab36cb39a6e4065ac6b673f9b1d2f60~mv2.png/v1/fill/w_996,h_996,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/0820ab_9ab36cb39a6e4065ac6b673f9b1d2f60~mv2.png",
@@ -2317,7 +3339,7 @@
       "amount": 589,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:31.584Z",
+    "priceUpdatedAt": "2026-11-29T14:22:49.233Z",
     "qualityFlags": {
       "quickRelease": true,
       "braceletIncluded": false
@@ -2331,7 +3353,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:30.589Z"
+        "observedAt": "2026-11-29T14:22:48.556Z"
       }
     ],
     "imageUrl": "https://olto-8.com/cdn/shop/files/20251212-113438_1024x1024.jpg?v=1771142927",
@@ -2364,7 +3386,7 @@
       "amount": 1495,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:32.193Z",
+    "priceUpdatedAt": "2026-11-29T14:22:49.665Z",
     "qualityFlags": {
       "sapphireBezelInsert": false,
       "braceletIncluded": false
@@ -2378,7 +3400,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:31.585Z"
+        "observedAt": "2026-11-29T14:22:49.233Z"
       }
     ],
     "imageUrl": "https://us.venezianico.com/cdn/shop/files/1_3b6e106b-fea3-4ff9-9408-e43fb5494aee.png?v=1744730988",
@@ -2427,7 +3449,7 @@
           "currency": "JPY"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:32.194Z"
+        "observedAt": "2026-11-29T14:22:49.666Z"
       }
     ],
     "imageUrl": "https://en.knot-designs.com/cdn/shop/files/ATC-40SVJRBL-R_01.webp?v=1779845955&width=1920",
@@ -2515,7 +3537,7 @@
       "amount": 1850,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:34.422Z",
+    "priceUpdatedAt": "2026-11-29T14:22:52.198Z",
     "priceHistory": [
       {
         "price": {
@@ -2557,7 +3579,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:33.668Z"
+        "observedAt": "2026-11-29T14:22:51.418Z"
       }
     ],
     "imageUrl": "https://serica-watches.com/cdn/shop/files/5303-white-3h-packshot-01.jpg?v=1754553586&width=1920",
@@ -2593,7 +3615,7 @@
       "amount": 2850,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:35.581Z",
+    "priceUpdatedAt": "2026-11-29T14:22:53.003Z",
     "priceHistory": [
       {
         "price": {
@@ -2628,7 +3650,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:34.422Z"
+        "observedAt": "2026-11-29T14:22:52.199Z"
       }
     ],
     "imageUrl": "https://straum.co/cdn/shop/files/WATCH-JANMAYEN-CPL-02-TI5-AURORASKY-39-RUBBER-BLACK.webp?v=1775045210&width=1434",
@@ -2662,7 +3684,7 @@
       "amount": 335,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:36.096Z",
+    "priceUpdatedAt": "2026-11-29T14:22:53.479Z",
     "priceHistory": [
       {
         "price": {
@@ -2693,7 +3715,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:35.581Z"
+        "observedAt": "2026-11-29T14:22:53.003Z"
       }
     ],
     "imageUrl": "https://image6.photobiz.com/8933/15_20251201091128_11126879_xlarge.png",
@@ -2725,7 +3747,7 @@
       "amount": 600,
       "currency": "EUR"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:36.650Z",
+    "priceUpdatedAt": "2026-11-29T14:22:54.261Z",
     "priceHistory": [
       {
         "price": {
@@ -2760,7 +3782,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:36.096Z"
+        "observedAt": "2026-11-29T14:22:53.479Z"
       }
     ],
     "imageUrl": "https://cdn.baltic-watches.com/f/73554/2433x3041/57b5a3a3fe/hermetique-tourer-green-2.jpg?width=1920",
@@ -2795,7 +3817,7 @@
       "amount": 1150,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:37.063Z",
+    "priceUpdatedAt": "2026-11-29T14:22:54.701Z",
     "qualityFlags": {
       "sapphireBezelInsert": false,
       "braceletIncluded": true
@@ -2809,7 +3831,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:36.650Z"
+        "observedAt": "2026-11-29T14:22:54.283Z"
       }
     ],
     "imageUrl": "https://us.venezianico.com/cdn/shop/files/NereideGMT39BLU.png?v=1775137685",
@@ -2845,7 +3867,7 @@
       "amount": 310,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:37.888Z",
+    "priceUpdatedAt": "2026-11-29T14:22:55.188Z",
     "priceHistory": [
       {
         "price": {
@@ -2881,7 +3903,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:37.063Z",
+        "observedAt": "2026-11-29T14:22:54.701Z",
         "askHistory": [
           {
             "price": {
@@ -2936,7 +3958,7 @@
       "amount": 847,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:38.784Z",
+    "priceUpdatedAt": "2026-11-29T14:22:55.949Z",
     "priceHistory": [
       {
         "price": {
@@ -2960,7 +3982,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:37.888Z"
+        "observedAt": "2026-11-29T14:22:55.188Z"
       }
     ],
     "imageUrl": "https://henryarcher.com/cdn/shop/files/Tidevand-Kosmos_00004_1024x1024.jpg?v=1748961942",
@@ -2998,7 +4020,7 @@
       "amount": 469,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:39.264Z",
+    "priceUpdatedAt": "2026-11-29T14:22:56.473Z",
     "priceHistory": [
       {
         "price": {
@@ -3022,7 +4044,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:38.784Z"
+        "observedAt": "2026-11-29T14:22:55.960Z"
       }
     ],
     "imageUrl": "https://www.boldrsupply.co/cdn/shop/files/SafariBanff_1024x1024.jpg?v=1733718957",
@@ -3057,7 +4079,7 @@
       "amount": 490,
       "currency": "EUR"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:42.422Z",
+    "priceUpdatedAt": "2026-11-29T14:22:59.393Z",
     "priceHistory": [
       {
         "price": {
@@ -3082,7 +4104,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:39.264Z"
+        "observedAt": "2026-11-29T14:22:56.473Z"
       }
     ],
     "imageUrl": "https://leforbansecuritemer.com/wp-content/themes/leforban/img/v2/products/malouine/PACKSHOTS_COMMANDE_MALOUINE_BLEUE_2.webp",
@@ -3116,10 +4138,10 @@
     "designPreferenceElo": 985.28,
     "designComparisonCount": 15,
     "price": {
-      "amount": 639,
+      "amount": 624,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:43.433Z",
+    "priceUpdatedAt": "2026-11-29T14:23:00.968Z",
     "priceHistory": [
       {
         "price": {
@@ -3144,6 +4166,166 @@
         },
         "date": "2026-10-10T15:39:35.103Z",
         "source": "manual"
+      },
+      {
+        "price": {
+          "amount": 636,
+          "currency": "USD"
+        },
+        "date": "2026-10-27T11:00:55.934Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 635,
+          "currency": "USD"
+        },
+        "date": "2026-10-28T11:01:00.537Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 639,
+          "currency": "USD"
+        },
+        "date": "2026-10-30T11:00:45.319Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 636,
+          "currency": "USD"
+        },
+        "date": "2026-10-31T11:00:45.542Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 637,
+          "currency": "USD"
+        },
+        "date": "2026-11-01T12:00:53.650Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 639,
+          "currency": "USD"
+        },
+        "date": "2026-11-02T12:00:57.955Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 637,
+          "currency": "USD"
+        },
+        "date": "2026-11-06T12:00:43.887Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 636,
+          "currency": "USD"
+        },
+        "date": "2026-11-07T12:00:51.600Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 638,
+          "currency": "USD"
+        },
+        "date": "2026-11-09T12:00:45.625Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 640,
+          "currency": "USD"
+        },
+        "date": "2026-11-10T12:00:50.737Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 635,
+          "currency": "USD"
+        },
+        "date": "2026-11-11T12:00:48.687Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 633,
+          "currency": "USD"
+        },
+        "date": "2026-11-12T12:00:48.386Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 630,
+          "currency": "USD"
+        },
+        "date": "2026-11-13T12:00:48.232Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 629,
+          "currency": "USD"
+        },
+        "date": "2026-11-14T12:00:41.672Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 628,
+          "currency": "USD"
+        },
+        "date": "2026-11-16T12:00:48.998Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 627,
+          "currency": "USD"
+        },
+        "date": "2026-11-17T12:00:44.777Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 626,
+          "currency": "USD"
+        },
+        "date": "2026-11-18T12:00:45.183Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 628,
+          "currency": "USD"
+        },
+        "date": "2026-11-19T12:00:50.084Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 626,
+          "currency": "USD"
+        },
+        "date": "2026-11-21T16:01:32.416Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 624,
+          "currency": "USD"
+        },
+        "date": "2026-11-24T12:00:45.531Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -3154,11 +4336,11 @@
         "url": "https://nagawatches.com/collections/granturismo-chronograph-39/products/naga-granturismo-chronograph-39-amalfi",
         "retailer": "nagawatches.com",
         "price": {
-          "amount": 639,
+          "amount": 624,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:42.422Z",
+        "observedAt": "2026-11-29T14:22:59.394Z",
         "askHistory": [
           {
             "price": {
@@ -3174,6 +4356,166 @@
             },
             "date": "2026-10-10",
             "source": "manual"
+          },
+          {
+            "price": {
+              "amount": 636,
+              "currency": "USD"
+            },
+            "date": "2026-10-27T11:00:54.823Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 635,
+              "currency": "USD"
+            },
+            "date": "2026-10-28T11:00:58.794Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 639,
+              "currency": "USD"
+            },
+            "date": "2026-10-30T11:00:44.162Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 636,
+              "currency": "USD"
+            },
+            "date": "2026-10-31T11:00:44.337Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 637,
+              "currency": "USD"
+            },
+            "date": "2026-11-01T12:00:52.524Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 639,
+              "currency": "USD"
+            },
+            "date": "2026-11-02T12:00:56.870Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 637,
+              "currency": "USD"
+            },
+            "date": "2026-11-06T12:00:42.920Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 636,
+              "currency": "USD"
+            },
+            "date": "2026-11-07T12:00:50.756Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 638,
+              "currency": "USD"
+            },
+            "date": "2026-11-09T12:00:44.718Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 640,
+              "currency": "USD"
+            },
+            "date": "2026-11-10T12:00:49.286Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 635,
+              "currency": "USD"
+            },
+            "date": "2026-11-11T12:00:47.679Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 633,
+              "currency": "USD"
+            },
+            "date": "2026-11-12T12:00:47.394Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 630,
+              "currency": "USD"
+            },
+            "date": "2026-11-13T12:00:47.068Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 629,
+              "currency": "USD"
+            },
+            "date": "2026-11-14T12:00:40.789Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 628,
+              "currency": "USD"
+            },
+            "date": "2026-11-16T12:00:48.090Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 627,
+              "currency": "USD"
+            },
+            "date": "2026-11-17T12:00:43.739Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 626,
+              "currency": "USD"
+            },
+            "date": "2026-11-18T12:00:44.176Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 628,
+              "currency": "USD"
+            },
+            "date": "2026-11-19T12:00:48.881Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 626,
+              "currency": "USD"
+            },
+            "date": "2026-11-21T16:01:31.398Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 624,
+              "currency": "USD"
+            },
+            "date": "2026-11-24T12:00:44.713Z",
+            "source": "scrape"
           }
         ]
       }
@@ -3211,7 +4553,7 @@
       "amount": 499,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:44.465Z",
+    "priceUpdatedAt": "2026-11-29T14:23:02.641Z",
     "priceHistory": [
       {
         "price": {
@@ -3234,7 +4576,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:43.434Z"
+        "observedAt": "2026-11-29T14:23:00.968Z"
       }
     ],
     "imageUrl": "https://av86.com/cdn/shop/files/1956-Marine_Steel_BlueFade_003906-862404_Dark_Grey_Vintage_Leather.png?v=1773060578&width=1920",
@@ -3269,10 +4611,10 @@
     "designPreferenceElo": 942.51,
     "designComparisonCount": 14,
     "price": {
-      "amount": 425,
+      "amount": 339,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:45.776Z",
+    "priceUpdatedAt": "2026-11-29T14:23:03.852Z",
     "priceHistory": [
       {
         "price": {
@@ -3281,6 +4623,14 @@
         },
         "date": "2026-09-05T15:45:50.562Z",
         "source": "manual"
+      },
+      {
+        "price": {
+          "amount": 339,
+          "currency": "USD"
+        },
+        "date": "2026-11-09T12:00:48.462Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -3292,11 +4642,28 @@
         "url": "https://spinnaker-watches.com/products/croft-mid-size-automatic-dolphin-project-limited-edition-dolphin-cave-sp-5177-22",
         "retailer": "spinnaker-watches.com",
         "price": {
-          "amount": 425,
+          "amount": 339,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:44.465Z"
+        "observedAt": "2026-11-29T14:23:02.642Z",
+        "askHistory": [
+          {
+            "price": {
+              "amount": 425,
+              "currency": "USD"
+            },
+            "date": "2026-11-08T12:00:45.598Z"
+          },
+          {
+            "price": {
+              "amount": 339,
+              "currency": "USD"
+            },
+            "date": "2026-11-09T12:00:47.568Z",
+            "source": "scrape"
+          }
+        ]
       }
     ],
     "imageUrl": "https://spinnaker-watches.com/cdn/shop/files/SP-5177-22-Q.png?v=1782209285&width=2000",
@@ -3331,10 +4698,10 @@
     "designPreferenceElo": 1019.31,
     "designComparisonCount": 15,
     "price": {
-      "amount": 399,
+      "amount": 329,
       "currency": "GBP"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:46.604Z",
+    "priceUpdatedAt": "2026-11-29T14:23:04.859Z",
     "priceHistory": [
       {
         "price": {
@@ -3343,6 +4710,22 @@
         },
         "date": "2026-09-05T17:11:17.067Z",
         "source": "manual"
+      },
+      {
+        "price": {
+          "amount": 499,
+          "currency": "GBP"
+        },
+        "date": "2026-10-28T11:01:03.634Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 329,
+          "currency": "GBP"
+        },
+        "date": "2026-11-23T12:00:48.077Z",
+        "source": "scrape"
       }
     ],
     "links": [
@@ -3350,11 +4733,36 @@
         "url": "https://www.marloewatchcompany.com/products/sceptre-s2-reactor?variant=56669069771134",
         "retailer": "marloewatchcompany.com",
         "price": {
-          "amount": 399,
+          "amount": 329,
           "currency": "GBP"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:45.776Z"
+        "observedAt": "2026-11-29T14:23:03.852Z",
+        "askHistory": [
+          {
+            "price": {
+              "amount": 399,
+              "currency": "GBP"
+            },
+            "date": "2026-10-27T11:00:58.187Z"
+          },
+          {
+            "price": {
+              "amount": 499,
+              "currency": "GBP"
+            },
+            "date": "2026-10-28T11:01:02.686Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 329,
+              "currency": "GBP"
+            },
+            "date": "2026-11-23T12:00:47.356Z",
+            "source": "scrape"
+          }
+        ]
       }
     ],
     "imageUrl": "https://www.marloewatchcompany.com/cdn/shop/files/SCEPTRE_S2_RUST_SILICONE_BLUE.png",
@@ -3390,7 +4798,7 @@
       "amount": 3900,
       "currency": "EUR"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:46.769Z",
+    "priceUpdatedAt": "2026-11-29T14:23:05.227Z",
     "priceHistory": [
       {
         "price": {
@@ -3418,7 +4826,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:46.604Z",
+        "observedAt": "2026-11-29T14:23:04.859Z",
         "askHistory": [
           {
             "price": {
@@ -3472,7 +4880,7 @@
       "amount": 549,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:47.269Z",
+    "priceUpdatedAt": "2026-11-29T14:23:05.563Z",
     "priceHistory": [
       {
         "price": {
@@ -3492,7 +4900,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:46.769Z"
+        "observedAt": "2026-11-29T14:23:05.227Z"
       }
     ],
     "imageUrl": "https://zeloswatches.com/cdn/shop/files/2A_V6_1024x.jpg?v=1754486312",
@@ -3530,7 +4938,7 @@
       "amount": 12000,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:47.539Z",
+    "priceUpdatedAt": "2026-11-29T14:23:06.046Z",
     "priceHistory": [
       {
         "price": {
@@ -3555,7 +4963,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:47.269Z"
+        "observedAt": "2026-11-29T14:23:05.564Z"
       }
     ],
     "imageUrl": "https://media.rolex.com/image/upload/q_auto/f_auto/t_v7-cover-majesty-landscape/c_limit,w_1920/v1/a677b2c664f6/catalogue/2026/upright-c/m126710blnr-0002",
@@ -3584,7 +4992,6 @@
     "status": "wishlist",
     "wishlistTier": "shortlist",
     "scoringCategory": "diver",
-    "finalist": true,
     "designUniqueness": 4,
     "designPreferenceElo": 1077.86,
     "designComparisonCount": 15,
@@ -3592,7 +4999,7 @@
       "amount": 655,
       "currency": "EUR"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:48.100Z",
+    "priceUpdatedAt": "2026-11-29T14:23:06.833Z",
     "priceHistory": [
       {
         "price": {
@@ -3620,7 +5027,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:47.539Z"
+        "observedAt": "2026-11-29T14:23:06.054Z"
       }
     ],
     "imageUrl": "https://cdn.baltic-watches.com/f/73554/774x967/a1fb5a70cd/aquascaphe-mk2-37-blue-face.png?width=1200",
@@ -3654,10 +5061,10 @@
     "designPreferenceElo": 1015.19,
     "designComparisonCount": 14,
     "price": {
-      "amount": 822,
+      "amount": 802,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:48.556Z",
+    "priceUpdatedAt": "2026-11-29T14:23:07.249Z",
     "priceHistory": [
       {
         "price": {
@@ -3674,6 +5081,166 @@
         },
         "date": "2026-10-10T15:56:00.954Z",
         "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 818,
+          "currency": "USD"
+        },
+        "date": "2026-10-27T11:01:01.914Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 817,
+          "currency": "USD"
+        },
+        "date": "2026-10-28T11:01:06.846Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 822,
+          "currency": "USD"
+        },
+        "date": "2026-10-30T11:00:53.790Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 819,
+          "currency": "USD"
+        },
+        "date": "2026-10-31T11:00:50.450Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 822,
+          "currency": "USD"
+        },
+        "date": "2026-11-02T12:01:04.014Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 820,
+          "currency": "USD"
+        },
+        "date": "2026-11-06T12:00:49.517Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 818,
+          "currency": "USD"
+        },
+        "date": "2026-11-07T12:00:57.707Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 822,
+          "currency": "USD"
+        },
+        "date": "2026-11-09T12:00:50.992Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 824,
+          "currency": "USD"
+        },
+        "date": "2026-11-10T12:00:56.343Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 818,
+          "currency": "USD"
+        },
+        "date": "2026-11-11T12:00:54.918Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 815,
+          "currency": "USD"
+        },
+        "date": "2026-11-12T12:00:54.520Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 811,
+          "currency": "USD"
+        },
+        "date": "2026-11-13T12:00:54.267Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 809,
+          "currency": "USD"
+        },
+        "date": "2026-11-14T12:00:47.069Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 808,
+          "currency": "USD"
+        },
+        "date": "2026-11-16T12:00:55.447Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 807,
+          "currency": "USD"
+        },
+        "date": "2026-11-17T12:00:49.406Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 805,
+          "currency": "USD"
+        },
+        "date": "2026-11-18T12:00:50.969Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 808,
+          "currency": "USD"
+        },
+        "date": "2026-11-19T12:00:56.786Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 805,
+          "currency": "USD"
+        },
+        "date": "2026-11-21T16:01:38.332Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 803,
+          "currency": "USD"
+        },
+        "date": "2026-11-24T12:00:50.208Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 802,
+          "currency": "USD"
+        },
+        "date": "2026-11-29T14:23:07.249Z",
+        "source": "scrape"
       }
     ],
     "targetPrice": {
@@ -3689,11 +5256,11 @@
         "url": "https://www.maenwatches.com/en-us/collections/hudson-38-mk5",
         "retailer": "maenwatches.com",
         "price": {
-          "amount": 822,
+          "amount": 802,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:48.100Z",
+        "observedAt": "2026-11-29T14:23:06.833Z",
         "askHistory": [
           {
             "price": {
@@ -3708,6 +5275,166 @@
               "currency": "USD"
             },
             "date": "2026-10-10T15:56:00.556Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 818,
+              "currency": "USD"
+            },
+            "date": "2026-10-27T11:01:01.420Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 817,
+              "currency": "USD"
+            },
+            "date": "2026-10-28T11:01:06.369Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 822,
+              "currency": "USD"
+            },
+            "date": "2026-10-30T11:00:53.307Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 819,
+              "currency": "USD"
+            },
+            "date": "2026-10-31T11:00:50.047Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 822,
+              "currency": "USD"
+            },
+            "date": "2026-11-02T12:01:03.604Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 820,
+              "currency": "USD"
+            },
+            "date": "2026-11-06T12:00:48.958Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 818,
+              "currency": "USD"
+            },
+            "date": "2026-11-07T12:00:57.252Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 822,
+              "currency": "USD"
+            },
+            "date": "2026-11-09T12:00:50.564Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 824,
+              "currency": "USD"
+            },
+            "date": "2026-11-10T12:00:55.853Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 818,
+              "currency": "USD"
+            },
+            "date": "2026-11-11T12:00:54.506Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 815,
+              "currency": "USD"
+            },
+            "date": "2026-11-12T12:00:54.087Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 811,
+              "currency": "USD"
+            },
+            "date": "2026-11-13T12:00:53.819Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 809,
+              "currency": "USD"
+            },
+            "date": "2026-11-14T12:00:46.703Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 808,
+              "currency": "USD"
+            },
+            "date": "2026-11-16T12:00:55.027Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 807,
+              "currency": "USD"
+            },
+            "date": "2026-11-17T12:00:49.093Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 805,
+              "currency": "USD"
+            },
+            "date": "2026-11-18T12:00:50.584Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 808,
+              "currency": "USD"
+            },
+            "date": "2026-11-19T12:00:56.274Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 805,
+              "currency": "USD"
+            },
+            "date": "2026-11-21T16:01:37.840Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 803,
+              "currency": "USD"
+            },
+            "date": "2026-11-24T12:00:49.785Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 802,
+              "currency": "USD"
+            },
+            "date": "2026-11-29T14:23:06.833Z",
             "source": "scrape"
           }
         ]
@@ -3741,10 +5468,10 @@
     "designPreferenceElo": 1044.11,
     "designComparisonCount": 15,
     "price": {
-      "amount": 869,
+      "amount": 674,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T14:42:43.337Z",
+    "priceUpdatedAt": "2026-11-29T14:23:07.909Z",
     "priceHistory": [
       {
         "price": {
@@ -3761,6 +5488,22 @@
         },
         "date": "2026-10-25T14:42:43.337Z",
         "source": "manual"
+      },
+      {
+        "price": {
+          "amount": 749,
+          "currency": "USD"
+        },
+        "date": "2026-10-26T11:00:56.169Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 674,
+          "currency": "USD"
+        },
+        "date": "2026-11-25T12:01:00.729Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -3774,11 +5517,11 @@
         "url": "https://www.vaerwatches.com/products/d5-pacific-anacapa-usa-auto-39mm?_pos=3&_fid=43cb5bb16&_ss=c&variant=41255018496134",
         "retailer": "vaerwatches.com",
         "price": {
-          "amount": 869,
+          "amount": 674,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T14:42:43.337Z",
+        "observedAt": "2026-11-29T14:23:07.249Z",
         "askHistory": [
           {
             "price": {
@@ -3794,6 +5537,22 @@
             },
             "date": "2026-10-25T14:42:43.337Z",
             "source": "manual"
+          },
+          {
+            "price": {
+              "amount": 749,
+              "currency": "USD"
+            },
+            "date": "2026-10-26T11:00:55.487Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 674,
+              "currency": "USD"
+            },
+            "date": "2026-11-25T12:01:00.164Z",
+            "source": "scrape"
           }
         ]
       }
@@ -3832,7 +5591,7 @@
       "amount": 1149,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:49.814Z",
+    "priceUpdatedAt": "2026-11-29T14:23:08.778Z",
     "priceHistory": [
       {
         "price": {
@@ -3859,7 +5618,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:49.247Z"
+        "observedAt": "2026-11-29T14:23:07.909Z"
       }
     ],
     "imageUrl": "https://jackmasonbrand.com/cdn/shop/files/JM-D303-105-1_7-Link.png?v=1759335047",
@@ -3894,10 +5653,10 @@
     "designPreferenceElo": 1019.61,
     "designComparisonCount": 14,
     "price": {
-      "amount": 729,
+      "amount": 656,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:50.347Z",
+    "priceUpdatedAt": "2026-11-29T14:23:09.235Z",
     "priceHistory": [
       {
         "price": {
@@ -3906,6 +5665,14 @@
         },
         "date": "2026-09-09T01:23:47.479Z",
         "source": "manual"
+      },
+      {
+        "price": {
+          "amount": 656,
+          "currency": "USD"
+        },
+        "date": "2026-11-25T12:01:01.806Z",
+        "source": "scrape"
       }
     ],
     "targetPrice": {
@@ -3922,11 +5689,28 @@
         "url": "https://www.vaerwatches.com/products/d5-meridian-usa-diver",
         "retailer": "vaerwatches.com",
         "price": {
-          "amount": 729,
+          "amount": 656,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:49.814Z"
+        "observedAt": "2026-11-29T14:23:08.778Z",
+        "askHistory": [
+          {
+            "price": {
+              "amount": 729,
+              "currency": "USD"
+            },
+            "date": "2026-11-24T12:00:51.202Z"
+          },
+          {
+            "price": {
+              "amount": 656,
+              "currency": "USD"
+            },
+            "date": "2026-11-25T12:01:01.301Z",
+            "source": "scrape"
+          }
+        ]
       }
     ],
     "imageUrl": "https://www.vaerwatches.com/cdn/shop/files/D5-2025-QR-BR-393.jpg?v=1756249179&width=480",
@@ -3964,7 +5748,7 @@
       "amount": 1575,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:50.897Z",
+    "priceUpdatedAt": "2026-11-29T14:23:09.747Z",
     "priceHistory": [
       {
         "price": {
@@ -3990,7 +5774,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:50.347Z"
+        "observedAt": "2026-11-29T14:23:09.235Z"
       }
     ],
     "imageUrl": "https://usd.farer.com/cdn/shop/files/GREEN-SUEDE-grey.png?v=1779798861",
@@ -4026,10 +5810,10 @@
     "designPreferenceElo": 1163.4,
     "designComparisonCount": 14,
     "price": {
-      "amount": 995,
+      "amount": 1100,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:52.622Z",
+    "priceUpdatedAt": "2026-11-29T14:23:10.556Z",
     "priceHistory": [
       {
         "price": {
@@ -4046,6 +5830,14 @@
         },
         "date": "2026-10-10T15:37:57.751Z",
         "source": "manual"
+      },
+      {
+        "price": {
+          "amount": 1100,
+          "currency": "USD"
+        },
+        "date": "2026-11-29T14:23:10.556Z",
+        "source": "scrape"
       }
     ],
     "links": [
@@ -4053,11 +5845,11 @@
         "url": "https://us.mrjoneswatches.com/products/the-silent-thief?variant=41973254619329",
         "retailer": "us.mrjoneswatches.com",
         "price": {
-          "amount": 995,
+          "amount": 1100,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:50.898Z",
+        "observedAt": "2026-11-29T14:23:09.803Z",
         "askHistory": [
           {
             "price": {
@@ -4073,6 +5865,14 @@
             },
             "date": "2026-10-10",
             "source": "manual"
+          },
+          {
+            "price": {
+              "amount": 1100,
+              "currency": "USD"
+            },
+            "date": "2026-11-29T14:23:09.803Z",
+            "source": "scrape"
           }
         ]
       }
@@ -4092,8 +5892,7 @@
     },
     "tags": [],
     "id": "mtvyvp64okbj79",
-    "dateAdded": "2026-09-10T20:15:35.209Z",
-    "finalist": true
+    "dateAdded": "2026-09-10T20:15:35.209Z"
   },
   {
     "brand": "Lima Watch",
@@ -4108,7 +5907,7 @@
       "amount": 350,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:53.096Z",
+    "priceUpdatedAt": "2026-11-29T14:23:11.143Z",
     "priceHistory": [
       {
         "price": {
@@ -4132,7 +5931,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:52.623Z"
+        "observedAt": "2026-11-29T14:23:10.557Z"
       }
     ],
     "imageUrl": "https://us.limawatch.com/cdn/shop/files/GMTTeal_09.jpg?v=1775140818&width=1920",
@@ -4166,7 +5965,7 @@
       "amount": 375,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:53.651Z",
+    "priceUpdatedAt": "2026-11-29T14:23:11.582Z",
     "priceHistory": [
       {
         "price": {
@@ -4189,7 +5988,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:53.096Z"
+        "observedAt": "2026-11-29T14:23:11.144Z"
       }
     ],
     "imageUrl": "https://www.brew-watches.com/cdn/shop/files/BREW_RETROGRAPH_FRONT_TECHNICOLOR_DIAL_-_SD-002_3000x.jpg?v=1771984784",
@@ -4221,10 +6020,10 @@
     "designPreferenceElo": 985.5,
     "designComparisonCount": 14,
     "price": {
-      "amount": 485,
+      "amount": 435,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:54.393Z",
+    "priceUpdatedAt": "2026-11-29T14:23:12.174Z",
     "priceHistory": [
       {
         "price": {
@@ -4233,6 +6032,14 @@
         },
         "date": "2026-09-12T06:30:00.000Z",
         "source": "manual"
+      },
+      {
+        "price": {
+          "amount": 435,
+          "currency": "USD"
+        },
+        "date": "2026-11-29T14:23:12.174Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -4248,11 +6055,28 @@
         "url": "https://www.ferrowatches.com/products/race-master-chronograph-nitro",
         "retailer": "ferrowatches.com",
         "price": {
-          "amount": 485,
+          "amount": 435,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:53.651Z"
+        "observedAt": "2026-11-29T14:23:11.583Z",
+        "askHistory": [
+          {
+            "price": {
+              "amount": 485,
+              "currency": "USD"
+            },
+            "date": "2026-11-25T12:01:04.374Z"
+          },
+          {
+            "price": {
+              "amount": 435,
+              "currency": "USD"
+            },
+            "date": "2026-11-29T14:23:11.583Z",
+            "source": "scrape"
+          }
+        ]
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0742/4487/files/race-master-chronograph-nitro-3105930.webp?v=1766070786",
@@ -4292,7 +6116,7 @@
       "amount": 5760,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:55.786Z",
+    "priceUpdatedAt": "2026-11-29T14:23:12.372Z",
     "priceHistory": [
       {
         "price": {
@@ -4322,7 +6146,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:54.394Z"
+        "observedAt": "2026-11-29T14:23:12.175Z"
       }
     ],
     "imageUrl": "https://cdn.nomos-glashuette.com/img/f=scale-down,w=2560,bg=gray,sf=png/webshop/92/a0/0d/1772010086/0719.GB_Club_Campus_night_sky_1Bn_PR-2026.GB.jpg",
@@ -4364,7 +6188,7 @@
       "amount": 275,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:57.193Z",
+    "priceUpdatedAt": "2026-11-29T14:23:13.153Z",
     "priceHistory": [
       {
         "price": {
@@ -4391,7 +6215,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:55.787Z"
+        "observedAt": "2026-11-29T14:23:12.372Z"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0704/6325/8836/files/ad72034ae635b9134e11489279ae12b3_ed43b6af-8f07-4674-9092-567f7192fc39.jpg?v=1772688846",
@@ -4431,7 +6255,7 @@
       "amount": 1890,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:57.252Z",
+    "priceUpdatedAt": "2026-11-29T14:23:14.714Z",
     "priceHistory": [
       {
         "price": {
@@ -4455,7 +6279,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:57.194Z"
+        "observedAt": "2026-11-29T14:23:13.154Z"
       }
     ],
     "imageUrl": "https://cdn.nomos-glashuette.com/img/f=scale-down,w=2560,sf=png/webshop/92/a0/0d/1772010086/0719.GB_Club_Campus_night_sky_1Bn_PR-2026.GB.jpg",
@@ -4488,10 +6312,10 @@
     "designPreferenceElo": 1021.38,
     "designComparisonCount": 15,
     "price": {
-      "amount": 663,
+      "amount": 518,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:58.383Z",
+    "priceUpdatedAt": "2026-11-29T14:23:15.281Z",
     "priceHistory": [
       {
         "price": {
@@ -4508,6 +6332,166 @@
         },
         "date": "2026-10-10T15:56:08.146Z",
         "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 660,
+          "currency": "USD"
+        },
+        "date": "2026-10-27T11:01:11.080Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 659,
+          "currency": "USD"
+        },
+        "date": "2026-10-28T11:01:17.258Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 663,
+          "currency": "USD"
+        },
+        "date": "2026-10-30T11:01:03.675Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 661,
+          "currency": "USD"
+        },
+        "date": "2026-10-31T11:00:57.766Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 663,
+          "currency": "USD"
+        },
+        "date": "2026-11-02T12:01:12.640Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 661,
+          "currency": "USD"
+        },
+        "date": "2026-11-06T12:00:59.385Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 660,
+          "currency": "USD"
+        },
+        "date": "2026-11-07T12:01:07.862Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 663,
+          "currency": "USD"
+        },
+        "date": "2026-11-09T12:00:59.502Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 664,
+          "currency": "USD"
+        },
+        "date": "2026-11-10T12:01:05.030Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 659,
+          "currency": "USD"
+        },
+        "date": "2026-11-11T12:01:04.536Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 657,
+          "currency": "USD"
+        },
+        "date": "2026-11-12T12:01:04.091Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 654,
+          "currency": "USD"
+        },
+        "date": "2026-11-13T12:01:03.652Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 653,
+          "currency": "USD"
+        },
+        "date": "2026-11-14T12:00:52.703Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 652,
+          "currency": "USD"
+        },
+        "date": "2026-11-16T12:01:04.872Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 651,
+          "currency": "USD"
+        },
+        "date": "2026-11-17T12:00:56.759Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 650,
+          "currency": "USD"
+        },
+        "date": "2026-11-18T12:00:59.856Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 652,
+          "currency": "USD"
+        },
+        "date": "2026-11-19T12:01:05.395Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 649,
+          "currency": "USD"
+        },
+        "date": "2026-11-21T16:01:48.241Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 519,
+          "currency": "USD"
+        },
+        "date": "2026-11-23T12:00:58.820Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 518,
+          "currency": "USD"
+        },
+        "date": "2026-11-24T12:00:58.982Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -4518,11 +6502,11 @@
         "url": "https://viiswatch.com/en/products/flieger-gmt-42-adriatic?variant=56067814490460",
         "retailer": "viiswatch.com",
         "price": {
-          "amount": 663,
+          "amount": 518,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:57.253Z",
+        "observedAt": "2026-11-29T14:23:14.715Z",
         "askHistory": [
           {
             "price": {
@@ -4537,6 +6521,166 @@
               "currency": "USD"
             },
             "date": "2026-10-10T15:56:07.112Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 660,
+              "currency": "USD"
+            },
+            "date": "2026-10-27T11:01:09.891Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 659,
+              "currency": "USD"
+            },
+            "date": "2026-10-28T11:01:16.239Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 663,
+              "currency": "USD"
+            },
+            "date": "2026-10-30T11:01:02.702Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 661,
+              "currency": "USD"
+            },
+            "date": "2026-10-31T11:00:56.689Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 663,
+              "currency": "USD"
+            },
+            "date": "2026-11-02T12:01:11.651Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 661,
+              "currency": "USD"
+            },
+            "date": "2026-11-06T12:00:58.485Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 660,
+              "currency": "USD"
+            },
+            "date": "2026-11-07T12:01:06.986Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 663,
+              "currency": "USD"
+            },
+            "date": "2026-11-09T12:00:58.296Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 664,
+              "currency": "USD"
+            },
+            "date": "2026-11-10T12:01:04.314Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 659,
+              "currency": "USD"
+            },
+            "date": "2026-11-11T12:01:03.714Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 657,
+              "currency": "USD"
+            },
+            "date": "2026-11-12T12:01:03.394Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 654,
+              "currency": "USD"
+            },
+            "date": "2026-11-13T12:01:02.953Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 653,
+              "currency": "USD"
+            },
+            "date": "2026-11-14T12:00:52.086Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 652,
+              "currency": "USD"
+            },
+            "date": "2026-11-16T12:01:04.180Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 651,
+              "currency": "USD"
+            },
+            "date": "2026-11-17T12:00:55.997Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 650,
+              "currency": "USD"
+            },
+            "date": "2026-11-18T12:00:59.070Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 652,
+              "currency": "USD"
+            },
+            "date": "2026-11-19T12:01:04.565Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 649,
+              "currency": "USD"
+            },
+            "date": "2026-11-21T16:01:47.273Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 519,
+              "currency": "USD"
+            },
+            "date": "2026-11-23T12:00:58.096Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 518,
+              "currency": "USD"
+            },
+            "date": "2026-11-24T12:00:58.032Z",
             "source": "scrape"
           }
         ]
@@ -4575,7 +6719,7 @@
       "amount": 459,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:00:59.584Z",
+    "priceUpdatedAt": "2026-11-29T14:23:16.394Z",
     "priceHistory": [
       {
         "price": {
@@ -4601,7 +6745,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:58.383Z",
+        "observedAt": "2026-11-29T14:23:15.281Z",
         "askHistory": [
           {
             "price": {
@@ -4644,7 +6788,7 @@
       "amount": 428,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:01:00.151Z",
+    "priceUpdatedAt": "2026-11-29T14:23:17.107Z",
     "priceHistory": [
       {
         "price": {
@@ -4668,7 +6812,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:00:59.584Z"
+        "observedAt": "2026-11-29T14:23:16.394Z"
       }
     ],
     "imageUrl": "https://humism.com/cdn/shop/products/Yellow-Rhizome-adjusted_1200x1200.gif?v=1667068177",
@@ -4751,7 +6895,7 @@
       "amount": 749,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:01:01.170Z",
+    "priceUpdatedAt": "2026-11-29T14:23:18.334Z",
     "priceHistory": [
       {
         "price": {
@@ -4779,7 +6923,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:01:00.565Z"
+        "observedAt": "2026-11-29T14:23:17.643Z"
       }
     ],
     "imageUrl": "https://hoffmanwatches.com/cdn/shop/files/RM-52_1_PS.png?v=1785438960&width=1920",
@@ -4866,7 +7010,7 @@
       "amount": 2120,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:01:03.391Z",
+    "priceUpdatedAt": "2026-11-29T14:23:20.042Z",
     "priceHistory": [
       {
         "price": {
@@ -4891,7 +7035,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:01:01.881Z"
+        "observedAt": "2026-11-29T14:23:18.926Z"
       }
     ],
     "imageUrl": "https://www.recwatches.com/wp-content/uploads/2023/03/CombinationPicture_Collection_1200x1000-1.png",
@@ -4926,10 +7070,10 @@
     "designPreferenceElo": 879.39,
     "designComparisonCount": 14,
     "price": {
-      "amount": 449,
+      "amount": 279,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:01:03.976Z",
+    "priceUpdatedAt": "2026-11-29T14:23:20.648Z",
     "priceHistory": [
       {
         "price": {
@@ -4938,6 +7082,14 @@
         },
         "date": "2026-10-10T04:17:20.292Z",
         "source": "manual"
+      },
+      {
+        "price": {
+          "amount": 279,
+          "currency": "USD"
+        },
+        "date": "2026-11-29T14:23:20.648Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -4949,11 +7101,28 @@
         "url": "https://erebuswatches.com/products/origin-gmt-classic-white",
         "retailer": "erebuswatches.com",
         "price": {
-          "amount": 449,
+          "amount": 279,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:01:03.391Z"
+        "observedAt": "2026-11-29T14:23:20.042Z",
+        "askHistory": [
+          {
+            "price": {
+              "amount": 449,
+              "currency": "USD"
+            },
+            "date": "2026-11-25T12:01:14.158Z"
+          },
+          {
+            "price": {
+              "amount": 279,
+              "currency": "USD"
+            },
+            "date": "2026-11-29T14:23:20.042Z",
+            "source": "scrape"
+          }
+        ]
       }
     ],
     "imageUrl": "https://erebuswatches.com/cdn/shop/files/ERORGMT07_Erebus_Origin_GMT_Classic_White.png?v=1728524437&width=1920",
@@ -4988,7 +7157,7 @@
       "amount": 599,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:01:05.497Z",
+    "priceUpdatedAt": "2026-11-29T14:23:21.669Z",
     "priceHistory": [
       {
         "price": {
@@ -5012,7 +7181,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:01:03.976Z"
+        "observedAt": "2026-11-29T14:23:20.648Z"
       }
     ],
     "imageUrl": "https://av86.com/cdn/shop/files/AV86_Chronodate_White_FlatLeatherShark.png?v=1781007379&width=1920",
@@ -5048,7 +7217,7 @@
       "amount": 249,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:01:06.099Z",
+    "priceUpdatedAt": "2026-11-29T14:23:22.529Z",
     "priceHistory": [
       {
         "price": {
@@ -5071,7 +7240,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:01:05.497Z"
+        "observedAt": "2026-11-29T14:23:21.669Z"
       }
     ],
     "imageUrl": "https://www.rileywatchco.com/cdn/shop/files/Screenshot2026-02-10at18.17.12.png?v=1770747983&width=2048",
@@ -5103,7 +7272,7 @@
       "amount": 550,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:01:06.953Z",
+    "priceUpdatedAt": "2026-11-29T14:23:23.676Z",
     "priceHistory": [
       {
         "price": {
@@ -5112,6 +7281,22 @@
         },
         "date": "2026-10-10T20:03:48.854Z",
         "source": "manual"
+      },
+      {
+        "price": {
+          "amount": 440,
+          "currency": "USD"
+        },
+        "date": "2026-11-17T12:01:04.236Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 550,
+          "currency": "USD"
+        },
+        "date": "2026-11-21T16:01:57.231Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -5126,7 +7311,32 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:01:06.099Z"
+        "observedAt": "2026-11-29T14:23:22.529Z",
+        "askHistory": [
+          {
+            "price": {
+              "amount": 550,
+              "currency": "USD"
+            },
+            "date": "2026-11-16T12:01:12.070Z"
+          },
+          {
+            "price": {
+              "amount": 440,
+              "currency": "USD"
+            },
+            "date": "2026-11-17T12:01:03.649Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 550,
+              "currency": "USD"
+            },
+            "date": "2026-11-21T16:01:56.524Z",
+            "source": "scrape"
+          }
+        ]
       }
     ],
     "imageUrl": "https://www.borealiswatch.com/cdn/shop/files/I_1024x1024.png?v=1790279506",
@@ -5157,7 +7367,7 @@
       "amount": 339,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:01:07.943Z",
+    "priceUpdatedAt": "2026-11-29T14:23:24.748Z",
     "priceHistory": [
       {
         "price": {
@@ -5183,7 +7393,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:01:06.953Z"
+        "observedAt": "2026-11-29T14:23:23.677Z"
       },
       {
         "url": "https://www.ebay.com/itm/278118822104",
@@ -5224,10 +7434,10 @@
     "designPreferenceElo": 845.06,
     "designComparisonCount": 14,
     "price": {
-      "amount": 362,
+      "amount": 355,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:01:08.514Z",
+    "priceUpdatedAt": "2026-11-29T14:23:25.360Z",
     "priceHistory": [
       {
         "price": {
@@ -5244,6 +7454,118 @@
         },
         "date": "2026-10-25T02:02:28.145Z",
         "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 361,
+          "currency": "USD"
+        },
+        "date": "2026-10-26T11:01:15.074Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 360,
+          "currency": "USD"
+        },
+        "date": "2026-10-27T11:01:20.558Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 363,
+          "currency": "USD"
+        },
+        "date": "2026-10-30T11:01:13.088Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 361,
+          "currency": "USD"
+        },
+        "date": "2026-11-07T12:01:17.615Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 363,
+          "currency": "USD"
+        },
+        "date": "2026-11-09T12:01:10.142Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 360,
+          "currency": "USD"
+        },
+        "date": "2026-11-11T12:01:14.696Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 359,
+          "currency": "USD"
+        },
+        "date": "2026-11-12T12:01:14.019Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 358,
+          "currency": "USD"
+        },
+        "date": "2026-11-13T12:01:12.639Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 357,
+          "currency": "USD"
+        },
+        "date": "2026-11-16T12:01:14.419Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 356,
+          "currency": "USD"
+        },
+        "date": "2026-11-19T12:01:15.458Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 354,
+          "currency": "USD"
+        },
+        "date": "2026-11-21T16:01:59.149Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 355,
+          "currency": "USD"
+        },
+        "date": "2026-11-23T12:01:08.473Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 354,
+          "currency": "USD"
+        },
+        "date": "2026-11-24T12:01:07.967Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 355,
+          "currency": "USD"
+        },
+        "date": "2026-11-29T14:23:25.360Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -5255,11 +7577,11 @@
         "url": "https://monterawatches.com/products/pistachio-montera-watch-copy?variant=57711607349592",
         "retailer": "monterawatches.com",
         "price": {
-          "amount": 362,
+          "amount": 355,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:01:07.943Z",
+        "observedAt": "2026-11-29T14:23:24.749Z",
         "askHistory": [
           {
             "price": {
@@ -5274,6 +7596,118 @@
               "currency": "USD"
             },
             "date": "2026-10-25T02:02:27.591Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 361,
+              "currency": "USD"
+            },
+            "date": "2026-10-26T11:01:14.378Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 360,
+              "currency": "USD"
+            },
+            "date": "2026-10-27T11:01:19.907Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 363,
+              "currency": "USD"
+            },
+            "date": "2026-10-30T11:01:12.528Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 361,
+              "currency": "USD"
+            },
+            "date": "2026-11-07T12:01:16.822Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 363,
+              "currency": "USD"
+            },
+            "date": "2026-11-09T12:01:09.113Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 360,
+              "currency": "USD"
+            },
+            "date": "2026-11-11T12:01:14.013Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 359,
+              "currency": "USD"
+            },
+            "date": "2026-11-12T12:01:13.067Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 358,
+              "currency": "USD"
+            },
+            "date": "2026-11-13T12:01:12.096Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 357,
+              "currency": "USD"
+            },
+            "date": "2026-11-16T12:01:13.662Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 356,
+              "currency": "USD"
+            },
+            "date": "2026-11-19T12:01:14.836Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 354,
+              "currency": "USD"
+            },
+            "date": "2026-11-21T16:01:58.424Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 355,
+              "currency": "USD"
+            },
+            "date": "2026-11-23T12:01:07.923Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 354,
+              "currency": "USD"
+            },
+            "date": "2026-11-24T12:01:07.235Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 355,
+              "currency": "USD"
+            },
+            "date": "2026-11-29T14:23:24.749Z",
             "source": "scrape"
           }
         ]
@@ -5312,10 +7746,10 @@
     "designPreferenceElo": 1117.87,
     "designComparisonCount": 14,
     "price": {
-      "amount": 570,
+      "amount": 552,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:01:09.283Z",
+    "priceUpdatedAt": "2026-11-29T14:23:26.204Z",
     "priceHistory": [
       {
         "price": {
@@ -5332,6 +7766,158 @@
         },
         "date": "2026-10-25T02:02:28.814Z",
         "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 569,
+          "currency": "USD"
+        },
+        "date": "2026-10-27T11:01:21.328Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 570,
+          "currency": "USD"
+        },
+        "date": "2026-10-28T11:01:28.451Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 573,
+          "currency": "USD"
+        },
+        "date": "2026-10-29T11:01:19.074Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 577,
+          "currency": "USD"
+        },
+        "date": "2026-10-30T11:01:13.859Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 580,
+          "currency": "USD"
+        },
+        "date": "2026-11-02T12:01:22.315Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 574,
+          "currency": "USD"
+        },
+        "date": "2026-11-06T12:01:10.104Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 573,
+          "currency": "USD"
+        },
+        "date": "2026-11-07T12:01:18.543Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 577,
+          "currency": "USD"
+        },
+        "date": "2026-11-09T12:01:10.963Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 579,
+          "currency": "USD"
+        },
+        "date": "2026-11-10T12:01:15.708Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 571,
+          "currency": "USD"
+        },
+        "date": "2026-11-11T12:01:15.932Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 569,
+          "currency": "USD"
+        },
+        "date": "2026-11-12T12:01:14.897Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 564,
+          "currency": "USD"
+        },
+        "date": "2026-11-13T12:01:13.547Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 562,
+          "currency": "USD"
+        },
+        "date": "2026-11-14T12:01:02.365Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 561,
+          "currency": "USD"
+        },
+        "date": "2026-11-17T12:01:06.429Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 558,
+          "currency": "USD"
+        },
+        "date": "2026-11-18T12:01:08.810Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 559,
+          "currency": "USD"
+        },
+        "date": "2026-11-19T12:01:16.180Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 554,
+          "currency": "USD"
+        },
+        "date": "2026-11-21T16:01:59.933Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 553,
+          "currency": "USD"
+        },
+        "date": "2026-11-23T12:01:09.088Z",
+        "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 552,
+          "currency": "USD"
+        },
+        "date": "2026-11-24T12:01:08.591Z",
+        "source": "scrape"
       }
     ],
     "links": [
@@ -5339,11 +7925,11 @@
         "url": "https://monchardwatches.com/products/regatta-blue-on-strap?variant=57504123257205",
         "retailer": "monchardwatches.com",
         "price": {
-          "amount": 570,
+          "amount": 552,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:01:08.514Z",
+        "observedAt": "2026-11-29T14:23:25.360Z",
         "askHistory": [
           {
             "price": {
@@ -5358,6 +7944,158 @@
               "currency": "USD"
             },
             "date": "2026-10-25T02:02:28.145Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 569,
+              "currency": "USD"
+            },
+            "date": "2026-10-27T11:01:20.558Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 570,
+              "currency": "USD"
+            },
+            "date": "2026-10-28T11:01:27.708Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 573,
+              "currency": "USD"
+            },
+            "date": "2026-10-29T11:01:18.232Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 577,
+              "currency": "USD"
+            },
+            "date": "2026-10-30T11:01:13.088Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 580,
+              "currency": "USD"
+            },
+            "date": "2026-11-02T12:01:21.590Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 574,
+              "currency": "USD"
+            },
+            "date": "2026-11-06T12:01:09.416Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 573,
+              "currency": "USD"
+            },
+            "date": "2026-11-07T12:01:17.615Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 577,
+              "currency": "USD"
+            },
+            "date": "2026-11-09T12:01:10.142Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 579,
+              "currency": "USD"
+            },
+            "date": "2026-11-10T12:01:14.679Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 571,
+              "currency": "USD"
+            },
+            "date": "2026-11-11T12:01:14.696Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 569,
+              "currency": "USD"
+            },
+            "date": "2026-11-12T12:01:14.019Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 564,
+              "currency": "USD"
+            },
+            "date": "2026-11-13T12:01:12.640Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 562,
+              "currency": "USD"
+            },
+            "date": "2026-11-14T12:01:01.552Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 561,
+              "currency": "USD"
+            },
+            "date": "2026-11-17T12:01:05.818Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 558,
+              "currency": "USD"
+            },
+            "date": "2026-11-18T12:01:08.138Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 559,
+              "currency": "USD"
+            },
+            "date": "2026-11-19T12:01:15.459Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 554,
+              "currency": "USD"
+            },
+            "date": "2026-11-21T16:01:59.149Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 553,
+              "currency": "USD"
+            },
+            "date": "2026-11-23T12:01:08.473Z",
+            "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 552,
+              "currency": "USD"
+            },
+            "date": "2026-11-24T12:01:07.968Z",
             "source": "scrape"
           }
         ]
@@ -5382,73 +8120,6 @@
     "dateAdded": "2026-10-14T02:27:48.775Z"
   },
   {
-    "brand": "Jack Mason",
-    "model": "Strat-o-timer GMT: Dark Night",
-    "referenceNumber": "STRAT-DARK-C-7-LINK",
-    "status": "wishlist",
-    "wishlistTier": "shortlist",
-    "designUniqueness": 5,
-    "designPreferenceElo": 1128.87,
-    "designComparisonCount": 15,
-    "price": {
-      "amount": 1149,
-      "currency": "USD"
-    },
-    "priceUpdatedAt": "2026-10-25T11:01:09.801Z",
-    "priceHistory": [
-      {
-        "price": {
-          "amount": 1149,
-          "currency": "USD"
-        },
-        "date": "2026-10-14T02:54:00.517Z",
-        "source": "manual"
-      }
-    ],
-    "targetPrice": {
-      "amount": 1000,
-      "currency": "USD"
-    },
-    "qualityFlags": {
-      "accuracySpecSpd": 5,
-      "microAdjustClasp": true,
-      "quickRelease": true,
-      "braceletIncluded": true
-    },
-    "links": [
-      {
-        "url": "https://jackmasonbrand.com/products/strat-o-timer-gmt-dark-night-ceramic",
-        "retailer": "jackmasonbrand.com",
-        "price": {
-          "amount": 1149,
-          "currency": "USD"
-        },
-        "condition": "new",
-        "observedAt": "2026-10-25T11:01:09.283Z"
-      }
-    ],
-    "imageUrl": "https://jackmasonbrand.com/cdn/shop/files/JM-D303-107-1_7-Link.png?v=1759334896",
-    "specs": {
-      "caseDiameterMm": 40,
-      "caseThicknessMm": 13.2,
-      "lugToLugMm": 47,
-      "lugWidthMm": 20,
-      "caseMaterial": "316L Stainless Steel",
-      "movement": "automatic",
-      "caliber": "Miyota 9075",
-      "powerReserveHours": 42,
-      "waterResistanceM": 200,
-      "crystal": "Sapphire",
-      "braceletStrap": "7-Link",
-      "complications": "GMT"
-    },
-    "tags": [
-      "gmt"
-    ],
-    "id": "mv7in6md3esol4",
-    "dateAdded": "2026-10-14T02:54:00.517Z"
-  },
-  {
     "brand": "Baltic",
     "model": "Aquascaphe MK2 Warm Silver",
     "status": "wishlist",
@@ -5462,7 +8133,7 @@
       "amount": 630,
       "currency": "EUR"
     },
-    "priceUpdatedAt": "2026-10-25T11:01:10.373Z",
+    "priceUpdatedAt": "2026-11-29T14:23:27.287Z",
     "priceHistory": [
       {
         "price": {
@@ -5486,7 +8157,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:01:09.801Z"
+        "observedAt": "2026-11-29T14:23:26.550Z"
       }
     ],
     "imageUrl": "https://cdn.baltic-watches.com/f/73554/774x967/06ed3d3409/aquascaphe-mk2-37-warm-silver-face.png?width=1200",
@@ -5514,11 +8185,13 @@
     "wishlistTier": "watching",
     "scoringCategory": "sports",
     "designUniqueness": 5,
+    "designPreferenceElo": 984.71,
+    "designComparisonCount": 3,
     "price": {
       "amount": 620,
       "currency": "EUR"
     },
-    "priceUpdatedAt": "2026-10-25T11:01:10.666Z",
+    "priceUpdatedAt": "2026-11-29T14:23:27.771Z",
     "priceHistory": [
       {
         "price": {
@@ -5541,7 +8214,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:01:10.373Z"
+        "observedAt": "2026-11-29T14:23:27.287Z"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0012/9299/2583/files/Baltic_Hermetique_The_Rfit_34_Face.png?v=1790590234",
@@ -5568,11 +8241,13 @@
     "status": "wishlist",
     "wishlistTier": "watching",
     "designUniqueness": 4,
+    "designPreferenceElo": 984.77,
+    "designComparisonCount": 3,
     "price": {
       "amount": 575,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-10-25T11:01:11.261Z",
+    "priceUpdatedAt": "2026-11-29T14:23:28.339Z",
     "priceHistory": [
       {
         "price": {
@@ -5596,7 +8271,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25T11:01:10.666Z"
+        "observedAt": "2026-11-29T14:23:27.772Z"
       }
     ],
     "imageUrl": "https://static1.squarespace.com/static/63d42fc27035525d0c9f68c7/69c185856b174a53f0098215/69c18d7eaed9d60b00690b86/1791576028930/Nodus-Sector-II-Nomad-Signal-Day.jpg?format=1500w",
@@ -5632,6 +8307,7 @@
       "amount": 815,
       "currency": "USD"
     },
+    "priceUpdatedAt": "2026-11-29T14:23:29.686Z",
     "priceHistory": [
       {
         "price": {
@@ -5651,7 +8327,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25"
+        "observedAt": "2026-11-29T14:23:28.339Z"
       }
     ],
     "imageUrl": "https://www.tissotwatches.com/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw15c92646/product-pictures/d3dea663-dbd9-4a63-afef-1142baf8005c_T006-407-36-033-00_shadow.png",
@@ -5679,6 +8355,8 @@
     "referenceNumber": "126720VTNR",
     "status": "owned",
     "designUniqueness": 5,
+    "designPreferenceElo": 1016,
+    "designComparisonCount": 3,
     "personalFit": 5,
     "price": {
       "amount": 12300,
@@ -5732,10 +8410,14 @@
     "status": "wishlist",
     "wishlistTier": "watching",
     "finalist": true,
+    "designUniqueness": 5,
+    "designPreferenceElo": 1016,
+    "designComparisonCount": 3,
     "price": {
       "amount": 6200,
       "currency": "USD"
     },
+    "priceUpdatedAt": "2026-11-29T14:23:32.662Z",
     "priceHistory": [
       {
         "price": {
@@ -5759,7 +8441,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-10-25"
+        "observedAt": "2026-11-29T14:23:30.093Z"
       }
     ],
     "imageUrl": "https://www-breitling.eu.saleor.cloud/media/thumbnails/products/a233112a1a1x1-soldier_e9a63d5a_thumbnail_1024.webp",
@@ -5781,5 +8463,581 @@
     ],
     "id": "mvnyrik9n2zcb6",
     "dateAdded": "2026-10-25T15:09:35.289Z"
+  },
+  {
+    "brand": "Gurlevik Watch Co.",
+    "model": "Pegasus",
+    "status": "wishlist",
+    "wishlistTier": "shortlist",
+    "designUniqueness": 5,
+    "designPreferenceElo": 984,
+    "designComparisonCount": 3,
+    "price": {
+      "amount": 990,
+      "currency": "USD"
+    },
+    "priceUpdatedAt": "2026-11-29T14:23:33.665Z",
+    "priceHistory": [
+      {
+        "price": {
+          "amount": 990,
+          "currency": "USD"
+        },
+        "date": "2026-10-26T09:49:42.415Z",
+        "source": "manual"
+      }
+    ],
+    "qualityFlags": {
+      "arCoated": true
+    },
+    "links": [
+      {
+        "url": "https://gurlevik.co/products/gurlevik-pegasus",
+        "retailer": "gurlevik.co",
+        "price": {
+          "amount": 990,
+          "currency": "USD"
+        },
+        "condition": "new",
+        "observedAt": "2026-11-29T14:23:32.662Z"
+      }
+    ],
+    "imageUrl": "https://gurlevik.co/cdn/shop/files/PEGASUS_4.png?v=1792587222&width=1920",
+    "specs": {
+      "caseDiameterMm": 42,
+      "caseThicknessMm": 12.7,
+      "movement": "automatic",
+      "caliber": "Miyota 8215",
+      "crystal": "Sapphire",
+      "braceletStrap": "brown smooth calf leather"
+    },
+    "tags": [
+      "dress"
+    ],
+    "id": "mvp2rzwvy7c3t7",
+    "dateAdded": "2026-10-26T09:49:42.415Z"
+  },
+  {
+    "brand": "Gurlevik Watch Co.",
+    "model": "Ferseng",
+    "status": "wishlist",
+    "wishlistTier": "watching",
+    "designUniqueness": 4,
+    "designPreferenceElo": 1047.9,
+    "designComparisonCount": 3,
+    "price": {
+      "amount": 890,
+      "currency": "USD"
+    },
+    "priceUpdatedAt": "2026-11-29T14:23:34.463Z",
+    "priceHistory": [
+      {
+        "price": {
+          "amount": 890,
+          "currency": "USD"
+        },
+        "date": "2026-10-26T09:56:25.372Z",
+        "source": "manual"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://gurlevik.co/products/ferseng?variant=52807488110885",
+        "retailer": "gurlevik.co",
+        "price": {
+          "amount": 890,
+          "currency": "USD"
+        },
+        "condition": "new",
+        "observedAt": "2026-11-29T14:23:33.665Z"
+      }
+    ],
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0974/6854/7365/files/Adsiz_tasarim_55.png?v=1785424655",
+    "specs": {
+      "caseThicknessMm": 10,
+      "lugToLugMm": 44,
+      "lugWidthMm": 22,
+      "movement": "automatic",
+      "caliber": "Miyota 9039",
+      "waterResistanceM": 50,
+      "crystal": "Sapphire",
+      "braceletStrap": "Ice",
+      "caseDiameterMm": 38
+    },
+    "tags": [
+      "dress"
+    ],
+    "id": "mvp30mu4gt1ky5",
+    "dateAdded": "2026-10-26T09:56:25.372Z"
+  },
+  {
+    "brand": "MD Watches Studio",
+    "model": "Supernatural Trinity",
+    "status": "wishlist",
+    "wishlistTier": "shortlist",
+    "designUniqueness": 5,
+    "designPreferenceElo": 952.03,
+    "designComparisonCount": 3,
+    "price": {
+      "amount": 459,
+      "currency": "EUR"
+    },
+    "priceUpdatedAt": "2026-11-29T14:23:35.107Z",
+    "priceHistory": [
+      {
+        "price": {
+          "amount": 459,
+          "currency": "EUR"
+        },
+        "date": "2026-10-26T15:50:53.371Z",
+        "source": "manual"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://www.martindesignwatches.com/products/supernatural-trinity",
+        "retailer": "martindesignwatches.com",
+        "price": {
+          "amount": 459,
+          "currency": "EUR"
+        },
+        "observedAt": "2026-11-29T14:23:34.463Z"
+      }
+    ],
+    "imageUrl": "https://www.martindesignwatches.com/cdn/shop/files/mmexport1721726126348_1024x1024.jpg?v=1721843181",
+    "specs": {
+      "caseDiameterMm": 40,
+      "caseThicknessMm": 12,
+      "lugToLugMm": 46,
+      "caseMaterial": "316L stainless steel",
+      "movement": "automatic",
+      "caliber": "Miyota 82S7",
+      "waterResistanceM": 50,
+      "crystal": "Sapphire",
+      "braceletStrap": "Sky Blue"
+    },
+    "tags": [
+      "dress"
+    ],
+    "id": "mvpfohbv8kzzjj",
+    "dateAdded": "2026-10-26T15:50:53.371Z"
+  },
+  {
+    "brand": "Tag Heuer",
+    "model": "Carrera Chronograph Seafarer",
+    "referenceNumber": "CBS2016.EB0430",
+    "status": "wishlist",
+    "wishlistTier": "watching",
+    "scoringCategory": "chronograph",
+    "finalist": true,
+    "designUniqueness": 5,
+    "designPreferenceElo": 1047.97,
+    "designComparisonCount": 3,
+    "price": {
+      "amount": 8800,
+      "currency": "USD"
+    },
+    "priceHistory": [
+      {
+        "price": {
+          "amount": 8800,
+          "currency": "USD"
+        },
+        "date": "2026-10-26T17:15:15.608Z",
+        "source": "manual"
+      }
+    ],
+    "targetPrice": {
+      "amount": 6000,
+      "currency": "USD"
+    },
+    "qualityFlags": {
+      "braceletIncluded": true
+    },
+    "links": [
+      {
+        "url": "https://www.tagheuer.com/us/en/timepieces/collections/tag-heuer-carrera/42-mm-th20-04/CBS2016.EB0430.html",
+        "retailer": "tagheuer.com"
+      }
+    ],
+    "imageUrl": "https://www.tagheuer.com/on/demandware.static/-/Sites-tagheuer-master/default/dwe66072ab/TAG_Heuer_Carrera/CBS2016.EB0430/CBS2016.EB0430_Soldier.png?impolicy=resizeTrim&width=3600&padding=0",
+    "specs": {
+      "caseDiameterMm": 42,
+      "caseMaterial": "Stainless steel, fine-brushed/polished",
+      "movement": "automatic",
+      "caliber": "TAG Heuer Calibre TH20-04",
+      "powerReserveHours": 80,
+      "waterResistanceM": 100,
+      "crystal": "Glassbox sapphire",
+      "dialColor": "Beige opaline",
+      "braceletStrap": "Seven-row beads-of-rice steel bracelet with push-button folding clasp; extra textile strap included",
+      "complications": "Chronograph (1/4-second scale, 30-minute counter), tide indicator, date"
+    },
+    "tags": [
+      "chronograph"
+    ],
+    "id": "mvpiozdnxyyzx2",
+    "dateAdded": "2026-10-26T17:15:15.608Z"
+  },
+  {
+    "brand": "Trafford Watch Co.",
+    "model": "Daytripper Eos",
+    "status": "wishlist",
+    "wishlistTier": "shortlist",
+    "designUniqueness": 4,
+    "designPreferenceElo": 1000,
+    "designComparisonCount": 2,
+    "price": {
+      "amount": 799,
+      "currency": "USD"
+    },
+    "priceUpdatedAt": "2026-11-29T14:23:35.776Z",
+    "priceHistory": [
+      {
+        "price": {
+          "amount": 799,
+          "currency": "USD"
+        },
+        "date": "2026-10-28T17:12:42.209Z",
+        "source": "manual"
+      }
+    ],
+    "qualityFlags": {
+      "quickRelease": true,
+      "arCoated": true
+    },
+    "links": [
+      {
+        "url": "https://www.traffordwatchco.com/products/daytripper-eos",
+        "retailer": "traffordwatchco.com",
+        "price": {
+          "amount": 799,
+          "currency": "USD"
+        },
+        "condition": "new",
+        "observedAt": "2026-11-29T14:23:35.322Z"
+      }
+    ],
+    "imageUrl": "https://www.traffordwatchco.com/cdn/shop/files/Eos_9152747d-e19b-4a09-9bc2-cf036cd43345.avif?v=1771875634",
+    "specs": {
+      "caseDiameterMm": 39,
+      "caseThicknessMm": 12,
+      "lugToLugMm": 46,
+      "movement": "automatic",
+      "caliber": "Miyota 9075",
+      "waterResistanceM": 100,
+      "crystal": "Sapphire"
+    },
+    "tags": [
+      "sports"
+    ],
+    "id": "mvsdhech8d58b6",
+    "dateAdded": "2026-10-28T17:12:42.209Z"
+  },
+  {
+    "brand": "TIMEX",
+    "model": "Peanuts® x Timex T80 Snoopy Ski 34.5mm Stainless Steel Bracelet Watch",
+    "referenceNumber": "TW2Y76800VQ",
+    "status": "wishlist",
+    "wishlistTier": "watching",
+    "scoringCategory": "dress",
+    "designUniqueness": 4,
+    "designPreferenceElo": 953.41,
+    "designComparisonCount": 3,
+    "price": {
+      "amount": 169,
+      "currency": "USD"
+    },
+    "priceUpdatedAt": "2026-11-29T14:23:36.732Z",
+    "priceHistory": [
+      {
+        "price": {
+          "amount": 169,
+          "currency": "USD"
+        },
+        "date": "2026-11-08T12:10:38.881Z",
+        "source": "manual"
+      }
+    ],
+    "targetPrice": {
+      "amount": 159,
+      "currency": "USD"
+    },
+    "links": [
+      {
+        "url": "https://timex.com/products/peanuts-x-timex-t80-snoopy-ski-34-5mm-stainless-steel-bracelet-watch-tw2y76800",
+        "retailer": "timex.com",
+        "price": {
+          "amount": 169,
+          "currency": "USD"
+        },
+        "condition": "new",
+        "observedAt": "2026-11-29T14:23:35.777Z"
+      }
+    ],
+    "imageUrl": "https://timex.com/cdn/shop/files/TW2Y76800.png?v=1793367990&width=1000",
+    "specs": {
+      "caseDiameterMm": 34.5,
+      "caseThicknessMm": 10.5,
+      "lugToLugMm": 43,
+      "lugWidthMm": 18,
+      "caseMaterial": "Low Lead Brass",
+      "movement": "quartz",
+      "waterResistanceM": 30,
+      "crystal": "Acrylic",
+      "dialColor": "Digital",
+      "braceletStrap": "Stainless Steel",
+      "complications": "Chronograph"
+    },
+    "tags": [
+      "dress"
+    ],
+    "id": "mw7sjbmpoy0u5j",
+    "dateAdded": "2026-11-08T12:10:38.881Z"
+  },
+  {
+    "brand": "Héron Watches",
+    "model": "Marinor - Rainbow White",
+    "status": "wishlist",
+    "wishlistTier": "watching",
+    "designUniqueness": 4,
+    "designPreferenceElo": 1013.92,
+    "designComparisonCount": 3,
+    "price": {
+      "amount": 650,
+      "currency": "USD"
+    },
+    "priceUpdatedAt": "2026-11-29T14:23:37.645Z",
+    "priceHistory": [
+      {
+        "price": {
+          "amount": 650,
+          "currency": "USD"
+        },
+        "date": "2026-11-15T15:46:11.663Z",
+        "source": "manual"
+      }
+    ],
+    "qualityFlags": {
+      "hardenedCoatingHv": 1200,
+      "sapphireBezelInsert": true,
+      "microAdjustClasp": true,
+      "quickRelease": true,
+      "arCoated": true
+    },
+    "links": [
+      {
+        "url": "https://www.heronwatches.com/collections/rainbow/products/marinor-rainbow-2",
+        "retailer": "heronwatches.com",
+        "price": {
+          "amount": 650,
+          "currency": "USD"
+        },
+        "condition": "new",
+        "observedAt": "2026-11-29T14:23:36.732Z"
+      }
+    ],
+    "imageUrl": "https://www.heronwatches.com/cdn/shop/files/MARINOR_RAINBOW_WHITE_THUMBNAIL_BRACELET.jpg?crop=center&height=1024&v=1782489687&width=1024",
+    "specs": {
+      "caseDiameterMm": 39,
+      "caseThicknessMm": 10.6,
+      "lugToLugMm": 46,
+      "lugWidthMm": 20,
+      "caseMaterial": "Steel",
+      "movement": "automatic",
+      "caliber": "Miyota 9039",
+      "waterResistanceM": 250,
+      "crystal": "Sapphire"
+    },
+    "tags": [
+      "diver"
+    ],
+    "id": "mwi0bhanh8pn89",
+    "dateAdded": "2026-11-15T15:46:11.663Z"
+  },
+  {
+    "brand": "Studio Underd0g",
+    "model": "Arabian Sky",
+    "referenceNumber": "04ASEM_37_M",
+    "status": "wishlist",
+    "wishlistTier": "watching",
+    "scoringCategory": "dress",
+    "finalist": true,
+    "designUniqueness": 5,
+    "designPreferenceElo": 999.29,
+    "designComparisonCount": 2,
+    "personalFit": 5,
+    "price": {
+      "amount": 1100,
+      "currency": "USD"
+    },
+    "priceUpdatedAt": "2026-11-29T14:23:38.244Z",
+    "priceHistory": [
+      {
+        "price": {
+          "amount": 1100,
+          "currency": "USD"
+        },
+        "date": "2026-11-17T21:37:50.705Z",
+        "source": "manual"
+      }
+    ],
+    "targetPrice": {
+      "amount": 850,
+      "currency": "USD"
+    },
+    "qualityFlags": {
+      "accuracySpecSpd": 15,
+      "quickRelease": true
+    },
+    "links": [
+      {
+        "url": "https://underd0g.com/products/04asem",
+        "retailer": "underd0g.com",
+        "price": {
+          "amount": 1100,
+          "currency": "USD"
+        },
+        "observedAt": "2026-11-29T14:23:37.645Z"
+      }
+    ],
+    "imageUrl": "https://underd0g.com/cdn/shop/files/04ASEM_37_Product_Card.png?v=1794233723",
+    "specs": {
+      "caseDiameterMm": 37,
+      "lugToLugMm": 44.5,
+      "lugWidthMm": 20,
+      "movement": "automatic",
+      "powerReserveHours": 42,
+      "waterResistanceM": 50,
+      "crystal": "Sapphire",
+      "braceletStrap": "By The Strap Tailor",
+      "complications": "Moon phase",
+      "caliber": "Seagull ST-2115B"
+    },
+    "tags": [
+      "dress"
+    ],
+    "id": "mwl7rer5oke8id",
+    "dateAdded": "2026-11-17T21:37:50.705Z"
+  },
+  {
+    "brand": "Jack Mason",
+    "model": "Strat-o-timer GMT: Lone Star",
+    "referenceNumber": "STRAT-LONE-3-LINK",
+    "status": "wishlist",
+    "wishlistTier": "watching",
+    "price": {
+      "amount": 1149,
+      "currency": "USD"
+    },
+    "priceHistory": [
+      {
+        "price": {
+          "amount": 1149,
+          "currency": "USD"
+        },
+        "date": "2026-11-29T23:42:51.191Z",
+        "source": "manual"
+      }
+    ],
+    "qualityFlags": {
+      "accuracySpecSpd": 5,
+      "ceramicBezelInsert": true,
+      "microAdjustClasp": true,
+      "quickRelease": true,
+      "braceletIncluded": true
+    },
+    "links": [
+      {
+        "url": "https://jackmasonbrand.com/products/strat-o-timer-gmt-lone-star",
+        "retailer": "jackmasonbrand.com",
+        "price": {
+          "amount": 1149,
+          "currency": "USD"
+        },
+        "condition": "new",
+        "observedAt": "2026-11-29"
+      }
+    ],
+    "imageUrl": "https://jackmasonbrand.com/cdn/shop/files/JM-D303-104-1_3L.png?v=1793388519",
+    "specs": {
+      "caseDiameterMm": 40,
+      "caseThicknessMm": 13.2,
+      "lugToLugMm": 47,
+      "lugWidthMm": 20,
+      "caseMaterial": "316L Stainless Steel",
+      "movement": "automatic",
+      "caliber": "Miyota 9075",
+      "powerReserveHours": 42,
+      "waterResistanceM": 200,
+      "crystal": "Sapphire",
+      "braceletStrap": "3-Link",
+      "complications": "GMT"
+    },
+    "tags": [
+      "gmt"
+    ],
+    "id": "mx2hie5z7qu4f8",
+    "dateAdded": "2026-11-29T23:42:51.191Z"
+  },
+  {
+    "brand": "Nodus Watches",
+    "model": "Sector II Pilot – Flyer",
+    "status": "wishlist",
+    "wishlistTier": "watching",
+    "price": {
+      "amount": 550,
+      "currency": "USD"
+    },
+    "qualityFlags": {
+      "accuracySpecSpd": 10,
+      "quickRelease": true,
+      "arCoated": true,
+      "antimagneticAm": 4800,
+      "microAdjustClasp": true,
+      "braceletIncluded": true,
+      "sapphireBezelInsert": false,
+      "ceramicBezelInsert": false
+    },
+    "links": [
+      {
+        "url": "https://www.noduswatches.com/sector-pilot/p/sector-pilot-flyer",
+        "retailer": "noduswatches.com",
+        "price": {
+          "amount": 550,
+          "currency": "USD"
+        },
+        "condition": "new",
+        "observedAt": "2026-11-29"
+      }
+    ],
+    "imageUrl": "https://static1.squarespace.com/static/63d42fc27035525d0c9f68c7/63d84e3667003d38690d11c1/67d1f7ecb4ea85023961e825/1793999975658/sector-pilot-flyer-dlc.jpg?format=1500w",
+    "specs": {
+      "lugToLugMm": 47,
+      "lugWidthMm": 20,
+      "caliber": "TMI NH36",
+      "powerReserveHours": 41,
+      "waterResistanceM": 100,
+      "crystal": "Box sapphire, blue anti-reflective coating on the underside",
+      "caseDiameterMm": 38,
+      "caseThicknessMm": 11.7,
+      "caseMaterial": "316L surgical-grade stainless steel",
+      "movement": "automatic"
+    },
+    "tags": [
+      "sports"
+    ],
+    "id": "mx2hk29l10wn8c",
+    "dateAdded": "2026-11-29T23:44:09.081Z",
+    "priceHistory": [
+      {
+        "price": {
+          "amount": 550,
+          "currency": "USD"
+        },
+        "date": "2026-11-29T23:44:09.081Z",
+        "source": "manual"
+      }
+    ]
   }
 ]
