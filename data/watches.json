@@ -3951,6 +3951,7 @@
     "status": "wishlist",
     "wishlistTier": "shortlist",
     "scoringCategory": "diver",
+    "finalist": true,
     "designUniqueness": 5,
     "designPreferenceElo": 1017.66,
     "designComparisonCount": 15,
@@ -8554,6 +8555,7 @@
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0974/6854/7365/files/Adsiz_tasarim_55.png?v=1785424655",
     "specs": {
+      "caseDiameterMm": 38,
       "caseThicknessMm": 10,
       "lugToLugMm": 44,
       "lugWidthMm": 22,
@@ -8561,8 +8563,7 @@
       "caliber": "Miyota 9039",
       "waterResistanceM": 50,
       "crystal": "Sapphire",
-      "braceletStrap": "Ice",
-      "caseDiameterMm": 38
+      "braceletStrap": "Ice"
     },
     "tags": [
       "dress"
@@ -8862,7 +8863,6 @@
     "status": "wishlist",
     "wishlistTier": "watching",
     "scoringCategory": "dress",
-    "finalist": true,
     "designUniqueness": 5,
     "designPreferenceElo": 999.29,
     "designComparisonCount": 2,
@@ -8907,12 +8907,12 @@
       "lugToLugMm": 44.5,
       "lugWidthMm": 20,
       "movement": "automatic",
+      "caliber": "Seagull ST-2115B",
       "powerReserveHours": 42,
       "waterResistanceM": 50,
       "crystal": "Sapphire",
       "braceletStrap": "By The Strap Tailor",
-      "complications": "Moon phase",
-      "caliber": "Seagull ST-2115B"
+      "complications": "Moon phase"
     },
     "tags": [
       "dress"
@@ -8989,15 +8989,25 @@
       "amount": 550,
       "currency": "USD"
     },
+    "priceHistory": [
+      {
+        "price": {
+          "amount": 550,
+          "currency": "USD"
+        },
+        "date": "2026-11-29T23:44:09.081Z",
+        "source": "manual"
+      }
+    ],
     "qualityFlags": {
       "accuracySpecSpd": 10,
-      "quickRelease": true,
-      "arCoated": true,
       "antimagneticAm": 4800,
-      "microAdjustClasp": true,
-      "braceletIncluded": true,
       "sapphireBezelInsert": false,
-      "ceramicBezelInsert": false
+      "ceramicBezelInsert": false,
+      "microAdjustClasp": true,
+      "quickRelease": true,
+      "braceletIncluded": true,
+      "arCoated": true
     },
     "links": [
       {
@@ -9013,29 +9023,78 @@
     ],
     "imageUrl": "https://static1.squarespace.com/static/63d42fc27035525d0c9f68c7/63d84e3667003d38690d11c1/67d1f7ecb4ea85023961e825/1793999975658/sector-pilot-flyer-dlc.jpg?format=1500w",
     "specs": {
+      "caseDiameterMm": 38,
+      "caseThicknessMm": 11.7,
       "lugToLugMm": 47,
       "lugWidthMm": 20,
+      "caseMaterial": "316L surgical-grade stainless steel",
+      "movement": "automatic",
       "caliber": "TMI NH36",
       "powerReserveHours": 41,
       "waterResistanceM": 100,
-      "crystal": "Box sapphire, blue anti-reflective coating on the underside",
-      "caseDiameterMm": 38,
-      "caseThicknessMm": 11.7,
-      "caseMaterial": "316L surgical-grade stainless steel",
-      "movement": "automatic"
+      "crystal": "Box sapphire, blue anti-reflective coating on the underside"
     },
     "tags": [
       "sports"
     ],
     "id": "mx2hk29l10wn8c",
-    "dateAdded": "2026-11-29T23:44:09.081Z",
+    "dateAdded": "2026-11-29T23:44:09.081Z"
+  },
+  {
+    "brand": "Jack Mason",
+    "model": "Strat-o-timer GMT: Triton Meteorite",
+    "referenceNumber": "STRAT-TRIT-7L",
+    "status": "wishlist",
+    "wishlistTier": "watching",
+    "price": {
+      "amount": 1449,
+      "currency": "USD"
+    },
+    "qualityFlags": {
+      "accuracySpecSpd": 5,
+      "ceramicBezelInsert": true,
+      "microAdjustClasp": true,
+      "quickRelease": true,
+      "braceletIncluded": true
+    },
+    "links": [
+      {
+        "url": "https://jackmasonbrand.com/products/strat-o-timer-gmt-triton-meteorite",
+        "retailer": "jackmasonbrand.com",
+        "price": {
+          "amount": 1449,
+          "currency": "USD"
+        },
+        "condition": "new",
+        "observedAt": "2026-11-30"
+      }
+    ],
+    "imageUrl": "https://jackmasonbrand.com/cdn/shop/files/JM-D333-001-1_4cd2f757-2ca7-40d8-8a64-7426867267e9.png?v=1793137285&width=1920",
+    "specs": {
+      "caseDiameterMm": 40,
+      "caseThicknessMm": 13.2,
+      "lugToLugMm": 47,
+      "lugWidthMm": 20,
+      "caseMaterial": "316L Stainless Steel",
+      "movement": "automatic",
+      "caliber": "Miyota 9075",
+      "powerReserveHours": 42,
+      "waterResistanceM": 200,
+      "crystal": "Sapphire",
+      "complications": "GMT"
+    },
+    "tags": [
+      "gmt"
+    ],
+    "id": "mx2j6babycvn9d",
+    "dateAdded": "2026-11-30T00:29:26.819Z",
     "priceHistory": [
       {
         "price": {
-          "amount": 550,
+          "amount": 1449,
           "currency": "USD"
         },
-        "date": "2026-11-29T23:44:09.081Z",
+        "date": "2026-11-30T00:29:26.819Z",
         "source": "manual"
       }
     ]
