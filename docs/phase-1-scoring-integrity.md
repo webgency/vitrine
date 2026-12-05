@@ -18,7 +18,7 @@ Make every value comparison explainable and honest about the evidence behind it,
 
 - Acquisition friction remains descriptive and never enters a score.
 - Design rank remains subjective and separate from value.
-- The category-thickness calibration experiment remains out of production until collection-level tests justify it.
+- The category-thickness calibration experiment remains out of production until collection-level tests justify it. (Adopted 2026-12-04; see `CATEGORY_THICKNESS_ALLOWANCE_MM` in `scoring.ts`.)
 - No live exchange-rate or notification service is introduced.
 
 ## Scoring contract
@@ -60,7 +60,7 @@ G100 and G101 have specific caliber keys before the generic La Joux-Perret famil
 
 ## Follow-up phases
 
-1. Evaluate category-specific thickness allowances with collection-level regression tests before promoting that calibration experiment.
+1. ~~Evaluate category-specific thickness allowances with collection-level regression tests before promoting that calibration experiment.~~ Adopted 2026-12-04.
 2. Redesign the mobile header and progressively disclose the watch form.
 3. Make the value matrix filterable and reduce point collisions.
 4. Add sold-comps ingestion and target notifications without treating asking prices as completed sales.
