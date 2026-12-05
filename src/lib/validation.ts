@@ -8,7 +8,6 @@ import {
   CURRENCIES,
   Friction,
   Money,
-  MOVEMENT_TYPES,
   PriceSnapshot,
   QualityFlags,
   RetailerLink,
@@ -326,8 +325,10 @@ function cleanSpecs(value: unknown, required: boolean, errors: string[]): WatchS
     const text = cleanOptionalString(raw, `specs.${String(field.key)}`, errors);
     if (!text) continue;
 
-    if (field.key === "movement" && !MOVEMENT_TYPES.includes(text as typeof MOVEMENT_TYPES[number])) {
-      errors.push(`specs.movement must be one of ${MOVEMENT_TYPES.join(", ")}`);
+    // Every select field (movement, and the dial construction fields) takes
+    // only its listed options, so comparison columns hold one vocabulary.
+    if (field.type === "select" && field.options && !field.options.includes(text)) {
+      errors.push(`specs.${String(field.key)} must be one of ${field.options.join(", ")}`);
       continue;
     }
 
