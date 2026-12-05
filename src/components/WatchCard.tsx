@@ -97,7 +97,7 @@ export default function WatchCard({
 
   return (
     <article
-      className={`group relative flex flex-col overflow-hidden rounded-3xl bg-white shadow-[0_1px_2px_rgba(40,30,28,0.05),0_10px_30px_-14px_rgba(40,30,28,0.22)] transition duration-200 hover:shadow-[0_1px_2px_rgba(40,30,28,0.06),0_18px_40px_-16px_rgba(40,30,28,0.32)] motion-safe:hover:-translate-y-0.5 ${
+      className={`group relative flex flex-col overflow-hidden rounded-2xl bg-white sm:rounded-3xl shadow-[0_1px_2px_rgba(40,30,28,0.05),0_10px_30px_-14px_rgba(40,30,28,0.22)] transition duration-200 hover:shadow-[0_1px_2px_rgba(40,30,28,0.06),0_18px_40px_-16px_rgba(40,30,28,0.32)] motion-safe:hover:-translate-y-0.5 ${
         selected ? "ring-2 ring-cocoa-900" : ""
       }`}
     >
@@ -105,11 +105,11 @@ export default function WatchCard({
           packshot's white background take the gradient, so watches sit on one
           surface at one scale instead of each photo bringing its own backdrop
           and getting cropped by `object-cover`. */}
-      <div className="relative aspect-[5/4] bg-gradient-to-b from-cocoa-100 via-cocoa-50 to-white">
+      <div className="relative aspect-square bg-gradient-to-b from-cocoa-100 via-cocoa-50 to-white sm:aspect-[5/4]">
         {/* Image and title are the navigation. A stretched overlay link would
             cover the rail buttons, which then need z-index and click-stopping
             to claw their way back out. */}
-        <Link href={href} tabIndex={-1} aria-hidden className="absolute inset-0 flex items-center justify-center px-14 py-4">
+        <Link href={href} tabIndex={-1} aria-hidden className="absolute inset-0 flex items-center justify-center px-9 py-3 sm:px-14 sm:py-4">
           {watch.imageUrl ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={watch.imageUrl} alt="" loading="lazy" className="h-full w-full object-contain mix-blend-multiply" />
@@ -121,7 +121,7 @@ export default function WatchCard({
         <StatusBadgeCorner status={watch.status} />
 
         {/* The rail: every action that changes the card without leaving it. */}
-        <div className="absolute right-3 top-3 flex flex-col gap-2">
+        <div className="absolute right-2 top-2 flex flex-col gap-1.5 sm:right-3 sm:top-3 sm:gap-2">
           {canBeFinalist(watch) && (IS_STATIC ? (
             watch.finalist && (
               <span title="Finalist" className={`${iconButtonClass()} !text-azalea-500`}>
@@ -167,7 +167,9 @@ export default function WatchCard({
               aria-label={`Score details for ${name}`}
               title="Score details"
               onClick={() => setDetailsOpen(true)}
-              className={iconButtonClass(detailsOpen)}
+              // Hidden in the phone's two-up grid, where the overlay would be a
+              // 165px square; the detail page carries the full standing there.
+              className={`${iconButtonClass(detailsOpen)} max-sm:hidden`}
             >
               <EyeIcon />
             </button>
@@ -192,20 +194,20 @@ export default function WatchCard({
         )}
       </div>
 
-      <div className="flex flex-1 flex-col gap-3 px-5 pb-5 pt-4">
+      <div className="flex flex-1 flex-col gap-1.5 px-3 pb-3 pt-2.5 sm:gap-3 sm:px-5 sm:pb-5 sm:pt-4">
         <div className="min-w-0">
-          <p className="truncate text-sm text-cocoa-500" title={watch.referenceNumber ? `Ref. ${watch.referenceNumber}` : undefined}>
+          <p className="truncate text-xs text-cocoa-500 sm:text-sm" title={watch.referenceNumber ? `Ref. ${watch.referenceNumber}` : undefined}>
             {watch.brand}
-            {watch.referenceNumber && <span className="text-cocoa-400"> · Ref. {watch.referenceNumber}</span>}
+            {watch.referenceNumber && <span className="text-cocoa-400 max-sm:hidden"> · Ref. {watch.referenceNumber}</span>}
           </p>
           {/* Full width and up to two lines: the model is what tells similarly
               named variants apart, so nothing shares its row. */}
-          <Link href={href} title={watch.model} className="mt-0.5 line-clamp-2 text-lg font-semibold leading-snug tracking-tight text-cocoa-950 hover:underline">
+          <Link href={href} title={watch.model} className="mt-0.5 line-clamp-2 text-sm font-semibold sm:text-lg leading-snug tracking-tight text-cocoa-950 hover:underline">
             {watch.model}
           </Link>
         </div>
 
-        {specs && <p className="text-sm text-cocoa-600">{specs}</p>}
+        {specs && <p className="text-xs text-cocoa-600 sm:text-sm">{specs}</p>}
 
         {/* Frictions are text, never a score, and they are rare — a card that has
             one is saying something the price and score cannot, so they stay on
@@ -230,7 +232,7 @@ export default function WatchCard({
             price, an offer gone stale, a non-new condition, or an offer at
             target. Restating the headline price on every card buried those. */}
         {offer.status === "available" && news.length > 0 && (
-          <div className="rounded-xl bg-cocoa-50 px-3 py-2 text-xs">
+          <div className="rounded-xl bg-cocoa-50 px-2 py-1.5 text-xs sm:px-3 sm:py-2">
             <div className="flex flex-wrap items-center justify-between gap-1.5">
               <p className="min-w-0 flex-1 truncate font-medium text-cocoa-700">
                 Best offer {formatMoney(offer.offer.price)} · {offer.offer.source}
@@ -261,11 +263,11 @@ export default function WatchCard({
 
         {/* mt-auto pins the price to the card's foot, so prices line up across
             a row however many lines sit above them. */}
-        <div className="mt-auto flex flex-wrap items-center gap-x-2.5 gap-y-1 pt-1">
-          <span title={dot.label} className={`h-2.5 w-2.5 shrink-0 rounded-full ${dot.tone}`}>
+        <div className="mt-auto flex flex-wrap items-center gap-x-1.5 gap-y-0.5 pt-1 sm:gap-x-2.5 sm:gap-y-1">
+          <span title={dot.label} className={`h-2 w-2 shrink-0 rounded-full sm:h-2.5 sm:w-2.5 ${dot.tone}`}>
             <span className="sr-only">{dot.label}</span>
           </span>
-          <span className="text-xl font-bold tracking-tight text-cocoa-950">{formatMoney(watch.price)}</span>
+          <span className="text-base font-bold tracking-tight text-cocoa-950 sm:text-xl">{formatMoney(watch.price)}</span>
           {target?.met && (
             <span
               className="rounded-full bg-emerald-100 px-2 py-0.5 text-xs font-semibold text-emerald-700"
@@ -276,12 +278,12 @@ export default function WatchCard({
           )}
           {offer.status === "available" ? (
             pricedLinks > 0 && (
-              <Link href={`${href}#market`} className="text-sm font-medium text-cocoa-700 underline-offset-4 hover:text-cocoa-950 hover:underline">
+              <Link href={`${href}#market`} className="text-xs font-medium text-cocoa-700 underline-offset-4 sm:text-sm hover:text-cocoa-950 hover:underline">
                 {pricedLinks} {pricedLinks === 1 ? "offer" : "offers"}
               </Link>
             )
           ) : (
-            <span className="text-sm text-cocoa-500">No dated offers</span>
+            <span className="text-xs text-cocoa-500 sm:text-sm">No dated offers</span>
           )}
         </div>
       </div>
@@ -294,7 +296,7 @@ function StatusBadgeCorner({ status }: { status: Watch["status"] }) {
   // sold watches get a corner label.
   if (status === "wishlist") return null;
   return (
-    <div className="absolute left-3 top-3">
+    <div className="absolute left-2 top-2 sm:left-3 sm:top-3">
       <StatusBadge status={status} />
     </div>
   );
@@ -329,15 +331,15 @@ function HeroBadge({ hero, peerLabel }: { hero: HeroScore | null; peerLabel: str
   // "Unrated" stays visible rather than the badge disappearing: an empty corner
   // would read as nothing to report, when the truth is missing inputs.
   return (
-    <div className="absolute bottom-3 left-3">
+    <div className="absolute bottom-2 left-2 sm:bottom-3 sm:left-3">
       {hero ? (
-        <span title={heroTitle(hero, peerLabel)} className="inline-flex items-baseline gap-1 rounded-full bg-cocoa-900 px-2.5 py-1 text-xs font-medium text-white/80 shadow-sm">
+        <span title={heroTitle(hero, peerLabel)} className="inline-flex items-baseline gap-1 rounded-full bg-cocoa-900 px-2 py-0.5 text-xs font-medium sm:px-2.5 sm:py-1 text-white/80 shadow-sm">
           {hero.short} <span className="text-sm font-bold text-white">{hero.value}</span>
         </span>
       ) : (
         <span
           title="Neither a rubric value nor a design rating has enough recorded input to score"
-          className="inline-flex rounded-full bg-white/90 px-2.5 py-1 text-xs font-medium text-cocoa-500 shadow-sm"
+          className="inline-flex rounded-full bg-white/90 px-2 py-0.5 text-xs sm:px-2.5 sm:py-1 font-medium text-cocoa-500 shadow-sm"
         >
           Unrated
         </span>

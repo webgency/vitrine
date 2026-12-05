@@ -9,7 +9,7 @@ export default async function DesignPage() {
   const watches = await getWatches();
 
   return (
-    <div className="space-y-6">
+    <div className="page-reading space-y-6">
       <div>
         <h1 className="text-2xl font-bold tracking-tight">Design appeal</h1>
         <p className="text-sm text-cocoa-500">

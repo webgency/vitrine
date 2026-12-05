@@ -392,7 +392,10 @@ export default function CollectionView({
         <CollectionTable watches={filtered} selected={selected} scoreSummaries={scoreSummaries}
           onToggleSelect={toggleSelect} onChangeWishlistTier={IS_STATIC ? undefined : changeWishlistTier} />
       ) : (
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        // Columns keep cards between ~290px and ~380px from a small tablet up,
+        // so the card needs only one narrow variant: the phone's two-up grid,
+        // styled by the card's unprefixed classes.
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3 xl:grid-cols-4 xl:gap-5 2xl:grid-cols-5">
           {filtered.map((watch) => (
             <WatchCard
               key={watch.id}

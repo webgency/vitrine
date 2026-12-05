@@ -12,7 +12,7 @@ export default async function EditWatchPage({ params }: { params: Promise<{ id: 
   if (!watch) notFound();
 
   return (
-    <div className="space-y-6">
+    <div className="page-reading space-y-6">
       <div className="flex items-center justify-between">
         <h1 className="text-2xl font-bold tracking-tight">
           Edit <span className="text-cocoa-400">·</span> {watch.brand} {watch.model}
