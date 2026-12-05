@@ -8,6 +8,7 @@ import {
   PriceBand,
   priceBandFor,
   RubricCategory,
+  VALUE_WEIGHTS,
 } from "./rubrics";
 
 export type { Dimension } from "./rubrics";
@@ -677,6 +678,10 @@ export const VALUE_DIMENSIONS: Dimension[] = ["movement", "wearability", "durabi
  * and durability alone put four of them at the top of the list (invariant 1:
  * the missing dimension is excluded, never filled, so the value is unrated).
  *
+ * Each dimension's gap from par counts at its VALUE_WEIGHTS weight: a third
+ * for movement and case profile, and durability capped at one price doubling
+ * (DURABILITY_MAX_VALUE_COST in rubrics.ts says why).
+ *
  * valueAttributionFromEvidence() splits this same sum into its parts for
  * display. Change one and the other must follow; a test checks that the two
  * agree for every watch in the data.
@@ -689,7 +694,10 @@ export function valueFromEvidence(
   if (!VALUE_DIMENSIONS.every((d) => raw[d] !== undefined && raw[d]!.coverage >= MIN_REFERENCE_COVERAGE[d])) {
     return undefined;
   }
-  const gap = VALUE_DIMENSIONS.reduce((sum, d) => sum + raw[d]!.raw - dimensionPar(d, priceUsd), 0) / VALUE_DIMENSIONS.length;
+  const gap = VALUE_DIMENSIONS.reduce(
+    (sum, d) => sum + (raw[d]!.raw - dimensionPar(d, priceUsd)) * VALUE_WEIGHTS[d as keyof typeof VALUE_WEIGHTS],
+    0
+  );
   return clamp01(PAR_SCORE + gap);
 }
 
@@ -720,16 +728,12 @@ export interface ValueAttribution {
  * reader looking for a weakness and "water resistance −14" names it. The split
  * follows scoreDimensionEvidence's weights (0.75 depth, 0.25 sapphire); value
  * requires both inputs (coverage 1), so both are known whenever this returns.
- *
- * `durabilityMaxCost` is for the calibration experiment only
- * (src/lib/value-calibration.ts): the most durability may cost, in value
- * units. Production leaves it unset, so durability weighs a full third.
+ * Durability's par is 1.00 at every price, so its shortfall is 1 - raw.
  */
 export function valueAttributionFromEvidence(
   raw: Partial<Record<Dimension, DimensionEvidence>>,
   specs: Watch["specs"],
-  priceUsd: number | undefined,
-  options: { durabilityMaxCost?: number } = {}
+  priceUsd: number | undefined
 ): ValueAttribution | undefined {
   // Production's gate, word for word: unrated stays unrated, never "at par".
   if (priceUsd === undefined || priceUsd <= 0) return undefined;
@@ -738,17 +742,16 @@ export function valueAttributionFromEvidence(
   }
   if (specs.waterResistanceM === undefined || specs.crystal === undefined) return undefined;
 
-  const share = 100 / VALUE_DIMENSIONS.length;
-  const durabilityScale = options.durabilityMaxCost === undefined ? share : options.durabilityMaxCost * 100;
   // Raw durability shortfall, 0 to -1, in its two parts.
   const depthShortfall = 0.75 * (waterResistanceScore(specs.waterResistanceM) - 1);
   const crystalShortfall = 0.25 * (isSapphireCrystal(specs.crystal) ? 0 : -1);
+  const points = (weight: number) => weight * 100;
 
   const contributions: ValueContribution[] = [
-    { part: "movement", points: (raw.movement!.raw - dimensionPar("movement", priceUsd)) * share },
-    { part: "case profile", points: (raw.wearability!.raw - dimensionPar("wearability", priceUsd)) * share },
-    { part: "water resistance", points: depthShortfall * durabilityScale },
-    { part: "crystal", points: crystalShortfall * durabilityScale },
+    { part: "movement", points: (raw.movement!.raw - dimensionPar("movement", priceUsd)) * points(VALUE_WEIGHTS.movement) },
+    { part: "case profile", points: (raw.wearability!.raw - dimensionPar("wearability", priceUsd)) * points(VALUE_WEIGHTS.wearability) },
+    { part: "water resistance", points: depthShortfall * points(VALUE_WEIGHTS.durability) },
+    { part: "crystal", points: crystalShortfall * points(VALUE_WEIGHTS.durability) },
   ];
   const gapPoints = contributions.reduce((sum, c) => sum + c.points, 0);
   const unclamped = PAR_SCORE * 100 + gapPoints;
@@ -757,11 +760,8 @@ export function valueAttributionFromEvidence(
 }
 
 /** valueAttributionFromEvidence for a whole watch, at its landed price. */
-export function valueAttribution(
-  watch: Watch,
-  options: { durabilityMaxCost?: number } = {}
-): ValueAttribution | undefined {
-  return valueAttributionFromEvidence(scoreDimensionEvidence(watch), watch.specs ?? {}, landedPriceUsd(watch), options);
+export function valueAttribution(watch: Watch): ValueAttribution | undefined {
+  return valueAttributionFromEvidence(scoreDimensionEvidence(watch), watch.specs ?? {}, landedPriceUsd(watch));
 }
 
 /**

@@ -2,7 +2,6 @@ import { describe, expect, it } from "vitest";
 import watchesData from "../../data/watches.json";
 import { computeStanding, formatValueAttribution, ValueAttribution, valueAttribution } from "./scoring";
 import { Watch } from "./types";
-import { cappedValueAttribution } from "./value-calibration";
 
 const watches = watchesData as Watch[];
 
@@ -49,9 +48,8 @@ describe("value attribution", () => {
   });
 
   it("names the spec that costs the value", () => {
-    expect(points(valueAttribution(fabrik), "water resistance")).toBeCloseTo(-14.4, 1);
     expect(formatValueAttribution(valueAttribution(fabrik)!)).toBe(
-      "−17 vs par: water resistance −14, case profile −2, movement −1"
+      "\u22127 vs par: water resistance \u22124, case profile \u22122, movement \u22121"
     );
   });
 
@@ -59,7 +57,6 @@ describe("value attribution", () => {
     const noCrystal = { ...fabrik, specs: { ...fabrik.specs, crystal: undefined } };
     expect(valueAttribution(noCrystal)).toBeUndefined();
     expect(computeStanding(noCrystal, [noCrystal]).valueAttribution).toBeUndefined();
-    expect(cappedValueAttribution(noCrystal)).toBeUndefined();
   });
 
   it("says when the 0-100 clamp hides part of the gap", () => {
@@ -72,31 +69,35 @@ describe("value attribution", () => {
   });
 });
 
-describe("durability capped at one price doubling (calibration experiment)", () => {
-  it("cuts the 50m penalty from 14 points to about 4", () => {
-    expect(points(cappedValueAttribution(fabrik), "water resistance")).toBeCloseTo(-4.3, 1);
-    expect(cappedValueAttribution(fabrik)!.valueScore).toBeCloseTo(0.433, 3);
+// DURABILITY_MAX_VALUE_COST in rubrics.ts: durability costs at most one price doubling.
+describe("durability capped at one price doubling", () => {
+  it("charges a 50m watch about 4 points against its 100m twin, not the 14 a full third did", () => {
+    expect(points(valueAttribution(fabrik), "water resistance")).toBeCloseTo(-4.3, 1);
+    expect(valueAttribution(fabrik)!.valueScore).toBeCloseTo(0.433, 3);
+    const twin = valueAttribution({ ...fabrik, specs: { ...fabrik.specs, waterResistanceM: 100 } })!;
+    expect((twin.valueScore - valueAttribution(fabrik)!.valueScore) * 100).toBeCloseTo(4.3, 1);
   });
 
   it("caps the whole durability span at 10 points", () => {
-    const worst = cappedValueAttribution({ ...fabrik, specs: { ...fabrik.specs, waterResistanceM: 30, crystal: "Mineral" } });
+    const worst = valueAttribution({ ...fabrik, specs: { ...fabrik.specs, waterResistanceM: 30, crystal: "Mineral" } });
     expect(points(worst, "water resistance") + points(worst, "crystal")).toBeCloseTo(-10, 9);
   });
 
   it("keeps the price slope at 10 points per doubling", () => {
-    const at = cappedValueAttribution(fabrik)!.valueScore;
-    const atDouble = cappedValueAttribution({ ...fabrik, price: { amount: 1888 * 2, currency: "USD" } })!.valueScore;
+    const at = valueAttribution(fabrik)!.valueScore;
+    const atDouble = valueAttribution({ ...fabrik, price: { amount: 1888 * 2, currency: "USD" } })!.valueScore;
     expect((at - atDouble) * 100).toBeCloseTo(10, 9);
   });
 
-  it("never lowers a watch's value, and leaves 100m-with-sapphire watches unchanged", () => {
+  it("costs nothing at 100m with sapphire, and never lifts a watch", () => {
     for (const watch of watches) {
-      const current = valueAttribution(watch);
-      const capped = cappedValueAttribution(watch);
-      if (!current || !capped) continue;
-      expect(capped.valueScore).toBeGreaterThanOrEqual(current.valueScore - 1e-12);
-      const full = (watch.specs.waterResistanceM ?? 0) >= 100 && /sapphire/i.test(watch.specs.crystal ?? "");
-      if (full && !current.clamped) expect(capped.valueScore).toBeCloseTo(current.valueScore, 9);
+      const attribution = valueAttribution(watch);
+      if (!attribution) continue;
+      const durability = points(attribution, "water resistance") + points(attribution, "crystal");
+      expect(durability).toBeLessThanOrEqual(0);
+      expect(durability).toBeGreaterThanOrEqual(-10 - 1e-9);
+      const full = (watch.specs.waterResistanceM ?? 0) >= 100 && /sapphire/i.test(watch.specs.crystal ?? "") && !/coated|mineral/i.test(watch.specs.crystal ?? "");
+      if (full) expect(durability).toBeCloseTo(0, 9);
     }
   });
 });
