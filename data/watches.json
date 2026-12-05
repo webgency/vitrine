@@ -6,9 +6,7 @@
     "status": "wishlist",
     "wishlistTier": "shortlist",
     "scoringCategory": "diver",
-    "designUniqueness": 5,
-    "designPreferenceElo": 1021.95,
-    "designComparisonCount": 14,
+    "designUniqueness": 4,
     "price": {
       "amount": 7100,
       "currency": "USD"
