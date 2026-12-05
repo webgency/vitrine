@@ -16,7 +16,7 @@ npm run validate:data      # schema and plausibility check for watches.json; fas
 npm run audit:data         # data acceptance criteria (every watch has a category, caliber match rate, …)
 npm run audit:calibers     # every recorded mechanical caliber must resolve to a tier
 npm run build:static       # GitHub Pages export, into out/
-npm run calibrate:scoring  # read-only comparison of current vs proposed scoring
+npm run calibrate:scoring  # read-only report of value and case profile by category, plus saved /calibration judgments
 npm run notify:targets     # target-met webhook notifications; use --dry first
 ```
 
@@ -33,6 +33,8 @@ npm run notify:targets     # target-met webhook notifications; use --dry first
 3. **Par is absolute.** A watch at par for its price scores 0.5. Par is a fixed line per dimension (`PAR` in `rubrics.ts`), the same for every category, so value compares across categories; its anchors are frozen constants, never refitted as watches are added. Peer groups range from a single watch to about ten, so they supply only the label and count; percentile ranking is gated behind `n >= 6`.
 
 **Value is built from three core dimensions** — movement, case profile, durability (`VALUE_DIMENSIONS`) — and is unrated unless all three are rated, so a quartz watch has no value score. Par rises 10 points per price doubling across them. Each gap from par counts at its `VALUE_WEIGHTS` weight in `rubrics.ts`: a third for movement and case profile, while durability can cost at most one price doubling (`DURABILITY_MAX_VALUE_COST`, 10 points), so 50m against 100m doesn't outweigh real differences in movement or case. caseCraft and bracelet show on the standing panel but stay out of value, because their inputs are recorded only when a brand publishes them.
+
+Category reaches value through one door: case profile expects extra thickness for a chronograph caliber (`CHRONOGRAPH_THICKNESS_ALLOWANCE_MM`) and for diver, GMT and sports cases (`CATEGORY_THICKNESS_ALLOWANCE_MM` in `scoring.ts`), via `thicknessAllowanceMm()`. Identical specs at an identical price otherwise value the same in every category; keep any new category input out of par and the other dimensions.
 
 `unratedReason()` mirrors the gates in `scoreDimensions()`. Change one and the other must follow. Likewise `valueAttributionFromEvidence()` (the standing panel's "Value −17 vs par: water resistance −14, …" line) splits `valueFromEvidence()` into per-spec points; `value-attribution.test.ts` checks that the two agree for every watch in the data.
 
@@ -64,7 +66,7 @@ npm run notify:targets     # target-met webhook notifications; use --dry first
 
 Both are conservative: they fill gaps and never overwrite. Keep it that way. They write `watches.json` directly, so store-level save rules such as `withCrystalArInference()` don't apply to them.
 
-`scripts/notify-targets.mjs` sends target-met notifications to `WATCH_NOTIFY_WEBHOOK_URL` (`WATCH_NOTIFY_WEBHOOK_FORMAT`: generic, slack or discord) and records what it sent in `data/notify-state.json`. `--refresh` runs the enrich script first; `--dry` sends nothing. `scripts/calibrate-scoring.ts` compares current and proposed scoring and never writes data.
+`scripts/notify-targets.mjs` sends target-met notifications to `WATCH_NOTIFY_WEBHOOK_URL` (`WATCH_NOTIFY_WEBHOOK_FORMAT`: generic, slack or discord) and records what it sent in `data/notify-state.json`. `--refresh` runs the enrich script first; `--dry` sends nothing. `scripts/calibrate-scoring.ts` reports production scores by category (the spread of category mean values is the number to watch) and never writes data; prototype a proposed rule there before adopting it into `scoring.ts`.
 
 ## Conventions
 

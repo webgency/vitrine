@@ -27,10 +27,12 @@ import {
   accuracyCredit,
   dimensionVerdict,
   CHRONOGRAPH_THICKNESS_ALLOWANCE_MM,
+  CATEGORY_THICKNESS_ALLOWANCE_MM,
+  thicknessAllowanceMm,
   caseProfileEvidence,
 } from "./scoring";
 import { CANONICAL_CALIBERS, isQuartzCaliber, isQuartzMovement, QUARTZ_MOVEMENTS } from "./calibers";
-import { DIMENSIONS, dimensionPar, PAR } from "./rubrics";
+import { DIMENSIONS, dimensionPar, PAR, VALUE_WEIGHTS } from "./rubrics";
 import { CURRENCIES } from "./types";
 import {
   RATES_AS_OF,
@@ -737,10 +739,19 @@ describe("value for money", () => {
     expect(coreSlope).toBeCloseTo(0.1, 10);
   });
 
-  it("values identical specs at an identical price the same in every category", () => {
-    const diver = computeStanding(complete(), []).valueScore;
-    const dress = computeStanding(complete({ scoringCategory: "dress", tags: ["dress"] }), []).valueScore;
-    expect(dress).toBe(diver);
+  it("values identical specs at an identical price the same in every category but for the case allowance", () => {
+    // Categories with no thickness allowance (dress, chronograph) value the
+    // same specs identically; the others differ only through case profile,
+    // by the allowance's effect at its value weight (CATEGORY_THICKNESS_ALLOWANCE_MM).
+    const diver = computeStanding(complete(), []);
+    const dress = computeStanding(complete({ scoringCategory: "dress", tags: ["dress"] }), []);
+    const chronograph = computeStanding(complete({ scoringCategory: "chronograph", tags: ["chronograph"] }), []);
+    expect(chronograph.valueScore).toBe(dress.valueScore);
+    expect(diver.dimensions.movement!.raw).toBe(dress.dimensions.movement!.raw);
+    expect(diver.dimensions.durability!.raw).toBe(dress.dimensions.durability!.raw);
+    const profileGap = diver.dimensions.wearability!.raw - dress.dimensions.wearability!.raw;
+    expect(profileGap).toBeGreaterThan(0);
+    expect(diver.valueScore! - dress.valueScore!).toBeCloseTo(profileGap * VALUE_WEIGHTS.wearability, 10);
   });
 
   it("leaves a quartz watch's value unrated rather than valuing it on case and durability alone", () => {
@@ -807,6 +818,39 @@ describe("chronograph thickness allowance", () => {
       specs: { ...specs, caliber: "SW200-1", movement: "automatic", complications: "Chronograph" },
     })).wearability!.raw;
     expect(threeHand).toBeCloseTo(caseProfileEvidence(specs)!.raw, 6);
+  });
+});
+
+describe("category thickness allowance", () => {
+  const diver = makeWatch({
+    scoringCategory: "diver",
+    price: { amount: 425, currency: "USD" },
+    specs: { caseDiameterMm: 40, caseThicknessMm: 14.1, caliber: "Miyota 8215", waterResistanceM: 150, crystal: "Sapphire" },
+  });
+
+  it("gives a diver its allowance without making a thick one look slim", () => {
+    const profile = scoreDimensionEvidence(diver).wearability!.raw;
+    expect(profile).toBeCloseTo(0.325);
+    expect(profile).toBeCloseTo(caseProfileEvidence(diver.specs, CATEGORY_THICKNESS_ALLOWANCE_MM.diver)!.raw, 6);
+    expect(profile).toBeLessThan(0.5);
+  });
+
+  it("adds to the chronograph allowance rather than replacing it", () => {
+    const specs = { caseDiameterMm: 41, caseThicknessMm: 15, caliber: "Sellita SW510", movement: "automatic" as const };
+    expect(thicknessAllowanceMm(specs, "gmt")).toBeCloseTo(CHRONOGRAPH_THICKNESS_ALLOWANCE_MM + 0.3, 6);
+    expect(thicknessAllowanceMm(specs, "chronograph")).toBe(CHRONOGRAPH_THICKNESS_ALLOWANCE_MM);
+    expect(thicknessAllowanceMm({ caliber: "SW200-1" })).toBe(0);
+  });
+
+  it("leaves dress watches where they were", () => {
+    const specs = { caseDiameterMm: 38, caseThicknessMm: 10, caliber: "SW200-1", movement: "automatic" as const };
+    const dress = scoreDimensionEvidence(makeWatch({ scoringCategory: "dress", specs })).wearability!.raw;
+    expect(dress).toBeCloseTo(caseProfileEvidence(specs)!.raw, 6);
+  });
+
+  it("keeps small price changes small in value", () => {
+    const at = (amount: number) => computeStanding({ ...diver, price: { amount, currency: "USD" } }, [diver]).valueScore!;
+    expect(Math.abs(at(501) - at(499))).toBeLessThan(0.002);
   });
 });
 

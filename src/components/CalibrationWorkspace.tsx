@@ -2,15 +2,14 @@
 
 import { useMemo, useState } from "react";
 import { CalibrationJudgment, ScoringBenchmark } from "@/lib/calibration-store";
+import { RubricCategory } from "@/lib/rubrics";
 import { Watch } from "@/lib/types";
 
 interface Candidate {
   watch: Watch;
-  currentValue: number;
-  proposedValue: number;
-  currentWearability?: number;
-  proposedWearability?: number;
-  change: number;
+  category: RubricCategory;
+  value: number;
+  wearability?: number;
 }
 
 const OPTIONS: Array<{ value: CalibrationJudgment; label: string }> = [
@@ -98,7 +97,7 @@ export default function CalibrationWorkspace({
         <div>
           <h1 className="text-2xl font-bold tracking-tight">Scoring calibration</h1>
           <p className="mt-1 max-w-3xl text-sm text-cocoa-500">
-            Judge the proposed score on its own merits. “Fair” means the proposed number matches your practical impression—not merely that it improved.
+            Judge each score as it stands today: the lowest, middle and highest value in every category. “Fair” means the number matches your practical impression of the watch.
           </p>
         </div>
         <div className="flex items-center gap-3">
@@ -120,26 +119,26 @@ export default function CalibrationWorkspace({
                 ) : null}
               </div>
               <div>
-                <p className="text-xs font-semibold uppercase tracking-wide text-cocoa-400">{candidate.watch.brand}</p>
+                <p className="text-xs font-semibold uppercase tracking-wide text-cocoa-400">{candidate.watch.brand} · {candidate.category}</p>
                 <h2 className="font-semibold text-cocoa-900">{candidate.watch.model}</h2>
                 <div className="mt-3 grid grid-cols-2 gap-3 text-sm">
                   <div className="rounded bg-cocoa-50 p-2">
                     <p className="text-xs text-cocoa-500">Value</p>
-                    <p><span className="text-cocoa-400">Current {candidate.currentValue}</span> → <strong>{candidate.proposedValue}</strong></p>
+                    <p><strong>{candidate.value}</strong></p>
                   </div>
                   <div className="rounded bg-cocoa-50 p-2">
-                  <p className="text-xs text-cocoa-500">Case profile</p>
-                    <p><span className="text-cocoa-400">Current {candidate.currentWearability ?? "—"}</span> → <strong>{candidate.proposedWearability ?? "—"}</strong></p>
+                    <p className="text-xs text-cocoa-500">Case profile</p>
+                    <p><strong>{candidate.wearability ?? "—"}</strong></p>
                   </div>
                 </div>
               </div>
               <div className="space-y-3">
                 <div className="text-xs font-semibold text-cocoa-600">
-                  <p>Proposed value score</p>
+                  <p>Value score</p>
                   <JudgmentButtons value={benchmark?.value} onChange={(value) => update(candidate.watch.id, { value })} />
                 </div>
                 <div className="text-xs font-semibold text-cocoa-600">
-                  <p>Proposed case-profile score</p>
+                  <p>Case-profile score</p>
                   <JudgmentButtons value={benchmark?.wearability} onChange={(wearability) => update(candidate.watch.id, { wearability })} />
                 </div>
                 <textarea

@@ -33,7 +33,7 @@ export const DIMENSION_LABELS: Record<Dimension, string> = {
 export const DIMENSION_BLURBS: Record<Dimension, string> = {
   movement: "Caliber tier, plus a chronograph credit, regulation and power reserve.",
   caseCraft: "Recorded case hardware and treatments: hardening, a sapphire or ceramic bezel insert, drilled lugs, and AR layers, scored on what is known. This does not rate visual finishing quality.",
-  wearability: "Objective case proportions from diameter, thickness, and—when recorded—lug-to-lug. Personal fit is rated separately.",
+  wearability: "Objective case proportions from diameter, thickness, and—when recorded—lug-to-lug, with extra height allowed for a chronograph module and for diver, GMT and sports cases. Personal fit is rated separately.",
   durability: "Water resistance on one scale for every category (full marks at 100m), plus a sapphire crystal. In value it can cost at most 10 points.",
   bracelet: "Bracelet hardware: whether one is included, micro-adjust clasp, quick-release.",
 };
@@ -107,6 +107,10 @@ export const CATEGORY_EXPECTATION: Record<
  * on it, while divers, held to 0.70-0.95 by a formula that topped out at 0.75
  * without an antimagnetic rating nobody records, sat 4 points below. Category
  * moved the average value by 8 points before any watch was looked at.
+ *
+ * Par stays one line. Category reaches value in one place only, on purpose:
+ * case profile allows diver, GMT and sports cases extra height
+ * (CATEGORY_THICKNESS_ALLOWANCE_MM in scoring.ts, adopted 2026-12-04).
  *
  * Par rises with price on a log scale: a fixed amount every time the price
  * doubles. Across the three dimensions value is built from (VALUE_DIMENSIONS

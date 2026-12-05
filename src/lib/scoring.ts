@@ -455,8 +455,36 @@ export function accuracyCredit(specSpd: number): number {
  * added would move scores for reasons that have nothing to do with them.
  */
 export const CHRONOGRAPH_THICKNESS_ALLOWANCE_MM = 1.5;
-export function thicknessAllowanceMm(specs: Watch["specs"]): number {
-  return isChronographCaliber(specs.caliber, specs.movement) ? CHRONOGRAPH_THICKNESS_ALLOWANCE_MM : 0;
+
+/**
+ * Extra case height each category's construction needs, on top of the
+ * chronograph allowance: a diver's thicker crystal, caseback and screw-down
+ * crown stack (1mm), a GMT's fourth-hand wheel (0.3mm), a sports watch
+ * between those and a dress watch (0.15mm). Chronograph adds nothing here,
+ * because the caliber's allowance above already covers the module. A watch
+ * with no resolvable category gets none, the same as an unrated value.
+ *
+ * Adopted from the calibrate:scoring experiment on 2026-12-04, the owner's
+ * call, knowing it gives thick categories case-profile credit in value, which
+ * is compared across categories. Measured then: diver case profile 47.9 ->
+ * 62.4 and value 49.0 -> 53.8 (now the highest category mean), GMT value
+ * 45.5 -> 46.9, sports 52.8 -> 53.6, dress and chronograph unchanged; 51 of
+ * 82 valued watches moved, none down. The spread of category mean values
+ * went from 8.4 to 9.3, and value's correlation with log price from -0.57 to
+ * -0.63. Frozen like the chronograph allowance: refitting as watches are added
+ * would move scores for reasons unrelated to them.
+ */
+export const CATEGORY_THICKNESS_ALLOWANCE_MM: Record<RubricCategory, number> = {
+  diver: 1,
+  chronograph: 0,
+  gmt: 0.3,
+  dress: 0,
+  sports: 0.15,
+};
+
+export function thicknessAllowanceMm(specs: Watch["specs"], category?: RubricCategory): number {
+  const chronograph = isChronographCaliber(specs.caliber, specs.movement) ? CHRONOGRAPH_THICKNESS_ALLOWANCE_MM : 0;
+  return chronograph + (category ? CATEGORY_THICKNESS_ALLOWANCE_MM[category] : 0);
 }
 
 export function scoreDimensionEvidence(watch: Watch): Partial<Record<Dimension, DimensionEvidence>> {
@@ -482,7 +510,7 @@ export function scoreDimensionEvidence(watch: Watch): Partial<Record<Dimension, 
     out.movement = evidence(caliberBase + chronoCredit + regBonus + prBonus, knownInputs, 3);
   }
 
-  const profile = caseProfileEvidence(s, thicknessAllowanceMm(s));
+  const profile = caseProfileEvidence(s, thicknessAllowanceMm(s, deriveCategory(watch)));
   if (profile) {
     // Thickness measured against what this diameter should cost, not as a bare
     // thickness/diameter ratio. A ratio assumes height scales with width, and
