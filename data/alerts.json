@@ -785,6 +785,91 @@
         "url": "https://erebuswatches.com/products/origin-gmt-classic-white",
         "condition": "new"
       }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mx37vsjj",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-11-30T12:01:06.367Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 800,
+          "currency": "USD"
+        },
+        "priceUsd": 800,
+        "asOf": "2026-11-30T12:00:41.306Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "price_drop-mv7hphuwkgbljl-mx37vsjj",
+      "watchId": "mv7hphuwkgbljl",
+      "type": "price_drop",
+      "createdAt": "2026-11-30T12:01:06.367Z",
+      "payload": {
+        "watch": "Monchard watches Regatta Blue on Strap",
+        "price": {
+          "amount": 550,
+          "currency": "USD"
+        },
+        "priceUsd": 550,
+        "asOf": "2026-11-30T12:00:55.887Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 580,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-11-02T12:01:21.590Z",
+        "dropPct": 0.0517,
+        "source": "monchardwatches.com",
+        "url": "https://monchardwatches.com/products/regatta-blue-on-strap?variant=57504123257205",
+        "condition": "new"
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mx7i7n2f",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-12-03T12:01:20.007Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 795,
+          "currency": "USD"
+        },
+        "priceUsd": 795,
+        "asOf": "2026-12-03T12:00:50.860Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mx8xntj3",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-12-04T12:01:35.295Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 792,
+          "currency": "USD"
+        },
+        "priceUsd": 792,
+        "asOf": "2026-12-04T12:00:48.298Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
     }
   ]
 }
