@@ -34,7 +34,7 @@ npm run notify:targets     # target-met webhook notifications; use --dry first
 
 **Value is built from three core dimensions** — movement, case profile, durability (`VALUE_DIMENSIONS`) — and is unrated unless all three are rated, so a quartz watch has no value score. Par rises 10 points per price doubling across them. caseCraft and bracelet show on the standing panel but stay out of value, because their inputs are recorded only when a brand publishes them.
 
-`unratedReason()` mirrors the gates in `scoreDimensions()`. Change one and the other must follow.
+`unratedReason()` mirrors the gates in `scoreDimensions()`. Change one and the other must follow. Likewise `valueAttributionFromEvidence()` (the standing panel's "Value −17 vs par: water resistance −14, …" line) splits `valueFromEvidence()` into per-spec points; `value-attribution.test.ts` checks that the two agree for every watch in the data.
 
 **Quality flags are tri-state: omitted is not false.** Each `qualityFlags` input counts only when recorded (`!== undefined`). `true` earns credit, an explicit `false` is recorded evidence of absence, and an omitted flag leaves its input unknown — it lowers evidence coverage, never the score. A stated AR layer count (`arLayers`) outranks a plain `arCoated`, so never reduce a count to the boolean. `withCrystalArInference()` in `src/lib/quality-flags.ts` fills an unset `arCoated` from crystal text that states AR, and runs on save (`addWatch` / `changeWatch`), not at score time; an explicit value always wins.
 

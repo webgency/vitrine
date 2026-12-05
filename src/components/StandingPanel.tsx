@@ -1,5 +1,14 @@
 import EvidenceCoverage from "./EvidenceCoverage";
-import { SCORE_CEILING, Standing, dimensionVerdict, unratedReason, type DimensionVerdict } from "@/lib/scoring";
+import {
+  SCORE_CEILING,
+  Standing,
+  dimensionVerdict,
+  namedValueParts,
+  signedPoints,
+  unratedReason,
+  type DimensionVerdict,
+  type ValueAttribution,
+} from "@/lib/scoring";
 import { DIMENSIONS, DIMENSION_BLURBS, DIMENSION_LABELS, type Dimension } from "@/lib/rubrics";
 import { movementNote } from "@/lib/movement-notes";
 import type { Watch } from "@/lib/types";
@@ -166,6 +175,41 @@ function ScoreTile({ label, value, caption }: { label: string; value?: number; c
   );
 }
 
+/**
+ * What moves the value score, in points: "Value −17 vs par: water resistance
+ * −14, case profile −2, movement −1". The meters below show each dimension
+ * against par but not what that costs in value, and a score can owe most of
+ * its gap to one spec. The sign is in the text, so the colour is only a cue.
+ */
+function ValueAttributionLine({ attribution }: { attribution: ValueAttribution }) {
+  const parts = namedValueParts(attribution);
+  const total = Math.round(attribution.gapPoints);
+  return (
+    <p className="mb-3 text-sm text-cocoa-600">
+      <span className="font-medium text-cocoa-800">
+        {total === 0 ? "Value at par" : `Value ${signedPoints(total)} vs par`}
+      </span>
+      {parts.length > 0 && (
+        <>
+          {": "}
+          {parts.map((part, index) => (
+            <span key={part.part}>
+              {index > 0 && ", "}
+              {part.part}{" "}
+              <span className={`tabular-nums ${part.points < 0 ? "text-amber-700" : "text-emerald-700"}`}>
+                {signedPoints(part.points)}
+              </span>
+            </span>
+          ))}
+        </>
+      )}
+      {attribution.clamped && (
+        <span className="text-cocoa-400"> · the score stops at {attribution.gapPoints < 0 ? 0 : 100}</span>
+      )}
+    </p>
+  );
+}
+
 export default function StandingPanel({ watch, standing }: { watch: Watch; standing: Standing }) {
   const rated = DIMENSIONS.filter((dimension) => standing.dimensions[dimension]);
   const ratedCount = rated.length;
@@ -212,6 +256,8 @@ export default function StandingPanel({ watch, standing }: { watch: Watch; stand
               <EvidenceCoverage watch={watch} standing={standing} />
             </div>
           </div>
+
+          {standing.valueAttribution && <ValueAttributionLine attribution={standing.valueAttribution} />}
 
           {standing.confidence === "low" && (
             <p className="mb-3 rounded-lg bg-amber-50 px-3 py-2 text-xs text-amber-800">
