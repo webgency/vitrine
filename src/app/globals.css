@@ -42,4 +42,11 @@ body {
   .card {
     @apply rounded-xl border border-cocoa-200 bg-white shadow-sm;
   }
+  /* The shell is wide so the collection, Value and Decide can show more
+     watches side by side. Pages read top to bottom — a watch's detail, the
+     alerts feed, forms — keep the old measure, centred, so lines and the
+     detail page's two columns don't stretch across a large screen. */
+  .page-reading {
+    @apply mx-auto max-w-6xl;
+  }
 }

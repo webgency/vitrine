@@ -46,15 +46,15 @@ export default async function RootLayout({
         <CollectionSearchProvider>
           <div className="min-h-screen">
             <header className="border-b border-cocoa-200 bg-white">
-              <div className="relative mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-4 px-4 py-5">
+              <div className="relative mx-auto flex max-w-screen-2xl flex-wrap items-center justify-between gap-x-8 gap-y-4 px-4 py-5">
                 <CollectionLink aria-label="Vitrine home" className="shrink-0 rounded-sm">
                   <BrandLogo />
                 </CollectionLink>
                 <HeaderNav alerts={alerts} forSale={forSale} finalists={finalistCount} />
               </div>
             </header>
-            <main className="mx-auto max-w-6xl px-4 py-8">{children}</main>
-            <footer className="mx-auto max-w-6xl px-4 py-8 text-center text-xs text-cocoa-400">
+            <main className="mx-auto max-w-screen-2xl px-4 py-8">{children}</main>
+            <footer className="mx-auto max-w-screen-2xl px-4 py-8 text-center text-xs text-cocoa-400">
               Vitrine · A considered collection.
             </footer>
           </div>

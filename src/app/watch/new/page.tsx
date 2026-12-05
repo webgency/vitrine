@@ -11,7 +11,7 @@ export default async function NewWatchPage() {
   // Only what the duplicate warning needs, not the whole collection.
   const tracked = trackedWatchKeys(await getWatches());
   return (
-    <div className="space-y-6">
+    <div className="page-reading space-y-6">
       <div className="flex items-center justify-between">
         <h1 className="text-2xl font-bold tracking-tight">Add a watch</h1>
         <Link href="/" className="btn-secondary">

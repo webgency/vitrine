@@ -142,7 +142,7 @@ export default async function AlertsPage() {
   const now = new Date();
 
   return (
-    <div className="space-y-6">
+    <div className="page-reading space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="text-2xl font-bold tracking-tight">Alerts</h1>

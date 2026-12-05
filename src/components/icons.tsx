@@ -8,10 +8,11 @@ import type { SVGProps } from "react";
  */
 type IconProps = SVGProps<SVGSVGElement> & { filled?: boolean };
 
-/** The round white button the card's icon rail is made of. 40px meets the
- * 24px minimum target with room, and keeps the rail one even column. */
+/** The round white button the card's icon rail is made of. 40px, or 32px in
+ * the phone's two-up grid: both clear the 24px minimum target, and the rail
+ * stays one even column inside a square image. */
 export function iconButtonClass(active = false): string {
-  return `inline-flex h-10 w-10 items-center justify-center rounded-full shadow-sm transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cocoa-900 disabled:cursor-not-allowed disabled:opacity-40 ${
+  return `inline-flex h-8 w-8 items-center sm:h-10 sm:w-10 justify-center rounded-full shadow-sm transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cocoa-900 disabled:cursor-not-allowed disabled:opacity-40 ${
     active ? "bg-cocoa-900 text-white" : "bg-white/95 text-cocoa-800 hover:bg-white hover:text-cocoa-950"
   }`;
 }

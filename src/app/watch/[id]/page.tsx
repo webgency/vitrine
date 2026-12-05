@@ -82,7 +82,7 @@ export default async function WatchDetailPage({ params }: { params: Promise<{ id
   // to do about it. Each chapter owns a fixed position so later chapters
   // (market, trade-up) fill their slot without reflowing the rest.
   return (
-    <div className="space-y-8">
+    <div className="page-reading space-y-8">
       <div className="flex items-center justify-between gap-4">
         <CollectionLink className="btn-secondary">
           ← Collection
