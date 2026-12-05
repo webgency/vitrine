@@ -63,7 +63,21 @@ co-author trailers.
 ### Flags
 
 `--dry` (gate and report, change nothing), `--no-push` (commit locally),
-`--quiet` (log only when something happens or breaks).
+`--quiet` (drop the per-step notes).
+
+Every run leaves exactly one dated line in the log, whatever happened —
+launchd adds no timestamps of its own, and under `--quiet` a healthy no-op
+logged nothing at all, so silence meant both "nothing to commit" and "the
+agent is not running":
+
+```
+2026-12-05T03:15:00Z nothing to do: no data changes
+2026-12-05T03:30:00Z committed 2d84218 and pushed to main: data: auto-sync (92 price moves, 4 alerts)
+2026-12-05T03:45:00Z aborted: audit:data failed, so nothing was committed
+```
+
+Failures go to stderr with the audit's own output on the lines beneath. Times
+are UTC, like every date stored in `watches.json`.
 
 ## Install
 

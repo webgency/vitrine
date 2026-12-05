@@ -217,9 +217,17 @@ function countAlerts(value) {
   return Array.isArray(value?.events) ? value.events.length : 0;
 }
 
+/** One line per outcome, for a log nobody reads until something looks wrong. */
+export function summaryLine(result) {
+  if (result.reason === "dry run") return `dry run: would commit ${result.subject}`;
+  if (result.committed && result.pushed) return `committed ${result.sha} and pushed to ${PUBLISHING_BRANCH}: ${result.subject}`;
+  if (result.committed) return `committed ${result.sha} but did not push: ${result.reason}`;
+  if (!result.ok) return `aborted: ${result.reason}`;
+  return `nothing to do: ${result.reason}`;
+}
+
 /** One pass: find data changes, gate them, commit, push. */
-export async function run(args = process.argv.slice(2), dependencies = {}) {
-  const options = parseArgs(args);
+async function pass(options, dependencies) {
   const cwd = dependencies.cwd ?? REPO_ROOT;
   const logger = dependencies.logger ?? console;
   const git = dependencies.git ?? makeGit(cwd);
@@ -228,14 +236,9 @@ export async function run(args = process.argv.slice(2), dependencies = {}) {
   const note = (message) => {
     if (!options.quiet) logger.log(message);
   };
-  const skip = (reason) => {
-    note(`Nothing committed: ${reason}`);
-    return { ok: true, committed: false, pushed: false, reason };
-  };
-  const stop = (reason) => {
-    logger.error(`Aborted: ${reason}`);
-    return { ok: false, committed: false, pushed: false, reason };
-  };
+  // Neither of these logs: every outcome is reported once, by run() below.
+  const skip = (reason) => ({ ok: true, committed: false, pushed: false, reason });
+  const stop = (reason, detail) => ({ ok: false, committed: false, pushed: false, reason, detail });
 
   const branch = await git(["rev-parse", "--abbrev-ref", "HEAD"]);
   if (branch !== PUBLISHING_BRANCH) {
@@ -276,7 +279,7 @@ export async function run(args = process.argv.slice(2), dependencies = {}) {
 
   for (const gate of GATES) {
     const result = await runGate(gate);
-    if (!result.ok) return stop(`${gate} failed, so nothing was committed:\n${result.output}`);
+    if (!result.ok) return stop(`${gate} failed, so nothing was committed`, result.output);
     note(`${gate}: ok`);
   }
 
@@ -324,7 +327,6 @@ export async function run(args = process.argv.slice(2), dependencies = {}) {
 
   await git(["commit", "--quiet", "-m", subject, "-m", body]);
   const sha = await git(["rev-parse", "--short", "HEAD"]);
-  logger.log(`Committed ${sha}: ${subject}`);
 
   if (!options.push) return { ok: true, committed: true, pushed: false, reason: "--no-push", sha, subject };
 
@@ -332,34 +334,48 @@ export async function run(args = process.argv.slice(2), dependencies = {}) {
   // into a long retry. Check cheaply first and keep the commit if it's down.
   const reachable = await git(["ls-remote", "--exit-code", "--heads", "origin", PUBLISHING_BRANCH], { allowFailure: true });
   if (reachable.code !== 0) {
-    logger.error(`Committed ${sha} but origin is unreachable; it will push on a later run.`);
-    return { ok: false, committed: true, pushed: false, reason: "origin unreachable", sha, subject };
+    return { ok: false, committed: true, pushed: false, reason: "origin is unreachable", detail: "It will push on a later run.", sha, subject };
   }
 
   await git(["fetch", "--quiet", "origin", PUBLISHING_BRANCH]);
   const behind = await git(["merge-base", "--is-ancestor", `origin/${PUBLISHING_BRANCH}`, "HEAD"], { allowFailure: true });
   if (behind.code !== 0) {
     if (status.other.length) {
-      logger.error(`Committed ${sha} but origin/${PUBLISHING_BRANCH} moved and the tree has other changes; not rebasing. Push it by hand.`);
-      return { ok: false, committed: true, pushed: false, reason: "remote moved, tree dirty", sha, subject };
+      return { ok: false, committed: true, pushed: false, reason: `origin/${PUBLISHING_BRANCH} moved and the tree has other changes, so it did not rebase`, detail: "Push it by hand.", sha, subject };
     }
     const rebase = await git(["rebase", `origin/${PUBLISHING_BRANCH}`], { allowFailure: true });
     if (rebase.code !== 0) {
       // Never leave a half-finished rebase behind: the app keeps writing here.
       await git(["rebase", "--abort"], { allowFailure: true });
-      logger.error(`Committed ${sha} but rebasing onto origin/${PUBLISHING_BRANCH} conflicted; rebase aborted. Resolve it by hand.`);
-      return { ok: false, committed: true, pushed: false, reason: "rebase conflict", sha, subject };
+      return { ok: false, committed: true, pushed: false, reason: `rebasing onto origin/${PUBLISHING_BRANCH} conflicted, so the rebase was aborted`, detail: "Resolve it by hand.", sha, subject };
     }
     note(`Rebased onto origin/${PUBLISHING_BRANCH}.`);
   }
 
   const push = await git(["push", "origin", `HEAD:${PUBLISHING_BRANCH}`], { allowFailure: true });
   if (push.code !== 0) {
-    logger.error(`Committed ${await git(["rev-parse", "--short", "HEAD"])} but the push failed; it will retry on a later run.\n${push.stderr ?? ""}`);
-    return { ok: false, committed: true, pushed: false, reason: "push failed", sha, subject };
+    return { ok: false, committed: true, pushed: false, reason: "the push failed", detail: `It will retry on a later run.\n${push.stderr ?? ""}`.trim(), sha: await git(["rev-parse", "--short", "HEAD"]), subject };
   }
-  logger.log(`Pushed to ${PUBLISHING_BRANCH}; Pages will redeploy.`);
   return { ok: true, committed: true, pushed: true, sha, subject };
+}
+
+/**
+ * Run one pass and report it in a single dated line, whatever happened.
+ * launchd writes no timestamps of its own, and under --quiet a healthy no-op
+ * used to log nothing at all — leaving silence to mean both "nothing to
+ * commit" and "the agent is not running".
+ */
+export async function run(args = process.argv.slice(2), dependencies = {}) {
+  const options = parseArgs(args);
+  const logger = dependencies.logger ?? console;
+  const now = dependencies.now ?? new Date();
+  const result = await pass(options, dependencies);
+
+  const line = `${now.toISOString().replace(/\.\d{3}Z$/, "Z")} ${summaryLine(result)}`;
+  if (result.ok) logger.log(line);
+  else logger.error(line);
+  if (result.detail) logger.error(result.detail);
+  return result;
 }
 
 const isDirect = process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url;

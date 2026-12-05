@@ -9,6 +9,7 @@ import {
   parsePorcelain,
   run,
   stableStringify,
+  summaryLine,
   summarizeWatchChanges,
 } from "./commit-data.mjs";
 
@@ -300,5 +301,70 @@ describe("run", () => {
     expect(result).toMatchObject({ ok: true, committed: true, pushed: false });
     expect(ran("commit")).toBe(true);
     expect(ran("push")).toBe(false);
+  });
+});
+
+describe("summaryLine", () => {
+  it("reports a push with the sha and subject", () => {
+    expect(summaryLine({ ok: true, committed: true, pushed: true, sha: "abc1234", subject: "data: auto-sync (2 alerts)" }))
+      .toBe("committed abc1234 and pushed to main: data: auto-sync (2 alerts)");
+  });
+
+  it("reports a commit that could not be pushed", () => {
+    expect(summaryLine({ ok: false, committed: true, pushed: false, sha: "abc1234", reason: "origin is unreachable" }))
+      .toBe("committed abc1234 but did not push: origin is unreachable");
+  });
+
+  it("distinguishes a healthy no-op from an abort", () => {
+    expect(summaryLine({ ok: true, committed: false, reason: "no data changes" })).toBe("nothing to do: no data changes");
+    expect(summaryLine({ ok: false, committed: false, reason: "audit:data failed" })).toBe("aborted: audit:data failed");
+  });
+});
+
+describe("logging", () => {
+  function recorder() {
+    const lines: Array<{ stream: "out" | "err"; text: string }> = [];
+    return {
+      lines,
+      logger: {
+        log: (text: string) => lines.push({ stream: "out", text }),
+        error: (text: string) => lines.push({ stream: "err", text }),
+      },
+    };
+  }
+
+  const at = new Date("2026-12-05T03:15:00.000Z");
+
+  it("leaves one dated line even when a quiet run has nothing to do", async () => {
+    const cwd = await workingTree();
+    const { git } = fakeGit({ "status --porcelain -z": "" });
+    const { lines, logger } = recorder();
+    await run(["--quiet"], { cwd, git, runGate: passingGates, logger, now: at });
+
+    expect(lines).toEqual([{ stream: "out", text: "2026-12-05T03:15:00Z nothing to do: no data changes" }]);
+  });
+
+  it("reports a commit on one line under --quiet", async () => {
+    const cwd = await workingTree();
+    const { git } = fakeGit();
+    const { lines, logger } = recorder();
+    await run(["--quiet"], { cwd, git, runGate: passingGates, logger, now: at });
+
+    expect(lines).toHaveLength(1);
+    expect(lines[0].text).toMatch(/^2026-12-05T03:15:00Z committed abc1234 and pushed to main: data: auto-sync/);
+  });
+
+  it("sends a failure to stderr and keeps the audit output beneath it", async () => {
+    const cwd = await workingTree();
+    const { git } = fakeGit();
+    const { lines, logger } = recorder();
+    const failing = async (gate: string) =>
+      gate === "audit:calibers" ? { ok: false, output: "unknown caliber: Foo 1" } : { ok: true, output: "" };
+    await run(["--quiet"], { cwd, git, runGate: failing, logger, now: at });
+
+    expect(lines).toEqual([
+      { stream: "err", text: "2026-12-05T03:15:00Z aborted: audit:calibers failed, so nothing was committed" },
+      { stream: "err", text: "unknown caliber: Foo 1" },
+    ]);
   });
 });
