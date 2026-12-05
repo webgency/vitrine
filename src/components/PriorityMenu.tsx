@@ -4,17 +4,21 @@ import { useEffect, useId, useRef, useState, type KeyboardEvent, type CSSPropert
 import { createPortal } from "react-dom";
 import { WISHLIST_TIERS, WISHLIST_TIER_LABELS, type WishlistTier } from "@/lib/types";
 import WishlistTierBadge from "./WishlistTierBadge";
+import { FlagIcon, iconButtonClass } from "./icons";
 
 const labelFor = (tier: WishlistTier | "") => tier ? WISHLIST_TIER_LABELS[tier] : "No priority";
 
 /** One control for reading and editing priority, with keyboard menu navigation.
  * A wishlist watch always has a priority (unset means watching), so "No
  * priority" is offered only where a tier doesn't apply, such as owned watches. */
-export default function PriorityMenu({ tier, watchName, onChange, allowNone = false }: {
+export default function PriorityMenu({ tier, watchName, onChange, allowNone = false, variant = "badge" }: {
   tier?: WishlistTier;
   watchName: string;
   onChange: (tier: WishlistTier | "") => Promise<boolean>;
   allowNone?: boolean;
+  /** "icon" is the collection card's rail button: a flag, filled only for
+   * shortlist, so the one tier worth seeing at a glance is the one that shows. */
+  variant?: "badge" | "icon";
 }) {
   const OPTIONS: (WishlistTier | "")[] = allowNone ? [...WISHLIST_TIERS, ""] : WISHLIST_TIERS;
   const [open, setOpen] = useState(false);
@@ -119,7 +123,10 @@ export default function PriorityMenu({ tier, watchName, onChange, allowNone = fa
         aria-haspopup="menu"
         aria-expanded={open}
         aria-controls={open ? id : undefined}
-        className="flex min-h-8 items-center gap-1 rounded-full text-xs text-cocoa-600 hover:bg-cocoa-50"
+        title={variant === "icon" ? `Priority: ${labelFor(tier ?? "")}` : undefined}
+        className={variant === "icon"
+          ? `${iconButtonClass()} ${tier === "pass" ? "!text-cocoa-300" : ""}`
+          : "flex min-h-8 items-center gap-1 rounded-full text-xs text-cocoa-600 hover:bg-cocoa-50"}
         onClick={() => open ? close() : show()}
         onKeyDown={event => {
           if (event.key === "ArrowDown" || event.key === "ArrowUp") {
@@ -128,8 +135,10 @@ export default function PriorityMenu({ tier, watchName, onChange, allowNone = fa
           }
         }}
       >
-        {tier ? <WishlistTierBadge tier={tier} /> : <span className="px-2">Set priority</span>}
-        <span aria-hidden="true" className="pr-2">▾</span>
+        {variant === "icon" ? <FlagIcon filled={tier === "shortlist"} /> : <>
+          {tier ? <WishlistTierBadge tier={tier} /> : <span className="px-2">Set priority</span>}
+          <span aria-hidden="true" className="pr-2">▾</span>
+        </>}
       </button>
       {/* A portal keeps the menu outside the compact table's scroll clipping. */}
       {open && createPortal(
