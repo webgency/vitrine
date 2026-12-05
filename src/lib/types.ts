@@ -73,6 +73,12 @@ export interface WatchSpecs {
   waterResistanceM?: number;
   crystal?: string;
   dialColor?: string;
+  /** How the dial is made, from DIAL_FINISHES. Displayed, never scored. */
+  dialFinish?: string;
+  /** Hour markers, from DIAL_INDICES. Displayed, never scored. */
+  dialIndices?: string;
+  /** How the hands are finished, from HAND_FINISHES. Displayed, never scored. */
+  handFinish?: string;
   braceletStrap?: string;
   complications?: string;
 }

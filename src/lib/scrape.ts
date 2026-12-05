@@ -845,8 +845,11 @@ const PARTIAL_COVERAGE = 0.6;
 /** How much of the spec form a scrape filled. A thin result says so rather
  * than presenting blank fields as a complete autofill. */
 export function specCoverage(specs: WatchSpecs | undefined): Pick<ScrapeResult, "specsFound" | "specsPossible" | "coverageNote"> {
-  const specsPossible = SPEC_FIELDS.length;
-  const specsFound = SPEC_FIELDS.filter(({ key }) => {
+  // Only fields autofill can fill: a hand-entered field would count as a miss
+  // on every page, however complete its spec panel.
+  const fillable = SPEC_FIELDS.filter((field) => field.autofilled !== false);
+  const specsPossible = fillable.length;
+  const specsFound = fillable.filter(({ key }) => {
     const value = specs?.[key];
     return value !== undefined && value !== "";
   }).length;

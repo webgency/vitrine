@@ -5,6 +5,7 @@ import { sellerErrors } from "../src/lib/seller-shape.mjs";
 import { alertStateErrors } from "../src/lib/alerts.mjs";
 import { SPEC_RANGES, inSpecRange } from "../src/lib/spec-ranges.mjs";
 import { plausibilityIssues } from "../src/lib/spec-plausibility.mjs";
+import { DIAL_FINISHES, DIAL_INDICES, HAND_FINISHES } from "../src/lib/dial-construction.mjs";
 import {
   CURRENCY_TO_USD,
   RATES_AS_OF,
@@ -38,6 +39,9 @@ const SPEC_TYPES = {
   waterResistanceM: "number",
   crystal: "string",
   dialColor: "string",
+  dialFinish: DIAL_FINISHES,
+  dialIndices: DIAL_INDICES,
+  handFinish: HAND_FINISHES,
   braceletStrap: "string",
   complications: "string",
 };
@@ -209,6 +213,8 @@ function checkSpecs(value, path, errors, warnings) {
     if (type === "number") checkPositiveNumber(specValue, specPath, errors);
     else if (type === "movement" && !MOVEMENTS.has(specValue)) errors.push(`${specPath} must be a known movement type`);
     else if (type === "string") checkString(specValue, specPath, errors);
+    // A list of allowed values: the dial construction fields, shared with the form.
+    else if (Array.isArray(type) && !type.includes(specValue)) errors.push(`${specPath} must be one of: ${type.join(", ")}`);
   }
   checkSpecPlausibility(value, path, errors, warnings);
 }

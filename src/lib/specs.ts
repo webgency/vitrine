@@ -1,5 +1,6 @@
 import { Dimension } from "./rubrics";
 import { MOVEMENT_TYPES, QualityFlags, WatchSpecs } from "./types";
+import { DIAL_FINISHES, DIAL_INDICES, HAND_FINISHES } from "./dial-construction.mjs";
 
 /** Detail-page chapter a spec or quality flag is listed under. */
 export type SpecChapterId = "case" | "dial" | "movement" | "strap";
@@ -20,6 +21,12 @@ export interface SpecField {
   /** For comparison highlighting: is a higher or lower value generally "better"? */
   prefer?: "higher" | "lower";
   chapter: SpecChapterId;
+  /**
+   * False for fields the scraper never fills. specCoverage() leaves them out,
+   * so adding a hand-entered field doesn't make every autofill read as more
+   * partial than it was.
+   */
+  autofilled?: false;
 }
 
 // Single source of truth for spec fields — drives the entry form, the detail
@@ -37,6 +44,11 @@ export const SPEC_FIELDS: SpecField[] = [
   { key: "waterResistanceM", label: "Water resistance", unit: "m", type: "number", prefer: "higher", chapter: "case" },
   { key: "crystal", label: "Crystal", type: "text", chapter: "dial" },
   { key: "dialColor", label: "Dial", type: "text", chapter: "dial" },
+  // How the dial and hands are made, as the brand states it. Never scored and
+  // never autofilled: see dial-construction.mjs for why on both counts.
+  { key: "dialFinish", label: "Dial finish", type: "select", options: DIAL_FINISHES, chapter: "dial", autofilled: false },
+  { key: "dialIndices", label: "Hour markers", type: "select", options: DIAL_INDICES, chapter: "dial", autofilled: false },
+  { key: "handFinish", label: "Hands", type: "select", options: HAND_FINISHES, chapter: "dial", autofilled: false },
   { key: "braceletStrap", label: "Bracelet / strap", type: "text", chapter: "strap" },
   // Complications are movement functions, even when they show on the dial.
   { key: "complications", label: "Complications", type: "text", chapter: "movement" },

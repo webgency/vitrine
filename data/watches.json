@@ -761,7 +761,10 @@
       "waterResistanceM": 50,
       "crystal": "Sapphire",
       "dialColor": "White (sector)",
-      "braceletStrap": "Leather (2 straps incl.)"
+      "braceletStrap": "Leather (2 straps incl.)",
+      "dialFinish": "grained / sandblasted",
+      "dialIndices": "applied",
+      "handFinish": "heat-blued"
     },
     "tags": [
       "dress"
@@ -1216,7 +1219,9 @@
       "waterResistanceM": 50,
       "crystal": "Curved/double-domed sapphire",
       "dialColor": "Imperial green",
-      "braceletStrap": "Leather"
+      "braceletStrap": "Leather",
+      "dialFinish": "enamel",
+      "dialIndices": "printed"
     },
     "tags": [
       "dress"
@@ -1293,7 +1298,8 @@
       "powerReserveHours": 40,
       "waterResistanceM": 200,
       "crystal": "Sapphire",
-      "complications": "GMT"
+      "complications": "GMT",
+      "dialFinish": "enamel"
     },
     "tags": [
       "gmt"
@@ -1346,7 +1352,8 @@
       "powerReserveHours": 72,
       "waterResistanceM": 300,
       "crystal": "Sapphire",
-      "dialColor": "Blue"
+      "dialColor": "Blue",
+      "dialFinish": "lacquer"
     },
     "tags": [
       "diver"
@@ -1395,7 +1402,8 @@
       "powerReserveHours": 66,
       "waterResistanceM": 100,
       "crystal": "Sapphire",
-      "dialColor": "Sunray blue"
+      "dialColor": "Sunray blue",
+      "dialFinish": "sunray"
     },
     "tags": [
       "chronograph"
@@ -1445,7 +1453,8 @@
       "crystal": "Sapphire",
       "dialColor": "Green",
       "braceletStrap": "Leather",
-      "complications": "GMT worldtimer (24 zones)"
+      "complications": "GMT worldtimer (24 zones)",
+      "dialFinish": "gradient / fumé"
     },
     "tags": [
       "gmt",
@@ -1519,7 +1528,9 @@
       "powerReserveHours": 65,
       "waterResistanceM": 200,
       "crystal": "Sapphire",
-      "dialColor": "Black"
+      "dialColor": "Black",
+      "dialFinish": "sunray",
+      "dialIndices": "applied"
     },
     "tags": [
       "gmt",
@@ -1668,7 +1679,8 @@
       "crystal": "Sapphire",
       "dialColor": "Espresso / chocolate",
       "braceletStrap": "Brown leather (quick-release)",
-      "complications": "Chronograph"
+      "complications": "Chronograph",
+      "dialFinish": "sunray"
     },
     "tags": [
       "chronograph"
@@ -2327,7 +2339,8 @@
       "powerReserveHours": 41,
       "waterResistanceM": 300,
       "crystal": "Sapphire",
-      "dialColor": "Arctic blue"
+      "dialColor": "Arctic blue",
+      "dialIndices": "applied"
     },
     "tags": [
       "diver"
@@ -2430,7 +2443,9 @@
       "waterResistanceM": 100,
       "crystal": "Sapphire crystal, medium blue tint, with anti-reflective coating",
       "braceletStrap": "Upcycled fire-hose strap",
-      "complications": "Chronograph"
+      "complications": "Chronograph",
+      "dialFinish": "matte",
+      "dialIndices": "sandwich"
     },
     "tags": [
       "chronograph"
@@ -2499,7 +2514,9 @@
       "waterResistanceM": 100,
       "crystal": "Sapphire (double-domed)",
       "dialColor": "Red",
-      "braceletStrap": "Upcycled fire-hose strap"
+      "braceletStrap": "Upcycled fire-hose strap",
+      "dialFinish": "matte",
+      "dialIndices": "sandwich"
     },
     "tags": [
       "sports"
@@ -2552,7 +2569,9 @@
       "waterResistanceM": 100,
       "crystal": "Sapphire (double-dome)",
       "dialColor": "Tiger eye",
-      "complications": "GMT worldtimer"
+      "complications": "GMT worldtimer",
+      "dialFinish": "stone / meteorite",
+      "handFinish": "polished"
     },
     "tags": [
       "gmt",
@@ -2606,7 +2625,9 @@
       "crystal": "Sapphire (double-dome)",
       "dialColor": "Panda",
       "braceletStrap": "Steel bracelet",
-      "complications": "Chronograph"
+      "complications": "Chronograph",
+      "dialFinish": "grained / sandblasted",
+      "dialIndices": "applied"
     },
     "tags": [
       "chronograph"
@@ -2763,7 +2784,9 @@
       "powerReserveHours": 56,
       "waterResistanceM": 200,
       "crystal": "Sapphire",
-      "complications": "GMT"
+      "complications": "GMT",
+      "dialFinish": "matte",
+      "dialIndices": "sandwich"
     },
     "tags": [
       "gmt"
@@ -3032,7 +3055,9 @@
       "powerReserveHours": 38,
       "waterResistanceM": 50,
       "crystal": "Sapphire",
-      "complications": "GMT"
+      "complications": "GMT",
+      "dialFinish": "guilloché",
+      "dialIndices": "applied"
     },
     "tags": [
       "dress"
@@ -3124,7 +3149,8 @@
       "movement": "automatic",
       "caliber": "NH35",
       "waterResistanceM": 200,
-      "crystal": "Sapphire"
+      "crystal": "Sapphire",
+      "dialFinish": "textured / embossed"
     },
     "tags": [
       "diver"
@@ -3172,7 +3198,8 @@
       "caliber": "TMI VK64 Meca-Quartz",
       "waterResistanceM": 50,
       "crystal": "Mineral",
-      "complications": "Chronograph, Tachymeter"
+      "complications": "Chronograph, Tachymeter",
+      "dialIndices": "applied"
     },
     "tags": [
       "chronograph"
@@ -3268,7 +3295,8 @@
       "caliber": "La Joux-Perret G101",
       "powerReserveHours": 68,
       "waterResistanceM": 50,
-      "crystal": "Sapphire"
+      "crystal": "Sapphire",
+      "dialFinish": "lacquer"
     },
     "tags": [
       "dress"
@@ -3320,7 +3348,9 @@
       "powerReserveHours": 63,
       "waterResistanceM": 100,
       "crystal": "Sapphire",
-      "complications": "Chronograph, GMT, Worldtimer, Moon phase"
+      "complications": "Chronograph, GMT, Worldtimer, Moon phase",
+      "dialFinish": "sunray",
+      "dialIndices": "applied"
     },
     "tags": [
       "chronograph"
@@ -3525,7 +3555,8 @@
       "caliber": "OT.G102",
       "powerReserveHours": 40,
       "waterResistanceM": 50,
-      "crystal": "Sapphire"
+      "crystal": "Sapphire",
+      "dialFinish": "guilloché"
     },
     "tags": [
       "dress"
@@ -3824,7 +3855,9 @@
       "caliber": "La Joux-Perret LJP G101",
       "powerReserveHours": 68,
       "waterResistanceM": 100,
-      "crystal": "Sapphire"
+      "crystal": "Sapphire",
+      "dialFinish": "textured / embossed",
+      "handFinish": "diamond-cut / faceted"
     },
     "tags": [
       "sports"
@@ -4096,7 +4129,8 @@
       "crystal": "Mineral",
       "dialColor": "Matte blue with 60-min chronograph, 24-hour indicator, and orange LumiNova® lume",
       "braceletStrap": "Leather",
-      "complications": "Chronograph, Tachymeter"
+      "complications": "Chronograph, Tachymeter",
+      "dialFinish": "matte"
     },
     "tags": [
       "chronograph"
@@ -4159,7 +4193,8 @@
       "waterResistanceM": 200,
       "crystal": "Sapphire",
       "dialColor": "Meteorite stone dial",
-      "braceletStrap": "316L stainless steel BoR (Beads-of-Rice) bracelet"
+      "braceletStrap": "316L stainless steel BoR (Beads-of-Rice) bracelet",
+      "dialFinish": "stone / meteorite"
     },
     "tags": [
       "dive",
@@ -4219,7 +4254,8 @@
       "crystal": "Sapphire",
       "dialColor": "Ombré Greenish-blue matt dial with modern stencil Arabic numerals",
       "braceletStrap": "316L stainless steel bracelet",
-      "complications": "GMT"
+      "complications": "GMT",
+      "dialFinish": "gradient / fumé"
     },
     "tags": [
       "gmt"
@@ -4281,7 +4317,10 @@
       "waterResistanceM": 150,
       "crystal": "Sapphire",
       "dialColor": "Blue sunburst finish Silver bezel Painted hour markers (Super-Luminova C1)",
-      "braceletStrap": "silicone"
+      "braceletStrap": "silicone",
+      "dialFinish": "sunray",
+      "dialIndices": "printed",
+      "handFinish": "polished"
     },
     "tags": [
       "diver"
@@ -4817,7 +4856,8 @@
       "waterResistanceM": 200,
       "crystal": "Sapphire",
       "dialColor": "Blue Dial Textured gradient",
-      "braceletStrap": "Italian leather (genuine) with Pin buckle."
+      "braceletStrap": "Italian leather (genuine) with Pin buckle.",
+      "dialIndices": "sandwich"
     },
     "tags": [
       "diver"
@@ -4905,7 +4945,8 @@
       "crystal": "Sapphire",
       "dialColor": "Green",
       "braceletStrap": "20mm stainless steel bracelet with fold-over safety clasp and push button; extra grey rPET strap",
-      "complications": "Date"
+      "complications": "Date",
+      "dialIndices": "applied"
     },
     "tags": [
       "diver"
@@ -5017,7 +5058,8 @@
       "waterResistanceM": 200,
       "crystal": "Sapphire",
       "dialColor": "etched dial",
-      "braceletStrap": "Silicone"
+      "braceletStrap": "Silicone",
+      "dialFinish": "textured / embossed"
     },
     "tags": [
       "sports"
@@ -5890,7 +5932,8 @@
       "powerReserveHours": 42,
       "waterResistanceM": 200,
       "crystal": "Sapphire",
-      "braceletStrap": "FKM Dive Strap - Black ($40 Value) / Quick Release - Khaki (+$0)"
+      "braceletStrap": "FKM Dive Strap - Black ($40 Value) / Quick Release - Khaki (+$0)",
+      "dialIndices": "applied"
     },
     "tags": [
       "diver"
@@ -6062,7 +6105,8 @@
       "waterResistanceM": 200,
       "crystal": "Flat sapphire",
       "braceletStrap": "FKM dive strap and quick-release khaki strap",
-      "complications": "Date"
+      "complications": "Date",
+      "dialFinish": "matte"
     },
     "tags": [
       "diver"
@@ -6128,7 +6172,9 @@
       "crystal": "Boxed sapphire with internal AR coating",
       "dialColor": "Green",
       "braceletStrap": "Agave Green St. Venere leather strap",
-      "complications": "GMT"
+      "complications": "GMT",
+      "dialFinish": "guilloché",
+      "dialIndices": "applied"
     },
     "tags": [
       "gmt"
@@ -6339,7 +6385,8 @@
       "waterResistanceM": 50,
       "crystal": "Sapphire",
       "braceletStrap": "Leather",
-      "complications": "Chronograph"
+      "complications": "Chronograph",
+      "dialFinish": "matte"
     },
     "tags": [
       "chronograph"
@@ -6445,7 +6492,9 @@
       "crystal": "German Hesalite box domed",
       "dialColor": "Black with red accents",
       "braceletStrap": "Leather (bracelet optional)",
-      "complications": "Chronograph (mechaquartz)"
+      "complications": "Chronograph (mechaquartz)",
+      "dialFinish": "textured / embossed",
+      "dialIndices": "applied"
     },
     "tags": [
       "chronograph",
@@ -6516,7 +6565,8 @@
       "crystal": "Domed sapphire AR both sides",
       "dialColor": "Blue sunburst",
       "braceletStrap": "Club Sport steel bracelet",
-      "complications": "Worldtimer / city ring / 24h home-time subdial"
+      "complications": "Worldtimer / city ring / 24h home-time subdial",
+      "dialFinish": "sunray"
     },
     "tags": [
       "gmt",
@@ -6584,7 +6634,8 @@
       "crystal": "Sapphire",
       "dialColor": "Skeleton / open-heart style",
       "braceletStrap": "Steel bracelet",
-      "complications": "Open-heart / skeleton display"
+      "complications": "Open-heart / skeleton display",
+      "dialFinish": "open-worked"
     },
     "tags": [
       "sports",
@@ -7337,7 +7388,10 @@
       "powerReserveHours": 38,
       "waterResistanceM": 100,
       "crystal": "Sapphire",
-      "complications": "Chronograph"
+      "complications": "Chronograph",
+      "dialFinish": "grained / sandblasted",
+      "dialIndices": "applied",
+      "handFinish": "polished"
     },
     "tags": [
       "chronograph"
@@ -7452,7 +7506,8 @@
       "crystal": "Sapphire",
       "dialColor": "Midnight blue sunburst dial with repurposed Mk1A Spitfire X4009 fueselage aluminium integrated at 6 o’clock",
       "braceletStrap": "Calf leather strap",
-      "complications": "Date; rotating 'Office GMT' bezel (no second time zone)"
+      "complications": "Date; rotating 'Office GMT' bezel (no second time zone)",
+      "dialFinish": "sunray"
     },
     "tags": [
       "sports"
@@ -7614,7 +7669,9 @@
       "waterResistanceM": 50,
       "crystal": "Sapphire",
       "dialColor": "White, textured",
-      "braceletStrap": "Italian leather (genuine) with Pin buckle"
+      "braceletStrap": "Italian leather (genuine) with Pin buckle",
+      "dialFinish": "textured / embossed",
+      "handFinish": "polished"
     },
     "tags": [
       "dress"
@@ -7668,7 +7725,8 @@
       "waterResistanceM": 50,
       "crystal": "Sapphire",
       "braceletStrap": "Genuine leather with dial-matching stitching and quick-release spring bars — comf",
-      "complications": "Chronograph, Tachymeter"
+      "complications": "Chronograph, Tachymeter",
+      "dialIndices": "applied"
     },
     "tags": [
       "chronograph"
@@ -7765,7 +7823,9 @@
       "caliber": "Sellita SW200",
       "waterResistanceM": 300,
       "crystal": "Sapphire",
-      "braceletStrap": "316L stainless steel bracelet, tapering 24 mm to 18 mm"
+      "braceletStrap": "316L stainless steel bracelet, tapering 24 mm to 18 mm",
+      "dialFinish": "textured / embossed",
+      "dialIndices": "applied"
     },
     "tags": [],
     "id": "mv2to452dpzm9l",
@@ -8208,7 +8268,8 @@
       "crystal": "Sapphire",
       "dialColor": "Textured dial",
       "braceletStrap": "Suede leather + rubber",
-      "complications": "date"
+      "complications": "date",
+      "dialFinish": "textured / embossed"
     },
     "tags": [
       "field"
@@ -8832,7 +8893,8 @@
       "crystal": "Sapphire",
       "dialColor": "Matte fumé tan dial",
       "braceletStrap": "Ribbed pass-through FKM rubber strap by StrapHabit ®",
-      "complications": "GMT"
+      "complications": "GMT",
+      "dialFinish": "gradient / fumé"
     },
     "tags": [
       "gmt"
@@ -9054,7 +9116,8 @@
       "movement": "automatic",
       "caliber": "Miyota 8215",
       "crystal": "Sapphire",
-      "braceletStrap": "brown smooth calf leather"
+      "braceletStrap": "brown smooth calf leather",
+      "dialFinish": "guilloché"
     },
     "tags": [
       "dress"
@@ -9107,7 +9170,8 @@
       "caliber": "Miyota 9039",
       "waterResistanceM": 50,
       "crystal": "Sapphire",
-      "braceletStrap": "Ice"
+      "braceletStrap": "Ice",
+      "dialFinish": "guilloché"
     },
     "tags": [
       "dress"
@@ -9159,7 +9223,8 @@
       "caliber": "Miyota 82S7",
       "waterResistanceM": 50,
       "crystal": "Sapphire",
-      "braceletStrap": "Sky Blue"
+      "braceletStrap": "Sky Blue",
+      "dialFinish": "grained / sandblasted"
     },
     "tags": [
       "dress"
@@ -9392,7 +9457,8 @@
       "movement": "automatic",
       "caliber": "Miyota 9039",
       "waterResistanceM": 250,
-      "crystal": "Sapphire"
+      "crystal": "Sapphire",
+      "dialIndices": "sandwich"
     },
     "tags": [
       "diver"
