@@ -676,6 +676,10 @@ export const VALUE_DIMENSIONS: Dimension[] = ["movement", "wearability", "durabi
  * coverage bar — a quartz watch has no movement score, and valuing it on case
  * and durability alone put four of them at the top of the list (invariant 1:
  * the missing dimension is excluded, never filled, so the value is unrated).
+ *
+ * valueAttributionFromEvidence() splits this same sum into its parts for
+ * display. Change one and the other must follow; a test checks that the two
+ * agree for every watch in the data.
  */
 export function valueFromEvidence(
   raw: Partial<Record<Dimension, DimensionEvidence>>,
@@ -687,6 +691,101 @@ export function valueFromEvidence(
   }
   const gap = VALUE_DIMENSIONS.reduce((sum, d) => sum + raw[d]!.raw - dimensionPar(d, priceUsd), 0) / VALUE_DIMENSIONS.length;
   return clamp01(PAR_SCORE + gap);
+}
+
+export type ValuePart = "movement" | "case profile" | "water resistance" | "crystal";
+
+export interface ValueContribution {
+  part: ValuePart;
+  /** Value points (0-100 scale) this part adds (+) or costs (-) against par. */
+  points: number;
+}
+
+export interface ValueAttribution {
+  valueScore: number;
+  /** Sum of the parts, in points; valueScore is 50 plus this, clamped to 0-100. */
+  gapPoints: number;
+  /** True when the clamp cut the score, so the parts sum past what it shows. */
+  clamped: boolean;
+  contributions: ValueContribution[];
+}
+
+/**
+ * Value split into what each core spec adds or costs against par, in points.
+ * The standing panel shows each dimension as a meter with a par tick, which
+ * says a dimension trails but not what that costs in value: a watch 17 points
+ * under par can owe 14 of them to a single spec, and the meters gave no hint.
+ *
+ * Durability is split into its two inputs, because "durability −14" sends the
+ * reader looking for a weakness and "water resistance −14" names it. The split
+ * follows scoreDimensionEvidence's weights (0.75 depth, 0.25 sapphire); value
+ * requires both inputs (coverage 1), so both are known whenever this returns.
+ *
+ * `durabilityMaxCost` is for the calibration experiment only
+ * (src/lib/value-calibration.ts): the most durability may cost, in value
+ * units. Production leaves it unset, so durability weighs a full third.
+ */
+export function valueAttributionFromEvidence(
+  raw: Partial<Record<Dimension, DimensionEvidence>>,
+  specs: Watch["specs"],
+  priceUsd: number | undefined,
+  options: { durabilityMaxCost?: number } = {}
+): ValueAttribution | undefined {
+  // Production's gate, word for word: unrated stays unrated, never "at par".
+  if (priceUsd === undefined || priceUsd <= 0) return undefined;
+  if (!VALUE_DIMENSIONS.every((d) => raw[d] !== undefined && raw[d]!.coverage >= MIN_REFERENCE_COVERAGE[d])) {
+    return undefined;
+  }
+  if (specs.waterResistanceM === undefined || specs.crystal === undefined) return undefined;
+
+  const share = 100 / VALUE_DIMENSIONS.length;
+  const durabilityScale = options.durabilityMaxCost === undefined ? share : options.durabilityMaxCost * 100;
+  // Raw durability shortfall, 0 to -1, in its two parts.
+  const depthShortfall = 0.75 * (waterResistanceScore(specs.waterResistanceM) - 1);
+  const crystalShortfall = 0.25 * (isSapphireCrystal(specs.crystal) ? 0 : -1);
+
+  const contributions: ValueContribution[] = [
+    { part: "movement", points: (raw.movement!.raw - dimensionPar("movement", priceUsd)) * share },
+    { part: "case profile", points: (raw.wearability!.raw - dimensionPar("wearability", priceUsd)) * share },
+    { part: "water resistance", points: depthShortfall * durabilityScale },
+    { part: "crystal", points: crystalShortfall * durabilityScale },
+  ];
+  const gapPoints = contributions.reduce((sum, c) => sum + c.points, 0);
+  const unclamped = PAR_SCORE * 100 + gapPoints;
+  const shown = Math.max(0, Math.min(100, unclamped));
+  return { valueScore: shown / 100, gapPoints, clamped: shown !== unclamped, contributions };
+}
+
+/** valueAttributionFromEvidence for a whole watch, at its landed price. */
+export function valueAttribution(
+  watch: Watch,
+  options: { durabilityMaxCost?: number } = {}
+): ValueAttribution | undefined {
+  return valueAttributionFromEvidence(scoreDimensionEvidence(watch), watch.specs ?? {}, landedPriceUsd(watch), options);
+}
+
+/**
+ * The parts worth naming, largest first: those that round to a whole point.
+ * Shared by the panel and the calibration report so they can't disagree.
+ */
+export function namedValueParts(attribution: ValueAttribution): ValueContribution[] {
+  return attribution.contributions
+    .filter((c) => Math.round(c.points) !== 0)
+    .sort((a, b) => Math.abs(b.points) - Math.abs(a.points));
+}
+
+/** A signed whole number with a real minus sign: "−14", "+6". */
+export function signedPoints(points: number): string {
+  const rounded = Math.round(points);
+  return `${rounded < 0 ? "−" : "+"}${Math.abs(rounded)}`;
+}
+
+/** One line, e.g. "−17 vs par: water resistance −14, case profile −2, movement −1". */
+export function formatValueAttribution(attribution: ValueAttribution): string {
+  const parts = namedValueParts(attribution).map((c) => `${c.part} ${signedPoints(c.points)}`);
+  const total = Math.round(attribution.gapPoints);
+  const head = total === 0 ? "at par" : `${signedPoints(total)} vs par`;
+  return parts.length ? `${head}: ${parts.join(", ")}` : head;
 }
 
 export interface Standing {
@@ -703,6 +802,8 @@ export interface Standing {
   qualityScore?: number;
   /** Core specs relative to par at the landed price; see valueFromEvidence. */
   valueScore?: number;
+  /** valueScore split into what each core spec adds or costs; present exactly when valueScore is. */
+  valueAttribution?: ValueAttribution;
   /** How much applicable source evidence is recorded, from 0-1. */
   evidenceCoverage: number;
   confidence: "low" | "medium" | "high";
@@ -841,6 +942,7 @@ export function computeStanding(watch: Watch, allWatches: Watch[]): Standing {
   const qualityScore = compositeQuality(raw);
 
   const valueScore = valueFromEvidence(raw, usd);
+  const valueParts = valueScore === undefined ? undefined : valueAttributionFromEvidence(raw, watch.specs ?? {}, usd);
 
   // Optional peer-relative rank, only meaningful once the group is big enough.
   let qualityPercentile: number | undefined;
@@ -867,6 +969,7 @@ export function computeStanding(watch: Watch, allWatches: Watch[]): Standing {
     unrated: DIMENSIONS.filter((dimension) => raw[dimension] === undefined),
     qualityScore,
     valueScore,
+    valueAttribution: valueParts,
     evidenceCoverage,
     confidence: confidenceFor(evidenceCoverage),
     qualityPercentile,
