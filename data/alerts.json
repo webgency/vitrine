@@ -890,6 +890,26 @@
           "currency": "USD"
         }
       }
+    },
+    {
+      "id": "fresh_offer-mqva0pezshklga-mxg2v09y",
+      "watchId": "mqva0pezshklga",
+      "type": "fresh_offer",
+      "createdAt": "2026-12-09T12:01:31.942Z",
+      "payload": {
+        "watch": "Nivada Grenchen White Lollipop Manual INTER.BEZEL",
+        "price": {
+          "amount": 1975,
+          "currency": "USD"
+        },
+        "priceUsd": 1975,
+        "asOf": "2026-12-09T12:00:42.782Z",
+        "basis": "listed",
+        "kind": "new",
+        "source": "nivadagrenchenofficial.com",
+        "url": "https://nivadagrenchenofficial.com/collections/chronomaster-watches/products/manual-86011wm01",
+        "condition": "new"
+      }
     }
   ]
 }
