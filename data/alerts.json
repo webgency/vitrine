@@ -910,6 +910,26 @@
         "url": "https://nivadagrenchenofficial.com/collections/chronomaster-watches/products/manual-86011wm01",
         "condition": "new"
       }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mxixqp2g",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-12-11T12:01:31.240Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 795,
+          "currency": "USD"
+        },
+        "priceUsd": 795,
+        "asOf": "2026-12-11T12:01:01.974Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
     }
   ]
 }
