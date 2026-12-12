@@ -930,6 +930,51 @@
           "currency": "USD"
         }
       }
+    },
+    {
+      "id": "price_drop-w08-mxkd6izd",
+      "watchId": "w08",
+      "type": "price_drop",
+      "createdAt": "2026-12-12T12:01:30.265Z",
+      "payload": {
+        "watch": "Furlan Marri White Sector",
+        "price": {
+          "amount": 1449,
+          "currency": "USD"
+        },
+        "priceUsd": 1449,
+        "asOf": "2026-12-12T12:00:09.421Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 1529,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-11-06T12:00:08.572Z",
+        "dropPct": 0.0523,
+        "source": "furlanmarri.com",
+        "url": "https://www.furlanmarri.com/products/white-sector-2161-a",
+        "condition": "new"
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mxkd6izd",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-12-12T12:01:30.265Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 792,
+          "currency": "USD"
+        },
+        "priceUsd": 792,
+        "asOf": "2026-12-12T12:00:59.524Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
     }
   ]
 }
