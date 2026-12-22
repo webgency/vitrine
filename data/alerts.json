@@ -1085,6 +1085,26 @@
         "url": "https://ubiqwatches.com/products/trek-coralglow",
         "condition": "new"
       }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mxynl214",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-12-22T12:01:30.760Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 785,
+          "currency": "USD"
+        },
+        "priceUsd": 785,
+        "asOf": "2026-12-22T12:01:00.290Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
     }
   ]
 }

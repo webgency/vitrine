@@ -11,7 +11,7 @@
       "amount": 7100,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:04.425Z",
+    "priceUpdatedAt": "2026-12-22T12:00:01.839Z",
     "qualityFlags": {
       "accuracySpecSpd": 6,
       "antimagneticAm": 1200000,
@@ -27,7 +27,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:03.849Z"
+        "observedAt": "2026-12-22T12:00:00.774Z"
       }
     ],
     "imageUrl": "https://img.chrono24.com/images/uhren/mzvkgpu91xkq-8j7fajs0uwzizuh3vs6y9vr5-ExtraLarge.jpg",
@@ -65,7 +65,7 @@
       "amount": 1020,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:05.116Z",
+    "priceUpdatedAt": "2026-12-22T12:00:02.359Z",
     "priceHistory": [
       {
         "price": {
@@ -97,7 +97,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:04.426Z"
+        "observedAt": "2026-12-22T12:00:01.840Z"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0888/4918/7118/files/ALD-DT01-G-ELBK-R-GBKL.jpg?v=1756878544",
@@ -133,7 +133,7 @@
       "amount": 1640,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:06.155Z",
+    "priceUpdatedAt": "2026-12-22T12:00:03.353Z",
     "priceHistory": [
       {
         "price": {
@@ -166,7 +166,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:05.117Z"
+        "observedAt": "2026-12-22T12:00:02.359Z"
       }
     ],
     "imageUrl": "https://www.christopherward.com/dw/image/v2/BDWD_PRD/on/demandware.static/-/Sites-cw-master-catalog/default/dw2e263a46/images/WATCHES/C60-42ADA31-S0KW3-B0/C60-42ADA31-S0KW3-B0_Picture_1.jpg",
@@ -202,7 +202,7 @@
       "amount": 1810,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:07.249Z",
+    "priceUpdatedAt": "2026-12-22T12:00:03.779Z",
     "priceHistory": [
       {
         "price": {
@@ -233,7 +233,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:06.155Z"
+        "observedAt": "2026-12-22T12:00:03.353Z"
       }
     ],
     "imageUrl": "https://echoneutra.com/cdn/shop/collections/Rivanera-cover.jpg?v=1763739166",
@@ -266,10 +266,10 @@
     "designPreferenceElo": 1067.36,
     "designComparisonCount": 14,
     "price": {
-      "amount": 1443,
+      "amount": 1446,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:08.819Z",
+    "priceUpdatedAt": "2026-12-22T12:00:05.290Z",
     "priceHistory": [
       {
         "price": {
@@ -622,6 +622,14 @@
         },
         "date": "2026-12-21T12:00:08.819Z",
         "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1446,
+          "currency": "USD"
+        },
+        "date": "2026-12-22T12:00:05.290Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -634,11 +642,11 @@
         "url": "https://www.furlanmarri.com/products/white-sector-2161-a",
         "retailer": "furlanmarri.com",
         "price": {
-          "amount": 1443,
+          "amount": 1446,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:07.249Z",
+        "observedAt": "2026-12-22T12:00:03.779Z",
         "askHistory": [
           {
             "price": {
@@ -982,6 +990,14 @@
             },
             "date": "2026-12-21T12:00:07.249Z",
             "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1446,
+              "currency": "USD"
+            },
+            "date": "2026-12-22T12:00:03.779Z",
+            "source": "scrape"
           }
         ]
       }
@@ -1019,10 +1035,10 @@
     "designPreferenceElo": 1032.36,
     "designComparisonCount": 14,
     "price": {
-      "amount": 1560,
+      "amount": 1558,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:09.611Z",
+    "priceUpdatedAt": "2026-12-22T12:00:06.239Z",
     "priceHistory": [
       {
         "price": {
@@ -1311,6 +1327,14 @@
         },
         "date": "2026-12-19T12:00:09.417Z",
         "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 1558,
+          "currency": "USD"
+        },
+        "date": "2026-12-22T12:00:06.239Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -1324,11 +1348,11 @@
         "url": "https://beaubleu-paris.com/products/seconde-francaise-vert-imperial",
         "retailer": "beaubleu-paris.com",
         "price": {
-          "amount": 1560,
+          "amount": 1558,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:08.819Z",
+        "observedAt": "2026-12-22T12:00:05.290Z",
         "askHistory": [
           {
             "price": {
@@ -1600,6 +1624,14 @@
             },
             "date": "2026-12-19T12:00:08.429Z",
             "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 1558,
+              "currency": "USD"
+            },
+            "date": "2026-12-22T12:00:05.290Z",
+            "source": "scrape"
           }
         ]
       }
@@ -1640,7 +1672,7 @@
       "amount": 2450,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:10.262Z",
+    "priceUpdatedAt": "2026-12-22T12:00:07.827Z",
     "priceHistory": [
       {
         "price": {
@@ -1681,7 +1713,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:09.611Z"
+        "observedAt": "2026-12-22T12:00:06.239Z"
       }
     ],
     "imageUrl": "https://serica-watches.com/cdn/shop/files/8315-2-3h-expediton-packshot_web_01.jpg?v=1764169327&width=1920",
@@ -1718,7 +1750,7 @@
       "amount": 2200,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:10.740Z",
+    "priceUpdatedAt": "2026-12-22T12:00:10.115Z",
     "qualityFlags": {
       "antimagneticAm": 4800,
       "sapphireBezelInsert": false,
@@ -1735,7 +1767,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:10.262Z"
+        "observedAt": "2026-12-22T12:00:07.828Z"
       }
     ],
     "imageUrl": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-hydroconquest-l3-788-4-96-6-225bb5-hero.png",
@@ -1772,7 +1804,7 @@
       "amount": 3700,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:11.468Z",
+    "priceUpdatedAt": "2026-12-22T12:00:10.498Z",
     "qualityFlags": {
       "sapphireBezelInsert": false
     },
@@ -1785,7 +1817,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:10.741Z"
+        "observedAt": "2026-12-22T12:00:10.115Z"
       }
     ],
     "imageUrl": "https://api.ecom.longines.com/media/catalog/product/w/a/watch-collection-longines-spirit-chronograph-l3-820-4-93-0-8c1449-hero.png",
@@ -1821,7 +1853,7 @@
       "amount": 3495,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:13.463Z",
+    "priceUpdatedAt": "2026-12-22T12:00:11.050Z",
     "qualityFlags": {
       "sapphireBezelInsert": false,
       "braceletIncluded": false
@@ -1835,7 +1867,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:11.468Z"
+        "observedAt": "2026-12-22T12:00:10.498Z"
       }
     ],
     "imageUrl": "https://www.raymond-weil.com/cdn/shop/files/RW_FREELANCER_2765-SBC-52001_FRONT_WEB.png?v=1755000750&width=1920",
@@ -1950,7 +1982,7 @@
       "amount": 278,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:16.068Z",
+    "priceUpdatedAt": "2026-12-22T12:00:12.248Z",
     "qualityFlags": {
       "accuracySpecSpd": 40,
       "sapphireBezelInsert": false,
@@ -1967,7 +1999,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:13.935Z"
+        "observedAt": "2026-12-22T12:00:11.846Z"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0771/3174/3532/files/2026-05-23_13-42-03_B_R8_S4_B.png?v=1779983994",
@@ -2048,7 +2080,7 @@
       "amount": 375,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:18.472Z",
+    "priceUpdatedAt": "2026-12-22T12:00:14.173Z",
     "qualityFlags": {
       "quickRelease": true
     },
@@ -2061,7 +2093,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:18.026Z"
+        "observedAt": "2026-12-22T12:00:13.728Z"
       }
     ],
     "imageUrl": "https://www.brew-watches.com/cdn/shop/files/BREWRETROGRAPHFRONTESPRESSODIAL-SD_3000x.jpg?v=1700672997",
@@ -2098,7 +2130,7 @@
       "amount": 758,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:22.035Z",
+    "priceUpdatedAt": "2026-12-22T12:00:15.760Z",
     "qualityFlags": {
       "sapphireBezelInsert": false,
       "ceramicBezelInsert": true,
@@ -2114,7 +2146,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:18.472Z"
+        "observedAt": "2026-12-22T12:00:14.174Z"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/1833/5921/products/magrette_mpp-blue-dial-4.jpg?v=1585500305",
@@ -2151,7 +2183,7 @@
       "amount": 3495,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:22.628Z",
+    "priceUpdatedAt": "2026-12-22T12:00:16.354Z",
     "qualityFlags": {
       "microAdjustClasp": false,
       "braceletIncluded": false
@@ -2165,7 +2197,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:22.035Z"
+        "observedAt": "2026-12-22T12:00:15.760Z"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0585/2849/7851/products/Massena-LAB-Uni-Racer-White-Front-image-web-size.jpg?v=1626289939",
@@ -2198,10 +2230,10 @@
     "designPreferenceElo": 951.58,
     "designComparisonCount": 15,
     "price": {
-      "amount": 394,
+      "amount": 395,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:23.162Z",
+    "priceUpdatedAt": "2026-12-22T12:00:19.111Z",
     "priceHistory": [
       {
         "price": {
@@ -2490,6 +2522,14 @@
         },
         "date": "2026-12-21T12:00:23.162Z",
         "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 395,
+          "currency": "USD"
+        },
+        "date": "2026-12-22T12:00:19.111Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -2502,11 +2542,11 @@
         "url": "https://www.melbournewatch.com.au/products/fitzroy-auto-brown",
         "retailer": "melbournewatch.com.au",
         "price": {
-          "amount": 394,
+          "amount": 395,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:22.629Z",
+        "observedAt": "2026-12-22T12:00:16.355Z",
         "askHistory": [
           {
             "price": {
@@ -2778,6 +2818,14 @@
             },
             "date": "2026-12-21T12:00:22.629Z",
             "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 395,
+              "currency": "USD"
+            },
+            "date": "2026-12-22T12:00:16.355Z",
+            "source": "scrape"
           }
         ]
       }
@@ -2817,7 +2865,7 @@
       "amount": 375,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:24.439Z",
+    "priceUpdatedAt": "2026-12-22T12:00:20.639Z",
     "priceHistory": [
       {
         "price": {
@@ -2858,7 +2906,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:23.162Z",
+        "observedAt": "2026-12-22T12:00:19.111Z",
         "askHistory": [
           {
             "price": {
@@ -2918,7 +2966,7 @@
       "amount": 1999,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:25.076Z",
+    "priceUpdatedAt": "2026-12-22T12:00:21.662Z",
     "qualityFlags": {
       "microAdjustClasp": true,
       "braceletIncluded": true
@@ -2932,7 +2980,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:24.439Z"
+        "observedAt": "2026-12-22T12:00:20.640Z"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0387/4989/files/5A_v2.jpg?v=1761230249",
@@ -2985,7 +3033,7 @@
           "currency": "GBP"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:25.076Z"
+        "observedAt": "2026-12-22T12:00:21.662Z"
       }
     ],
     "imageUrl": "https://williamwoodwatches.com/cdn/shop/files/Triumph_Red_Orange_Strap_Front.png?v=1757633137&width=1920",
@@ -3039,7 +3087,7 @@
           "currency": "GBP"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:27.926Z",
+        "observedAt": "2026-12-22T12:00:22.779Z",
         "askHistory": [
           {
             "price": {
@@ -3111,7 +3159,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:28.321Z"
+        "observedAt": "2026-12-22T12:00:23.788Z"
       }
     ],
     "imageUrl": "https://cdn.baltic-watches.com/f/73554/2657x3543/7e7a1975c8/heure-du-monde-closeup-face-oeil-de-tigre.jpg?width=1920",
@@ -3166,7 +3214,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:30.914Z"
+        "observedAt": "2026-12-22T12:00:26.443Z"
       }
     ],
     "imageUrl": "https://cdn.baltic-watches.com/f/73554/2000x2000/0e9f21ce7e/tricompax-panda-zoom.jpg?width=1080",
@@ -3251,7 +3299,7 @@
       "amount": 850,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:34.983Z",
+    "priceUpdatedAt": "2026-12-22T12:00:34.396Z",
     "qualityFlags": {
       "arLayers": 1,
       "sapphireBezelInsert": false,
@@ -3268,7 +3316,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:31.711Z"
+        "observedAt": "2026-12-22T12:00:31.997Z"
       },
       {
         "url": "https://www.reddit.com/r/Watchexchange/comments/1wdmhkr/wts_tissot_gentleman_38mm_in_green/",
@@ -3329,7 +3377,7 @@
           "currency": "CHF"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:34.983Z"
+        "observedAt": "2026-12-22T12:00:34.396Z"
       }
     ],
     "imageUrl": "https://arlingtonwatchworks.com/cdn/shop/files/DSC_0032_49565026-2e97-41fb-a808-9b054d843753.jpg",
@@ -3364,7 +3412,7 @@
       "amount": 899,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:37.678Z",
+    "priceUpdatedAt": "2026-12-22T12:00:36.007Z",
     "priceHistory": [
       {
         "price": {
@@ -3390,7 +3438,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:37.168Z"
+        "observedAt": "2026-12-22T12:00:35.372Z"
       }
     ],
     "imageUrl": "https://cdn.prod.website-files.com/6702f7eacc80ac9600304e88/6a1dfac56ed6f4debed17892_TWC_TouringGMT2_Lefty_3c9a4875-adfe-495b-9316-a2a1eba0c736.avif",
@@ -3440,7 +3488,7 @@
           "currency": "CHF"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:37.678Z"
+        "observedAt": "2026-12-22T12:00:36.007Z"
       }
     ],
     "imageUrl": "https://albishorn-watches.ch/content/4b12aa5b51d6e6cb57ca0e34dcb800e1/alb-maxigraph-face-rouge.png",
@@ -3476,7 +3524,7 @@
       "amount": 445,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:39.765Z",
+    "priceUpdatedAt": "2026-12-22T12:00:37.801Z",
     "priceHistory": [
       {
         "price": {
@@ -3534,7 +3582,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:39.463Z",
+        "observedAt": "2026-12-22T12:00:37.391Z",
         "askHistory": [
           {
             "price": {
@@ -3598,7 +3646,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:39.766Z"
+        "observedAt": "2026-12-22T12:00:37.801Z"
       }
     ],
     "imageUrl": "https://outoforderwatches.com/cdn/shop/files/ooo_forma_Aurum_Noir_Frontale_-_out_of_order.png?v=1781192482&width=1920",
@@ -3635,7 +3683,7 @@
       "amount": 445,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:40.610Z",
+    "priceUpdatedAt": "2026-12-22T12:00:38.766Z",
     "priceHistory": [
       {
         "price": {
@@ -3679,7 +3727,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:40.478Z",
+        "observedAt": "2026-12-22T12:00:38.582Z",
         "askHistory": [
           {
             "price": {
@@ -3729,7 +3777,7 @@
       "amount": 495,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:41.124Z",
+    "priceUpdatedAt": "2026-12-22T12:00:39.344Z",
     "qualityFlags": {
       "braceletIncluded": false
     },
@@ -3742,7 +3790,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:40.611Z"
+        "observedAt": "2026-12-22T12:00:38.766Z"
       }
     ],
     "imageUrl": "https://depancel.com/cdn/shop/files/allure-mono-eye-green-face-rubber.jpg?v=1775722343&width=1024",
@@ -3778,7 +3826,7 @@
       "amount": 1975,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:41.758Z",
+    "priceUpdatedAt": "2026-12-22T12:00:40.051Z",
     "qualityFlags": {
       "drilledLugs": true
     },
@@ -3790,7 +3838,7 @@
           "amount": 1975,
           "currency": "USD"
         },
-        "observedAt": "2026-12-21T12:00:41.125Z",
+        "observedAt": "2026-12-22T12:00:39.345Z",
         "condition": "new"
       }
     ],
@@ -3826,7 +3874,7 @@
       "amount": 2490,
       "currency": "EUR"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:43.772Z",
+    "priceUpdatedAt": "2026-12-22T12:00:40.890Z",
     "qualityFlags": {
       "sapphireBezelInsert": false,
       "microAdjustClasp": false,
@@ -3841,7 +3889,7 @@
           "amount": 2490,
           "currency": "EUR"
         },
-        "observedAt": "2026-12-21T12:00:41.758Z"
+        "observedAt": "2026-12-22T12:00:40.052Z"
       }
     ],
     "imageUrl": "https://awakewatches.com/cdn/shop/files/SonMai2-JURASSICWATCHgreenWebproduit.jpg?v=1744735759&width=1920",
@@ -3877,7 +3925,7 @@
       "amount": 2095,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:44.405Z",
+    "priceUpdatedAt": "2026-12-22T12:00:41.405Z",
     "qualityFlags": {
       "arLayers": 7,
       "sapphireBezelInsert": false,
@@ -3893,7 +3941,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:43.772Z"
+        "observedAt": "2026-12-22T12:00:40.891Z"
       }
     ],
     "imageUrl": "https://usd.farer.com/cdn/shop/files/VOLANTE-RUBBER_0ecde3e2-0b1a-46f3-b31a-65005f9833b8.png?v=1782478304&width=2048",
@@ -3931,7 +3979,7 @@
       "amount": 850,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:45.933Z",
+    "priceUpdatedAt": "2026-12-22T12:00:43.167Z",
     "priceHistory": [
       {
         "price": {
@@ -3964,7 +4012,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:44.406Z",
+        "observedAt": "2026-12-22T12:00:41.405Z",
         "askHistory": [
           {
             "price": {
@@ -4040,7 +4088,7 @@
       "amount": 889,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:46.200Z",
+    "priceUpdatedAt": "2026-12-22T12:00:43.576Z",
     "qualityFlags": {
       "accuracySpecSpd": 30,
       "microAdjustClasp": true,
@@ -4055,7 +4103,7 @@
           "amount": 889,
           "currency": "USD"
         },
-        "observedAt": "2026-12-21T12:00:45.934Z"
+        "observedAt": "2026-12-22T12:00:43.168Z"
       }
     ],
     "imageUrl": "https://static.wixstatic.com/media/0820ab_9ab36cb39a6e4065ac6b673f9b1d2f60~mv2.png/v1/fill/w_996,h_996,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/0820ab_9ab36cb39a6e4065ac6b673f9b1d2f60~mv2.png",
@@ -4089,7 +4137,7 @@
       "amount": 739,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:48.274Z",
+    "priceUpdatedAt": "2026-12-22T12:00:44.074Z",
     "qualityFlags": {
       "quickRelease": true,
       "braceletIncluded": false
@@ -4103,7 +4151,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:46.200Z",
+        "observedAt": "2026-12-22T12:00:43.576Z",
         "askHistory": [
           {
             "price": {
@@ -4172,7 +4220,7 @@
       "amount": 1495,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:48.988Z",
+    "priceUpdatedAt": "2026-12-22T12:00:44.684Z",
     "qualityFlags": {
       "sapphireBezelInsert": false,
       "braceletIncluded": false
@@ -4186,7 +4234,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:48.275Z"
+        "observedAt": "2026-12-22T12:00:44.074Z"
       }
     ],
     "imageUrl": "https://us.venezianico.com/cdn/shop/files/1_3b6e106b-fea3-4ff9-9408-e43fb5494aee.png?v=1744730988",
@@ -4235,7 +4283,7 @@
           "currency": "JPY"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:48.989Z"
+        "observedAt": "2026-12-22T12:00:44.684Z"
       }
     ],
     "imageUrl": "https://en.knot-designs.com/cdn/shop/files/ATC-40SVJRBL-R_01.webp?v=1779845955&width=1920",
@@ -4323,7 +4371,7 @@
       "amount": 1850,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:50.843Z",
+    "priceUpdatedAt": "2026-12-22T12:00:47.172Z",
     "priceHistory": [
       {
         "price": {
@@ -4365,7 +4413,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:50.385Z"
+        "observedAt": "2026-12-22T12:00:46.393Z"
       }
     ],
     "imageUrl": "https://serica-watches.com/cdn/shop/files/5303-white-3h-packshot-01.jpg?v=1754553586&width=1920",
@@ -4401,7 +4449,7 @@
       "amount": 2850,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:51.431Z",
+    "priceUpdatedAt": "2026-12-22T12:00:47.704Z",
     "priceHistory": [
       {
         "price": {
@@ -4436,7 +4484,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:50.844Z"
+        "observedAt": "2026-12-22T12:00:47.173Z"
       }
     ],
     "imageUrl": "https://straum.co/cdn/shop/files/WATCH-JANMAYEN-CPL-02-TI5-AURORASKY-39-RUBBER-BLACK.webp?v=1775045210&width=1434",
@@ -4472,7 +4520,7 @@
       "amount": 335,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:51.860Z",
+    "priceUpdatedAt": "2026-12-22T12:00:48.101Z",
     "priceHistory": [
       {
         "price": {
@@ -4503,7 +4551,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:51.432Z"
+        "observedAt": "2026-12-22T12:00:47.704Z"
       }
     ],
     "imageUrl": "https://image6.photobiz.com/8933/15_20251201091128_11126879_xlarge.png",
@@ -4535,7 +4583,7 @@
       "amount": 600,
       "currency": "EUR"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:52.863Z",
+    "priceUpdatedAt": "2026-12-22T12:00:48.863Z",
     "priceHistory": [
       {
         "price": {
@@ -4570,7 +4618,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:51.860Z"
+        "observedAt": "2026-12-22T12:00:48.102Z"
       }
     ],
     "imageUrl": "https://cdn.baltic-watches.com/f/73554/2433x3041/57b5a3a3fe/hermetique-tourer-green-2.jpg?width=1920",
@@ -4605,7 +4653,7 @@
       "amount": 1150,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:53.094Z",
+    "priceUpdatedAt": "2026-12-22T12:00:49.328Z",
     "qualityFlags": {
       "sapphireBezelInsert": false,
       "braceletIncluded": true
@@ -4619,7 +4667,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:52.863Z"
+        "observedAt": "2026-12-22T12:00:48.863Z"
       }
     ],
     "imageUrl": "https://us.venezianico.com/cdn/shop/files/NereideGMT39BLU.png?v=1775137685",
@@ -4655,7 +4703,7 @@
       "amount": 310,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:53.822Z",
+    "priceUpdatedAt": "2026-12-22T12:00:49.991Z",
     "priceHistory": [
       {
         "price": {
@@ -4691,7 +4739,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:53.094Z",
+        "observedAt": "2026-12-22T12:00:49.328Z",
         "askHistory": [
           {
             "price": {
@@ -4748,7 +4796,7 @@
       "amount": 847,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:54.327Z",
+    "priceUpdatedAt": "2026-12-22T12:00:50.524Z",
     "priceHistory": [
       {
         "price": {
@@ -4772,7 +4820,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:53.822Z"
+        "observedAt": "2026-12-22T12:00:49.991Z"
       }
     ],
     "imageUrl": "https://henryarcher.com/cdn/shop/files/Tidevand-Kosmos_00004_1024x1024.jpg?v=1748961942",
@@ -4811,7 +4859,7 @@
       "amount": 469,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:54.713Z",
+    "priceUpdatedAt": "2026-12-22T12:00:51.005Z",
     "priceHistory": [
       {
         "price": {
@@ -4835,7 +4883,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:54.327Z"
+        "observedAt": "2026-12-22T12:00:50.525Z"
       }
     ],
     "imageUrl": "https://www.boldrsupply.co/cdn/shop/files/SafariBanff_1024x1024.jpg?v=1733718957",
@@ -4871,7 +4919,7 @@
       "amount": 490,
       "currency": "EUR"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:57.171Z",
+    "priceUpdatedAt": "2026-12-22T12:00:53.589Z",
     "priceHistory": [
       {
         "price": {
@@ -4896,7 +4944,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:54.714Z"
+        "observedAt": "2026-12-22T12:00:51.006Z"
       }
     ],
     "imageUrl": "https://leforbansecuritemer.com/wp-content/themes/leforban/img/v2/products/malouine/PACKSHOTS_COMMANDE_MALOUINE_BLEUE_2.webp",
@@ -4933,10 +4981,10 @@
     "designPreferenceElo": 985.28,
     "designComparisonCount": 15,
     "price": {
-      "amount": 611,
+      "amount": 610,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:57.685Z",
+    "priceUpdatedAt": "2026-12-22T12:00:54.295Z",
     "priceHistory": [
       {
         "price": {
@@ -5233,6 +5281,14 @@
         },
         "date": "2026-12-21T12:00:57.685Z",
         "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 610,
+          "currency": "USD"
+        },
+        "date": "2026-12-22T12:00:54.295Z",
+        "source": "scrape"
       }
     ],
     "qualityFlags": {
@@ -5243,11 +5299,11 @@
         "url": "https://nagawatches.com/collections/granturismo-chronograph-39/products/naga-granturismo-chronograph-39-amalfi",
         "retailer": "nagawatches.com",
         "price": {
-          "amount": 611,
+          "amount": 610,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:57.172Z",
+        "observedAt": "2026-12-22T12:00:53.592Z",
         "askHistory": [
           {
             "price": {
@@ -5535,6 +5591,14 @@
             },
             "date": "2026-12-21T12:00:57.172Z",
             "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 610,
+              "currency": "USD"
+            },
+            "date": "2026-12-22T12:00:53.592Z",
+            "source": "scrape"
           }
         ]
       }
@@ -5572,7 +5636,7 @@
       "amount": 499,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:00:58.969Z",
+    "priceUpdatedAt": "2026-12-22T12:00:55.792Z",
     "priceHistory": [
       {
         "price": {
@@ -5595,7 +5659,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:57.685Z"
+        "observedAt": "2026-12-22T12:00:54.296Z"
       }
     ],
     "imageUrl": "https://av86.com/cdn/shop/files/1956-Marine_Steel_BlueFade_003906-862404_Dark_Grey_Vintage_Leather.png?v=1773060578&width=1920",
@@ -5634,7 +5698,7 @@
       "amount": 339,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:00.015Z",
+    "priceUpdatedAt": "2026-12-22T12:00:56.813Z",
     "priceHistory": [
       {
         "price": {
@@ -5666,7 +5730,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:00:58.969Z",
+        "observedAt": "2026-12-22T12:00:55.792Z",
         "askHistory": [
           {
             "price": {
@@ -5722,7 +5786,7 @@
       "amount": 499,
       "currency": "GBP"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:00.594Z",
+    "priceUpdatedAt": "2026-12-22T12:00:57.547Z",
     "priceHistory": [
       {
         "price": {
@@ -5766,7 +5830,7 @@
           "currency": "GBP"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:00.015Z",
+        "observedAt": "2026-12-22T12:00:56.814Z",
         "askHistory": [
           {
             "price": {
@@ -5836,7 +5900,7 @@
       "amount": 3900,
       "currency": "EUR"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:00.831Z",
+    "priceUpdatedAt": "2026-12-22T12:00:58.015Z",
     "priceHistory": [
       {
         "price": {
@@ -5864,7 +5928,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:00.594Z",
+        "observedAt": "2026-12-22T12:00:57.547Z",
         "askHistory": [
           {
             "price": {
@@ -5918,7 +5982,7 @@
       "amount": 549,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:01.177Z",
+    "priceUpdatedAt": "2026-12-22T12:00:58.426Z",
     "priceHistory": [
       {
         "price": {
@@ -5938,7 +6002,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:00.832Z"
+        "observedAt": "2026-12-22T12:00:58.015Z"
       }
     ],
     "imageUrl": "https://zeloswatches.com/cdn/shop/files/2A_V6_1024x.jpg?v=1754486312",
@@ -5976,7 +6040,7 @@
       "amount": 12000,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:01.453Z",
+    "priceUpdatedAt": "2026-12-22T12:00:59.263Z",
     "priceHistory": [
       {
         "price": {
@@ -6001,7 +6065,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:01.178Z"
+        "observedAt": "2026-12-22T12:00:58.426Z"
       }
     ],
     "imageUrl": "https://media.rolex.com/image/upload/q_auto/f_auto/t_v7-cover-majesty-landscape/c_limit,w_1920/v1/a677b2c664f6/catalogue/2026/upright-c/m126710blnr-0002",
@@ -6037,7 +6101,7 @@
       "amount": 655,
       "currency": "EUR"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:01.973Z",
+    "priceUpdatedAt": "2026-12-22T12:00:59.769Z",
     "priceHistory": [
       {
         "price": {
@@ -6065,7 +6129,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:01.453Z"
+        "observedAt": "2026-12-22T12:00:59.263Z"
       }
     ],
     "imageUrl": "https://cdn.baltic-watches.com/f/73554/774x967/a1fb5a70cd/aquascaphe-mk2-37-blue-face.png?width=1200",
@@ -6099,10 +6163,10 @@
     "designPreferenceElo": 1015.19,
     "designComparisonCount": 14,
     "price": {
-      "amount": 786,
+      "amount": 785,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:02.533Z",
+    "priceUpdatedAt": "2026-12-22T12:01:00.290Z",
     "priceHistory": [
       {
         "price": {
@@ -6399,6 +6463,14 @@
         },
         "date": "2026-12-21T12:01:02.533Z",
         "source": "scrape"
+      },
+      {
+        "price": {
+          "amount": 785,
+          "currency": "USD"
+        },
+        "date": "2026-12-22T12:01:00.290Z",
+        "source": "scrape"
       }
     ],
     "targetPrice": {
@@ -6414,11 +6486,11 @@
         "url": "https://www.maenwatches.com/en-us/collections/hudson-38-mk5",
         "retailer": "maenwatches.com",
         "price": {
-          "amount": 786,
+          "amount": 785,
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:01.973Z",
+        "observedAt": "2026-12-22T12:00:59.769Z",
         "askHistory": [
           {
             "price": {
@@ -6714,6 +6786,14 @@
             },
             "date": "2026-12-21T12:01:01.973Z",
             "source": "scrape"
+          },
+          {
+            "price": {
+              "amount": 785,
+              "currency": "USD"
+            },
+            "date": "2026-12-22T12:00:59.769Z",
+            "source": "scrape"
           }
         ]
       }
@@ -6749,7 +6829,7 @@
       "amount": 749,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:03.252Z",
+    "priceUpdatedAt": "2026-12-22T12:01:00.831Z",
     "priceHistory": [
       {
         "price": {
@@ -6807,7 +6887,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:02.533Z",
+        "observedAt": "2026-12-22T12:01:00.291Z",
         "askHistory": [
           {
             "price": {
@@ -6886,7 +6966,7 @@
       "amount": 1149,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:03.785Z",
+    "priceUpdatedAt": "2026-12-22T12:01:01.327Z",
     "priceHistory": [
       {
         "price": {
@@ -6913,7 +6993,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:03.252Z"
+        "observedAt": "2026-12-22T12:01:00.832Z"
       }
     ],
     "imageUrl": "https://jackmasonbrand.com/cdn/shop/files/JM-D303-105-1_7-Link.png?v=1759335047",
@@ -6951,7 +7031,7 @@
       "amount": 729,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:04.240Z",
+    "priceUpdatedAt": "2026-12-22T12:01:01.859Z",
     "priceHistory": [
       {
         "price": {
@@ -6996,7 +7076,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:03.785Z",
+        "observedAt": "2026-12-22T12:01:01.327Z",
         "askHistory": [
           {
             "price": {
@@ -7060,7 +7140,7 @@
       "amount": 1575,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:04.652Z",
+    "priceUpdatedAt": "2026-12-22T12:01:02.270Z",
     "priceHistory": [
       {
         "price": {
@@ -7086,7 +7166,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:04.240Z"
+        "observedAt": "2026-12-22T12:01:01.859Z"
       }
     ],
     "imageUrl": "https://usd.farer.com/cdn/shop/files/GREEN-SUEDE-grey.png?v=1779798861",
@@ -7127,7 +7207,7 @@
       "amount": 1100,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:05.373Z",
+    "priceUpdatedAt": "2026-12-22T12:01:02.955Z",
     "priceHistory": [
       {
         "price": {
@@ -7163,7 +7243,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:04.652Z",
+        "observedAt": "2026-12-22T12:01:02.270Z",
         "askHistory": [
           {
             "price": {
@@ -7221,7 +7301,7 @@
       "amount": 350,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:06.003Z",
+    "priceUpdatedAt": "2026-12-22T12:01:03.417Z",
     "priceHistory": [
       {
         "price": {
@@ -7245,7 +7325,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:05.374Z"
+        "observedAt": "2026-12-22T12:01:02.955Z"
       }
     ],
     "imageUrl": "https://us.limawatch.com/cdn/shop/files/GMTTeal_09.jpg?v=1775140818&width=1920",
@@ -7279,7 +7359,7 @@
       "amount": 375,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:06.392Z",
+    "priceUpdatedAt": "2026-12-22T12:01:03.802Z",
     "priceHistory": [
       {
         "price": {
@@ -7302,7 +7382,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:06.003Z"
+        "observedAt": "2026-12-22T12:01:03.417Z"
       }
     ],
     "imageUrl": "https://www.brew-watches.com/cdn/shop/files/BREW_RETROGRAPH_FRONT_TECHNICOLOR_DIAL_-_SD-002_3000x.jpg?v=1771984784",
@@ -7338,7 +7418,7 @@
       "amount": 485,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:06.933Z",
+    "priceUpdatedAt": "2026-12-22T12:01:04.486Z",
     "priceHistory": [
       {
         "price": {
@@ -7382,7 +7462,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:06.393Z",
+        "observedAt": "2026-12-22T12:01:03.802Z",
         "askHistory": [
           {
             "price": {
@@ -7449,7 +7529,7 @@
       "amount": 5760,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:08.466Z",
+    "priceUpdatedAt": "2026-12-22T12:01:06.073Z",
     "priceHistory": [
       {
         "price": {
@@ -7479,7 +7559,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:06.933Z"
+        "observedAt": "2026-12-22T12:01:04.486Z"
       }
     ],
     "imageUrl": "https://cdn.nomos-glashuette.com/img/f=scale-down,w=2560,bg=gray,sf=png/webshop/92/a0/0d/1772010086/0719.GB_Club_Campus_night_sky_1Bn_PR-2026.GB.jpg",
@@ -7522,7 +7602,7 @@
       "amount": 275,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:09.591Z",
+    "priceUpdatedAt": "2026-12-22T12:01:07.213Z",
     "priceHistory": [
       {
         "price": {
@@ -7549,7 +7629,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:08.467Z"
+        "observedAt": "2026-12-22T12:01:06.073Z"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0704/6325/8836/files/ad72034ae635b9134e11489279ae12b3_ed43b6af-8f07-4674-9092-567f7192fc39.jpg?v=1772688846",
@@ -7590,7 +7670,7 @@
       "amount": 1890,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:11.208Z",
+    "priceUpdatedAt": "2026-12-22T12:01:09.068Z",
     "priceHistory": [
       {
         "price": {
@@ -7614,7 +7694,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:09.591Z"
+        "observedAt": "2026-12-22T12:01:07.214Z"
       }
     ],
     "imageUrl": "https://cdn.nomos-glashuette.com/img/f=scale-down,w=2560,sf=png/webshop/92/a0/0d/1772010086/0719.GB_Club_Campus_night_sky_1Bn_PR-2026.GB.jpg",
@@ -7650,7 +7730,7 @@
       "amount": 634,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:11.968Z",
+    "priceUpdatedAt": "2026-12-22T12:01:09.739Z",
     "priceHistory": [
       {
         "price": {
@@ -7945,7 +8025,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:11.209Z",
+        "observedAt": "2026-12-22T12:01:09.068Z",
         "askHistory": [
           {
             "price": {
@@ -8262,7 +8342,7 @@
       "amount": 413.1,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:15.114Z",
+    "priceUpdatedAt": "2026-12-22T12:01:10.779Z",
     "priceHistory": [
       {
         "price": {
@@ -8296,7 +8376,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:11.969Z",
+        "observedAt": "2026-12-22T12:01:09.739Z",
         "askHistory": [
           {
             "price": {
@@ -8347,7 +8427,7 @@
       "amount": 428,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:15.618Z",
+    "priceUpdatedAt": "2026-12-22T12:01:11.302Z",
     "priceHistory": [
       {
         "price": {
@@ -8371,7 +8451,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:15.114Z"
+        "observedAt": "2026-12-22T12:01:10.779Z"
       }
     ],
     "imageUrl": "https://humism.com/cdn/shop/products/Yellow-Rhizome-adjusted_1200x1200.gif?v=1667068177",
@@ -8454,7 +8534,7 @@
       "amount": 749,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:16.592Z",
+    "priceUpdatedAt": "2026-12-22T12:01:12.328Z",
     "priceHistory": [
       {
         "price": {
@@ -8482,7 +8562,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:16.084Z"
+        "observedAt": "2026-12-22T12:01:11.691Z"
       }
     ],
     "imageUrl": "https://hoffmanwatches.com/cdn/shop/files/RM-52_1_PS.png?v=1785438960&width=1920",
@@ -8572,7 +8652,7 @@
       "amount": 2120,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:18.469Z",
+    "priceUpdatedAt": "2026-12-22T12:01:13.931Z",
     "priceHistory": [
       {
         "price": {
@@ -8597,7 +8677,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:17.246Z"
+        "observedAt": "2026-12-22T12:01:12.849Z"
       }
     ],
     "imageUrl": "https://www.recwatches.com/wp-content/uploads/2023/03/CombinationPicture_Collection_1200x1000-1.png",
@@ -8636,7 +8716,7 @@
       "amount": 449,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:18.985Z",
+    "priceUpdatedAt": "2026-12-22T12:01:14.491Z",
     "priceHistory": [
       {
         "price": {
@@ -8676,7 +8756,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:18.469Z",
+        "observedAt": "2026-12-22T12:01:13.932Z",
         "askHistory": [
           {
             "price": {
@@ -8736,7 +8816,7 @@
       "amount": 599,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:19.745Z",
+    "priceUpdatedAt": "2026-12-22T12:01:16.415Z",
     "priceHistory": [
       {
         "price": {
@@ -8760,7 +8840,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:18.986Z"
+        "observedAt": "2026-12-22T12:01:14.492Z"
       }
     ],
     "imageUrl": "https://av86.com/cdn/shop/files/AV86_Chronodate_White_FlatLeatherShark.png?v=1781007379&width=1920",
@@ -8798,7 +8878,7 @@
       "amount": 249,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:20.287Z",
+    "priceUpdatedAt": "2026-12-22T12:01:17.047Z",
     "priceHistory": [
       {
         "price": {
@@ -8821,7 +8901,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:19.745Z"
+        "observedAt": "2026-12-22T12:01:16.415Z"
       }
     ],
     "imageUrl": "https://www.rileywatchco.com/cdn/shop/files/Screenshot2026-02-10at18.17.12.png?v=1770747983&width=2048",
@@ -8854,7 +8934,7 @@
       "amount": 550,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:20.951Z",
+    "priceUpdatedAt": "2026-12-22T12:01:17.900Z",
     "priceHistory": [
       {
         "price": {
@@ -8893,7 +8973,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:20.288Z",
+        "observedAt": "2026-12-22T12:01:17.047Z",
         "askHistory": [
           {
             "price": {
@@ -8951,7 +9031,7 @@
       "amount": 305.1,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:22.025Z",
+    "priceUpdatedAt": "2026-12-22T12:01:18.867Z",
     "priceHistory": [
       {
         "price": {
@@ -8985,7 +9065,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:20.952Z",
+        "observedAt": "2026-12-22T12:01:17.901Z",
         "askHistory": [
           {
             "price": {
@@ -9046,7 +9126,7 @@
       "amount": 346,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:22.641Z",
+    "priceUpdatedAt": "2026-12-22T12:01:19.536Z",
     "priceHistory": [
       {
         "price": {
@@ -9294,7 +9374,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:22.025Z",
+        "observedAt": "2026-12-22T12:01:18.868Z",
         "askHistory": [
           {
             "price": {
@@ -9567,7 +9647,7 @@
       "amount": 539,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:23.257Z",
+    "priceUpdatedAt": "2026-12-22T12:01:20.210Z",
     "priceHistory": [
       {
         "price": {
@@ -9867,7 +9947,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:22.642Z",
+        "observedAt": "2026-12-22T12:01:19.537Z",
         "askHistory": [
           {
             "price": {
@@ -10191,7 +10271,7 @@
       "amount": 630,
       "currency": "EUR"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:23.748Z",
+    "priceUpdatedAt": "2026-12-22T12:01:20.746Z",
     "priceHistory": [
       {
         "price": {
@@ -10215,7 +10295,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:23.257Z"
+        "observedAt": "2026-12-22T12:01:20.210Z"
       }
     ],
     "imageUrl": "https://cdn.baltic-watches.com/f/73554/774x967/06ed3d3409/aquascaphe-mk2-37-warm-silver-face.png?width=1200",
@@ -10249,7 +10329,7 @@
       "amount": 620,
       "currency": "EUR"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:24.231Z",
+    "priceUpdatedAt": "2026-12-22T12:01:21.075Z",
     "priceHistory": [
       {
         "price": {
@@ -10272,7 +10352,7 @@
           "currency": "EUR"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:23.748Z"
+        "observedAt": "2026-12-22T12:01:20.746Z"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0012/9299/2583/files/Baltic_Hermetique_The_Rfit_34_Face.png?v=1790590234",
@@ -10305,7 +10385,7 @@
       "amount": 575,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:25.069Z",
+    "priceUpdatedAt": "2026-12-22T12:01:21.810Z",
     "priceHistory": [
       {
         "price": {
@@ -10329,7 +10409,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:24.231Z"
+        "observedAt": "2026-12-22T12:01:21.075Z"
       }
     ],
     "imageUrl": "https://static1.squarespace.com/static/63d42fc27035525d0c9f68c7/69c185856b174a53f0098215/69c18d7eaed9d60b00690b86/1791576028930/Nodus-Sector-II-Nomad-Signal-Day.jpg?format=1500w",
@@ -10368,7 +10448,7 @@
       "amount": 815,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:26.067Z",
+    "priceUpdatedAt": "2026-12-22T12:01:23.001Z",
     "priceHistory": [
       {
         "price": {
@@ -10388,7 +10468,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:25.069Z"
+        "observedAt": "2026-12-22T12:01:21.810Z"
       }
     ],
     "imageUrl": "https://www.tissotwatches.com/on/demandware.static/-/Sites-Tissot-Catalogue/default/dw15c92646/product-pictures/d3dea663-dbd9-4a63-afef-1142baf8005c_T006-407-36-033-00_shadow.png",
@@ -10478,7 +10558,7 @@
       "amount": 6200,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:30.141Z",
+    "priceUpdatedAt": "2026-12-22T12:01:25.454Z",
     "priceHistory": [
       {
         "price": {
@@ -10502,7 +10582,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:26.307Z"
+        "observedAt": "2026-12-22T12:01:23.401Z"
       }
     ],
     "imageUrl": "https://www-breitling.eu.saleor.cloud/media/thumbnails/products/a233112a1a1x1-soldier_e9a63d5a_thumbnail_1024.webp",
@@ -10537,7 +10617,7 @@
       "amount": 990,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:30.778Z",
+    "priceUpdatedAt": "2026-12-22T12:01:26.019Z",
     "priceHistory": [
       {
         "price": {
@@ -10560,7 +10640,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:30.141Z"
+        "observedAt": "2026-12-22T12:01:25.454Z"
       }
     ],
     "imageUrl": "https://gurlevik.co/cdn/shop/files/PEGASUS_4.png?v=1792587222&width=1920",
@@ -10591,7 +10671,7 @@
       "amount": 890,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:31.290Z",
+    "priceUpdatedAt": "2026-12-22T12:01:26.492Z",
     "priceHistory": [
       {
         "price": {
@@ -10611,7 +10691,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:30.779Z"
+        "observedAt": "2026-12-22T12:01:26.019Z"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/0974/6854/7365/files/Adsiz_tasarim_55.png?v=1785424655",
@@ -10645,7 +10725,7 @@
       "amount": 459,
       "currency": "EUR"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:31.739Z",
+    "priceUpdatedAt": "2026-12-22T12:01:27.011Z",
     "priceHistory": [
       {
         "price": {
@@ -10664,7 +10744,7 @@
           "amount": 459,
           "currency": "EUR"
         },
-        "observedAt": "2026-12-21T12:01:31.290Z"
+        "observedAt": "2026-12-22T12:01:26.492Z"
       }
     ],
     "imageUrl": "https://www.martindesignwatches.com/cdn/shop/files/mmexport1721726126348_1024x1024.jpg?v=1721843181",
@@ -10755,7 +10835,7 @@
       "amount": 799,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:32.402Z",
+    "priceUpdatedAt": "2026-12-22T12:01:27.544Z",
     "priceHistory": [
       {
         "price": {
@@ -10779,7 +10859,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:31.905Z"
+        "observedAt": "2026-12-22T12:01:27.148Z"
       }
     ],
     "imageUrl": "https://www.traffordwatchco.com/cdn/shop/files/Eos_9152747d-e19b-4a09-9bc2-cf036cd43345.avif?v=1771875634",
@@ -10812,7 +10892,7 @@
       "amount": 169,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:33.526Z",
+    "priceUpdatedAt": "2026-12-22T12:01:28.379Z",
     "priceHistory": [
       {
         "price": {
@@ -10836,7 +10916,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:32.403Z"
+        "observedAt": "2026-12-22T12:01:27.545Z"
       }
     ],
     "imageUrl": "https://timex.com/cdn/shop/files/TW2Y76800.png?v=1793367990&width=1000",
@@ -10871,7 +10951,7 @@
       "amount": 650,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:34.080Z",
+    "priceUpdatedAt": "2026-12-22T12:01:29.138Z",
     "priceHistory": [
       {
         "price": {
@@ -10898,7 +10978,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:33.526Z"
+        "observedAt": "2026-12-22T12:01:28.379Z"
       }
     ],
     "imageUrl": "https://www.heronwatches.com/cdn/shop/files/MARINOR_RAINBOW_WHITE_THUMBNAIL_BRACELET.jpg?crop=center&height=1024&v=1782489687&width=1024",
@@ -10935,7 +11015,7 @@
       "amount": 1100,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:34.496Z",
+    "priceUpdatedAt": "2026-12-22T12:01:29.636Z",
     "priceHistory": [
       {
         "price": {
@@ -10962,7 +11042,7 @@
           "amount": 1100,
           "currency": "USD"
         },
-        "observedAt": "2026-12-21T12:01:34.080Z"
+        "observedAt": "2026-12-22T12:01:29.138Z"
       }
     ],
     "imageUrl": "https://underd0g.com/cdn/shop/files/04ASEM_37_Product_Card.png?v=1794233723",
@@ -10997,7 +11077,7 @@
       "amount": 1149,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:34.818Z",
+    "priceUpdatedAt": "2026-12-22T12:01:29.981Z",
     "priceHistory": [
       {
         "price": {
@@ -11024,7 +11104,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:34.496Z"
+        "observedAt": "2026-12-22T12:01:29.636Z"
       }
     ],
     "imageUrl": "https://jackmasonbrand.com/cdn/shop/files/JM-D303-104-1_3L.png?v=1793388519",
@@ -11060,7 +11140,7 @@
       "amount": 550,
       "currency": "USD"
     },
-    "priceUpdatedAt": "2026-12-21T12:01:35.613Z",
+    "priceUpdatedAt": "2026-12-22T12:01:30.356Z",
     "priceHistory": [
       {
         "price": {
@@ -11090,7 +11170,7 @@
           "currency": "USD"
         },
         "condition": "new",
-        "observedAt": "2026-12-21T12:01:34.819Z"
+        "observedAt": "2026-12-22T12:01:29.981Z"
       }
     ],
     "imageUrl": "https://static1.squarespace.com/static/63d42fc27035525d0c9f68c7/63d84e3667003d38690d11c1/67d1f7ecb4ea85023961e825/1793999975658/sector-pilot-flyer-dlc.jpg?format=1500w",
