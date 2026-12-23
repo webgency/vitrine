@@ -1105,6 +1105,26 @@
           "currency": "USD"
         }
       }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-my0310im",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-12-23T12:01:35.710Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 784,
+          "currency": "USD"
+        },
+        "priceUsd": 784,
+        "asOf": "2026-12-23T12:01:03.186Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
     }
   ]
 }
