@@ -1125,6 +1125,31 @@
           "currency": "USD"
         }
       }
+    },
+    {
+      "id": "price_drop-mton3fbjnuugz0-my4dc5fo",
+      "watchId": "mton3fbjnuugz0",
+      "type": "price_drop",
+      "createdAt": "2026-12-26T12:01:16.164Z",
+      "payload": {
+        "watch": "Marloe Watch Company Sceptre S2 - Reactor",
+        "price": {
+          "amount": 349,
+          "currency": "GBP"
+        },
+        "priceUsd": 457.9229,
+        "asOf": "2026-12-26T12:00:46.855Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 499,
+          "currency": "GBP"
+        },
+        "previousAsOf": "2026-12-01T12:00:46.508Z",
+        "dropPct": 0.3006,
+        "source": "marloewatchcompany.com",
+        "url": "https://www.marloewatchcompany.com/products/sceptre-s2-reactor?variant=56669069771134",
+        "condition": "new"
+      }
     }
   ]
 }
