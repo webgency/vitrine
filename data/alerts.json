@@ -1150,6 +1150,26 @@
         "url": "https://www.marloewatchcompany.com/products/sceptre-s2-reactor?variant=56669069771134",
         "condition": "new"
       }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-my5ss16c",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-12-27T12:01:17.556Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 785,
+          "currency": "USD"
+        },
+        "priceUsd": 785,
+        "asOf": "2026-12-27T12:00:52.722Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
     }
   ]
 }
