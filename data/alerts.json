@@ -1190,6 +1190,76 @@
           "currency": "USD"
         }
       }
+    },
+    {
+      "id": "price_drop-mqtxxj98g4kzid-mya341j6",
+      "watchId": "mqtxxj98g4kzid",
+      "type": "price_drop",
+      "createdAt": "2026-12-30T12:01:38.754Z",
+      "payload": {
+        "watch": "Mr Eatwell SubLime",
+        "price": {
+          "amount": 333.75,
+          "currency": "USD"
+        },
+        "priceUsd": 333.75,
+        "asOf": "2026-12-30T12:00:38.653Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 445,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-10-10T04:38:13.631Z",
+        "dropPct": 0.25,
+        "source": "mreatwell.com",
+        "url": "https://mreatwell.com/shop/sublime",
+        "condition": "new"
+      }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mya341j6",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-12-30T12:01:38.754Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 779,
+          "currency": "USD"
+        },
+        "priceUsd": 779,
+        "asOf": "2026-12-30T12:01:08.875Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
+    },
+    {
+      "id": "price_drop-mv7fpf4iytjbz3-mya341j6",
+      "watchId": "mv7fpf4iytjbz3",
+      "type": "price_drop",
+      "createdAt": "2026-12-30T12:01:38.754Z",
+      "payload": {
+        "watch": "Montera watches Coral Montera Watch",
+        "price": {
+          "amount": 344,
+          "currency": "USD"
+        },
+        "priceUsd": 344,
+        "asOf": "2026-12-30T12:01:25.135Z",
+        "basis": "listed",
+        "previousPrice": {
+          "amount": 363,
+          "currency": "USD"
+        },
+        "previousAsOf": "2026-10-30T11:01:12.528Z",
+        "dropPct": 0.0523,
+        "source": "monterawatches.com",
+        "url": "https://monterawatches.com/products/pistachio-montera-watch-copy?variant=57711607349592",
+        "condition": "new"
+      }
     }
   ]
 }
