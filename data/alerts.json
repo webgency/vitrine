@@ -1260,6 +1260,26 @@
         "url": "https://monterawatches.com/products/pistachio-montera-watch-copy?variant=57711607349592",
         "condition": "new"
       }
+    },
+    {
+      "id": "target_met-mtrtsn3qwsgwws-mybijoyw",
+      "watchId": "mtrtsn3qwsgwws",
+      "type": "target_met",
+      "createdAt": "2026-12-31T12:01:29.384Z",
+      "payload": {
+        "watch": "Maen Hudson 38 MK5",
+        "price": {
+          "amount": 778,
+          "currency": "USD"
+        },
+        "priceUsd": 778,
+        "asOf": "2026-12-31T12:01:00.323Z",
+        "basis": "tracked",
+        "target": {
+          "amount": 850,
+          "currency": "USD"
+        }
+      }
     }
   ]
 }
